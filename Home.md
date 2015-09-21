@@ -9,6 +9,6 @@ Mesos and Storage Scheduling|15Q3|Prototype|[Open Issues](https://github.com/emc
 Mesos and Docker Persistent Volumes|15Q3|Complete|[Open Issues](https://github.com/emccode/roadmap/issues?q=is%3Aopen+is%3Aissue+label%3A%22project%2FMesos+and+Docker+Persistent+Volumes%22)|Enable persistent storage for containers to be consumed through Volume based storage for Docker.
 Cloud Formation and Storage Scheduling|15Q3|Discovery and Design|[Open Issues](https://github.com/emccode/roadmap/issues?q=is%3Aopen+is%3Aissue+label%3A%22project%2FCloud+Formation+and+Storage+Scheduling%22)|Enable storage scheduling to be performed for Docker during deplyoment
 REX-Ray.next|15Q3|Implementation|[Open Issues](https://github.com/emccode/roadmap/issues?q=is%3Aopen+is%3Aissue+label%3Aproject%2FREX-Ray.next)|Updates to include OSS best practices alignment, testing, and framework updates.
-Docker Swarm and Persistent Volumes|15Q4|Discovery and Design|Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
+Docker Swarm and Persistent Volumes|15Q4|Discovery and Design||Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
 
 
