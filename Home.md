@@ -3,13 +3,13 @@ Roadmap
 
 Name|Quarter|Status|Issues|Description
 ---|---|---|---|---
-SDS Lifecycle Management|15Q4|Discovery and Design||Build tool for declaratively managing lifecycle of SDS platforms
+SDS Lifecycle Management|15Q4|Approval||Build tool for declaratively managing lifecycle of SDS platforms
 RackHD|15Q4|Discovery and Design||Support the OSS presence for RackHD
 Docker Platform Training 1.9|15Q4|Discovery and Design||Update training to include new storage and networking features of the Docker platform
 Mesos and Storage Scheduling|15Q4|Discovery and Design||Create framework that enables scheduling of scheduling of storage resources for ScaleIO and other storage platforms.
 Docker Swarm and Persistent Volumes|15Q4|Awareness||Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
 REX-Ray.next|15Q4|Discovery and Design||Updates to include OSS best practices alignment, testing, and framework updates.
-Docker LibStorage|15Q4|Discovery and Design|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
+Docker LibStorage|15Q4|Approval|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
 Docker and Storage Scheduling|15Q3|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+and+Storage+Scheduling%22)|Enable a seamless experience for a Hyper-Converged pure Docker platform with ScaleIO as it’s storage layer.
 Mesos and Storage Scheduling|15Q3|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FMesos+and+Storage+Scheduling%22)|Create framework that enables scheduling of storage resources for ScaleIO and other storage platforms.
 Mesos and Docker Persistent Volumes|15Q3|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FMesos+and+Docker+Persistent+Volumes%22)|Enable persistent storage for containers to be consumed through Volume based storage for Docker.
