@@ -3,6 +3,8 @@ OSS Project Roadmap
 
 Name|Quarter|Status|Issues|Description
 ---|---|---|---|---
+Openstack Fuel Plugin for ScaleIO|15Q4|Discovery and Design||Finish the Openstack Fuel Plugin for ScaleIO
+PaaS on Mesos with Volumes P1|15Q4|Discovery and Design||Demonstrate other platforms on Mesos for managing applications with persistent storage
 External Volumes with Mesosphere and CF|15Q4|Approval||Create a special cloud formation template for deploying and configuring RR with Mesosphere
 SDS Lifecycle Management|15Q4|Approval||Build tool for declaratively managing lifecycle of SDS platforms
 RackHD|15Q4|Discovery and Design||Support the OSS presence for RackHD
