@@ -3,7 +3,8 @@ Roadmap
 
 Name|Quarter|Status|Issues|Description
 ---|---|---|---|---
-Mesos and Storage Scheduling|15Q4|Discovery and Design||Create framework that enables scheduling of 
+Docker Platform Training 1.9|15Q4|Discovery and Design||Update training to include new storage and networking features of the Docker platform
+Mesos and Storage Scheduling|15Q4|Discovery and Design||Create framework that enables scheduling of scheduling of storage resources for ScaleIO and other storage platforms.
 Docker Swarm and Persistent Volumes|15Q4|Awareness||Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
 REX-Ray.next|15Q4|Discovery and Design||Updates to include OSS best practices alignment, testing, and framework updates.
 Docker LibStorage|15Q4|Discovery and Design|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
