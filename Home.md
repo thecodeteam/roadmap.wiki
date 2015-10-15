@@ -5,7 +5,7 @@ Name|Quarter|Status|Issues|Description
 ---|---|---|---|---
 SDS Lifecycle Management|15Q4|Approval||Build tool for declaratively managing lifecycle of SDS platforms
 RackHD|15Q4|Discovery and Design||Support the OSS presence for RackHD
-Docker Platform Training 1.9|15Q4|Discovery and Design||Update training to include new storage and networking features of the Docker platform
+Docker Platform Training 1.9|15Q4|Discovery and Design|[Issues](https://github.com/emccode/roadmap/labels/project%2FDocker%20Platform%20Training%201.9)|Update training to include new storage and networking features of the Docker platform
 Mesos and Storage Scheduling|15Q4|Discovery and Design||Create framework that enables scheduling of scheduling of storage resources for ScaleIO and other storage platforms.
 Docker Swarm and Persistent Volumes|15Q4|Awareness||Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
 REX-Ray.next|15Q4|Discovery and Design||Updates to include OSS best practices alignment, testing, and framework updates.
