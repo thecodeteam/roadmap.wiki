@@ -15,6 +15,6 @@ Docker and Storage Scheduling|15Q3|Complete|[Issues](https://github.com/emccode/
 Mesos and Storage Scheduling P1|15Q3|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FMesos+and+Storage+Scheduling%22)|Create the ability to consume external volumes with any Mesos framework.
 Mesos and Docker Persistent Volumes|15Q3|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FMesos+and+Docker+Persistent+Volumes%22)|Enable persistent storage for containers to be consumed through Volume based storage for Docker.
 Cloud Formation and Storage Scheduling|15Q3|Awareness|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FCloud+Formation+and+Storage+Scheduling%22)|Enable storage scheduling to be performed for Docker during deplyoment
-REX-Ray 0.2|15Q3|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3Aproject%2FREX-Ray%3A0.2)|Updates to include OSS best practices alignment, testing, and framework updates.
+REX-Ray 0.2|15Q3|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3Aproject%2FREX-Ray+0.2)|Updates to include OSS best practices alignment, testing, and framework updates.
 
 
