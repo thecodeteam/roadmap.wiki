@@ -6,7 +6,7 @@ Name|Quarter|Status|Issues|Description
 Openstack Fuel Plugin for ScaleIO|15Q4|Discovery and Design||Finish the Openstack Fuel Plugin for ScaleIO
 PaaS on Mesos with Volumes P1|15Q4|Discovery and Design||Demonstrate other platforms on Mesos for managing applications with persistent storage
 External Volumes with Mesosphere and CF|15Q4|Approval||Create a special cloud formation template for deploying and configuring RR with Mesosphere
-SDS Lifecycle Management|15Q4|Approval||Build tool for declaratively managing lifecycle of SDS platforms
+SDS Lifecycle Management Tool|15Q4|Approval||Build tool for declaratively managing lifecycle of SDS platforms
 RackHD|15Q4|Discovery and Design||Support the OSS presence for RackHD
 Docker Platform Training 1.9|15Q4|Discovery and Design|[Issues](https://github.com/emccode/roadmap/labels/project%2FDocker%20Platform%20Training%201.9)|Update training to include new storage and networking features of the Docker platform
 Mesos and Storage Scheduling P2|15Q4|Discovery and Design||Create framework that enables scheduling of external resources for ScaleIO and other storage platforms.
