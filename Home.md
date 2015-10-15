@@ -3,7 +3,7 @@ OSS Project Roadmap
 
 Name|Quarter|Status|Issues|Description
 ---|---|---|---|---
-External Volumes with Mesosphere and Cloud Formation|15Q4|Approval||Create a special CF template for deploying and configuring RR with Mesosphere
+External Volumes with Mesosphere and CF|15Q4|Approval||Create a special cloud formation template for deploying and configuring RR with Mesosphere
 SDS Lifecycle Management|15Q4|Approval||Build tool for declaratively managing lifecycle of SDS platforms
 RackHD|15Q4|Discovery and Design||Support the OSS presence for RackHD
 Docker Platform Training 1.9|15Q4|Discovery and Design|[Issues](https://github.com/emccode/roadmap/labels/project%2FDocker%20Platform%20Training%201.9)|Update training to include new storage and networking features of the Docker platform
