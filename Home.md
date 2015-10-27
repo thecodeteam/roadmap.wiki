@@ -19,9 +19,3 @@ Mesos and Docker Persistent Volumes|15Q3|Complete|[Issues](https://github.com/em
 Cloud Formation and Storage Scheduling|15Q3|Awareness|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FCloud+Formation+and+Storage+Scheduling%22)|Enable storage scheduling to be performed for Docker during deployment
 REX-Ray 0.2|15Q3|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A"project%2FREX-Ray+0.2")|Updates to include OSS best practices alignment, testing, and framework updates.
 
-Social Media
-===
-Location|Link
----|---
-blog.emccode.com|[Roadmap]()
-Newsletter|[Roadmap]()
