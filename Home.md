@@ -21,7 +21,7 @@ REX-Ray 0.2|15Q3|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=i
 
 Social Media
 ===
-Location
+Location|Link
 ---|---
 Blog|[Roadmap]()
 Newsletter|[Roadmap]()
