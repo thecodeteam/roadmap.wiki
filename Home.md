@@ -23,5 +23,5 @@ Social Media
 ===
 Location|Link
 ---|---
-Blog|[Roadmap]()
+blog.emccode.com|[Roadmap]()
 Newsletter|[Roadmap]()
