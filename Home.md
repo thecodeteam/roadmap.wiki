@@ -7,7 +7,7 @@ Openstack Fuel Plugin for ScaleIO|15Q4|Discovery and Design||Finish the Openstac
 PaaS on Mesos with Volumes P1|15Q4|Discovery and Design||Demonstrate other platforms on Mesos for managing applications with persistent storage
 External Volumes with Mesosphere and CF|15Q4|Approval||Create a special cloud formation template for deploying and configuring RR with Mesosphere
 SDS Lifecycle Management Tool|15Q4|Approval||Build tool for declaratively managing lifecycle of SDS platforms
-RackHD P1|15Q4|Implementation|[Issues](https://github.com/emccode/roadmap/labels/project%2FRackHD%2FP2)|Support the initial OSS presence for RackHD
+RackHD P1|15Q4|Implementation|[Issues](https://github.com/emccode/roadmap/labels/project%2FRackHD%20P1)|Support the initial OSS presence for RackHD
 Docker Platform Training 1.9|15Q4|Prototype|[Issues](https://github.com/emccode/roadmap/labels/project%2FDocker%20Platform%20Training%201.9)|Update training to include new storage and networking features of the Docker platform
 Mesos and Storage Scheduling P2|15Q4|Prototype|[Issues](https://github.com/emccode/roadmap/labels/project%2FMesos%20and%20Storage%20Scheduling%20P2)|Create framework that enables scheduling of external resources for ScaleIO and other storage platforms.
 Docker Swarm and Persistent Volumes|15Q4|Awareness|[Issues](https://github.com/emccode/roadmap/labels/project%2FDocker%20Swarm%20and%20Persistent%20Volumes)|Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
