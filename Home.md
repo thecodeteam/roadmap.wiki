@@ -9,7 +9,7 @@ External Volumes with Mesosphere and CF|15Q4|Approval||Create a special cloud fo
 SDS Lifecycle Management Tool|15Q4|Approval||Build tool for declaratively managing lifecycle of SDS platforms
 RackHD P1|15Q4|Implementation|[Issues](https://github.com/emccode/roadmap/labels/project%2FRackHD%20P1)|Support the initial OSS presence for RackHD
 Mesos Platform Training|15Q4|Design||Create workshop for Mesos platform including persistent storage
-Docker Platform Training 1.9|15Q4|Awareness|[Issues](https://github.com/emccode/roadmap/labels/project%2FDocker%20Platform%20Training%201.9)|Update training to include new storage and networking features of the Docker platform
+Docker Platform Training 1.9|15Q4|Complete|[Issues](https://github.com/emccode/roadmap/labels/project%2FDocker%20Platform%20Training%201.9)|Update training to include new storage and networking features of the Docker platform
 Mesos and Storage Scheduling P2|15Q4|Prototype|[Issues](https://github.com/emccode/roadmap/labels/project%2FMesos%20and%20Storage%20Scheduling%20P2)|Create framework that enables scheduling of external resources for ScaleIO and other storage platforms.
 Docker Swarm and Persistent Volumes|15Q4|Complete|[Issues](https://github.com/emccode/roadmap/labels/project%2FDocker%20Swarm%20and%20Persistent%20Volumes)|Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
 REX-Ray 0.3|15Q4|Prototype|[Issues](https://github.com/emccode/roadmap/labels/project%2FREX-Ray%200.3)|Updates to include security, client/server modes, profiles, and multiple drivers configs.
