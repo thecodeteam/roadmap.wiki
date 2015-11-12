@@ -16,8 +16,8 @@ DevOps Repo Consolidation|Proposed||Consolidate things like Puppet modules to on
 4Q15 OSS Project Roadmap
 ===
 
-Name|Quarter|Status|Issues|Description
----|---|---|---|---
+Name|Status|Issues|Description
+---|---|---|---
 Openstack Fuel Plugin for ScaleIO|Active||Finish the Openstack Fuel Plugin for ScaleIO
 PaaS on Mesos with Volumes P1|Active||Demonstrate other platforms on Mesos for managing applications with persistent storage
 External Volumes with Mesosphere and CF|Active||Create a special cloud formation template for deploying and configuring RR with Mesosphere
