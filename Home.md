@@ -33,12 +33,12 @@ Docker LibStorage|Proposed|[Issues](https://github.com/emccode/roadmap/issues?q=
 4Q15 Blog Posts
 ===
 
-Title|Owner
----|---
-4Q15 Projects|Clint
-REX-Ray and SDS tools for containers|Clint
-An Example of CI with {code} projects|Kenny
-Containers and Cloud Native|Josh
+Title|Status|Owner
+---|---|---
+4Q15 Projects|Active|Clint
+REX-Ray and SDS tools for containers|Proposed|Clint
+An Example of CI with {code} projects|Proposed|Kenny
+Containers and Cloud Native|Proposed|Josh
 
 
 
