@@ -39,7 +39,7 @@ Title|Status|Owner
 REX-Ray and SDS tools for containers|Proposed|Clint
 An Example of CI with {code} projects|Proposed|Kenny
 Containers and Cloud Native|Proposed|Josh
-\*aaS, SD*, and * as {code}|Clint 
+\*aaS, SD*, and * as {code}|Proposed|Clint 
 
 
 
