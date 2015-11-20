@@ -19,7 +19,7 @@ DevOps Repo Consolidation|Proposed||Consolidate things like Puppet modules to on
 Name|Status|Issues|Description
 ---|---|---|---
 Openstack Fuel Plugin for ScaleIO|Active||Finish the Openstack Fuel Plugin for ScaleIO
-PaaS on Mesos with Volumes P1|Active||Demonstrate other platforms on Mesos for managing applications with persistent storage
+PaaS on Mesos with Volumes P1|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FPaaS%20on%20Mesos%20with%20Volumes)|Demonstrate other platforms on Mesos for managing applications with persistent storage
 External Volumes with Mesosphere and CF|Active||Create a special cloud formation template for deploying and configuring RR with Mesosphere
 SDS Lifecycle Management Tool|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 RackHD P1|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FRackHD%20P1)|Support the initial OSS presence for RackHD
