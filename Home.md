@@ -20,7 +20,7 @@ Name|Status|Issues|Description
 ---|---|---|---
 Openstack Fuel Plugin for ScaleIO|Active||Finish the Openstack Fuel Plugin for ScaleIO
 PaaS on Mesos with Volumes P1|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FPaaS%20on%20Mesos%20with%20Volumes)|Demonstrate other platforms on Mesos for managing applications with persistent storage
-External Volumes with Mesosphere and CF|Active||Create a special cloud formation template for deploying and configuring RR with Mesosphere
+External Volumes with Mesosphere and CF|Active|https://github.com/emccode/roadmap/labels/project%2FExternal%20Volumes%20with%20Mesosphere%20and%20CF|Create a special cloud formation template for deploying and configuring RR with Mesosphere
 SDS Lifecycle Management Tool|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 RackHD P1|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FRackHD%20P1)|Support the initial OSS presence for RackHD
 Mesos Platform Training|Active||Create workshop for Mesos platform including persistent storage
