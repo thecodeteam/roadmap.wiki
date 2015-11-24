@@ -35,7 +35,7 @@ Docker LibStorage|Proposed|[Issues](https://github.com/emccode/roadmap/issues?q=
 
 Title|Status|Owner
 ---|---|---
-Dockercon EU 2015|Active|Clint
+Dockercon EU 2015|Active|Kenny
 4Q15 Projects|Complete|Clint
 REX-Ray and SDS tools for containers|Proposed|Clint
 An Example of CI with {code} projects|Proposed|Kenny
