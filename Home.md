@@ -23,7 +23,7 @@ PaaS on Mesos with Volumes P1|Active|[Issues](https://github.com/emccode/roadmap
 External Volumes with Mesosphere and CF|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FExternal%20Volumes%20with%20Mesosphere%20and%20CF)|Create a special cloud formation template for deploying and configuring RR with Mesosphere
 SDS Lifecycle Management Tool|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 RackHD P1|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FRackHD%20P1)|Support the initial OSS presence for RackHD
-Mesos Platform Training|Active||Create workshop for Mesos platform including persistent storage
+Mesos Platform Training|Complete|[Here](https://github.com/emccode/training/tree/master/mesos-workshop)|Create workshop for Mesos platform including persistent storage
 Docker Platform Training 1.9|Complete|[Issues](https://github.com/emccode/roadmap/labels/project%2FDocker%20Platform%20Training%201.9)|Update training to include new storage and networking features of the Docker platform
 Mesos and Storage Scheduling P2|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FMesos%20and%20Storage%20Scheduling%20P2)|Updates to mesos-module-dvdi, create framework that enables scheduling of external resources for ScaleIO and other storage platforms.
 Docker Swarm and Persistent Volumes|Complete|[Issues](https://github.com/emccode/roadmap/labels/project%2FDocker%20Swarm%20and%20Persistent%20Volumes)|Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
