@@ -26,7 +26,7 @@ RackHD P1|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FRa
 Mesos Platform Training|Complete|[Here](https://github.com/emccode/training/tree/master/mesos-workshop)|Create workshop for Mesos platform including persistent storage
 Docker Platform Training 1.9|Complete|[Here](https://github.com/emccode/training/tree/master/docker-workshops/docker-storage-networking)|Update training to include new storage and networking features of the Docker platform
 Mesos and Storage Scheduling P2|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FMesos%20and%20Storage%20Scheduling%20P2)|Updates to mesos-module-dvdi, create framework that enables scheduling of external resources for ScaleIO and other storage platforms.
-Docker Swarm and Persistent Volumes|Complete|[Issues](https://github.com/emccode/roadmap/labels/project%2FDocker%20Swarm%20and%20Persistent%20Volumes)|Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
+Docker Swarm and Persistent Volumes|Complete|[Here](http://blog.emccode.com/2015/11/03/use-docker-swarm-with-a-data-persistence-layer/)|Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
 REX-Ray 0.3|Complete|[Issues](https://github.com/emccode/roadmap/labels/project%2FREX-Ray%200.3)|Add REX-Ray drivers and features.
 Docker LibStorage|Proposed|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
 
