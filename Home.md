@@ -35,8 +35,10 @@ Docker LibStorage|Proposed|[Issues](https://github.com/emccode/roadmap/issues?q=
 
 Title|Status|Owner
 ---|---|---
-Dockercon EU 2015|Active|Kenny
+Dockercon EU 2015|Complete|Kenny
 4Q15 Projects|Complete|Clint
+RackHD P1|Complete|Kenny
+Container Schedulers and Storage Pre-emption|Proposed|
 REX-Ray and SDS tools for containers|Proposed|Clint
 An Example of CI with {code} projects|Proposed|Kenny
 Containers and Cloud Native|Proposed|Josh
