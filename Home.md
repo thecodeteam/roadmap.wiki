@@ -39,7 +39,7 @@ Dockercon EU 2015|Complete|Kenny
 4Q15 Projects|Complete|Clint
 RackHD P1|Complete|Kenny
 OpenStack Heat with Docker Swarm and REX-Ray|In Progress|Drew
-Container Schedulers and Volume Pre-Emption|Proposed|
+Container Schedulers and Volume Pre-Emption|Proposed|Steve
 REX-Ray and SDS tools for containers|Proposed|Clint
 An Example of CI with {code} projects|Proposed|Kenny
 Containers and Cloud Native|Proposed|Josh
