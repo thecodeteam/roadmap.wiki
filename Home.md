@@ -1,5 +1,6 @@
-1Q16 OSS Project Roadmap
+1Q16 Blog Posts
 ===
+
 
 Name|Status|Issues|Description
 ---|---|---|---
@@ -12,6 +13,16 @@ REX-Ray 0.4|Proposed||Updates to include security, client/server modes, profiles
 Application Demos|Proposed||Create demos of applications using persistence features
 Openstack Fuel Plugin for ScaleIO P2|Proposed||To be defined
 DevOps Repo Consolidation|Proposed||Consolidate things like Puppet modules to one repo
+
+1Q16 OSS Project Roadmap
+===
+
+Title|Status|Owner
+---|---|---
+Containers and Cloud Native|Proposed|Josh
+\*aaS, SD*, and * as {code}|Proposed|Clint 
+Different flavors of PaaS with persistence|Proposed|Jonas
+
 
 4Q15 OSS Project Roadmap
 ===
@@ -39,11 +50,11 @@ Dockercon EU 2015|Complete|Kenny
 4Q15 Projects|Complete|Clint
 RackHD P1|Complete|Kenny
 OpenStack Heat with Docker Swarm and REX-Ray|In Progress|Drew
+Mesos Frameworks + Persistence and PaaS|In Progress|Jonas
 Container Schedulers and Volume Pre-Emption|Proposed|Steve
 REX-Ray and SDS tools for containers|Proposed|Clint
 An Example of CI with {code} projects|Proposed|Kenny
-Containers and Cloud Native|Proposed|Josh
-\*aaS, SD*, and * as {code}|Proposed|Clint 
+
 
 
 
