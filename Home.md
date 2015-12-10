@@ -13,6 +13,7 @@ REX-Ray 0.4|Proposed||Updates to include security, client/server modes, profiles
 Application Demos|Proposed||Create demos of applications using persistence features
 Openstack Fuel Plugin for ScaleIO P2|Proposed||To be defined
 DevOps Repo Consolidation|Proposed||Consolidate things like Puppet modules to one repo
+SDS Lifecycle Management Tool|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 
 1Q16 OSS Project Roadmap
 ===
@@ -32,7 +33,6 @@ Name|Status|Issues|Description
 Openstack Fuel Plugin for ScaleIO|Active||Finish the Openstack Fuel Plugin for ScaleIO
 PaaS on Mesos with Volumes P1|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FPaaS%20on%20Mesos%20with%20Volumes)|Demonstrate other platforms on Mesos for managing applications with persistent storage
 External Volumes with Mesosphere and CF|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FExternal%20Volumes%20with%20Mesosphere%20and%20CF)|Create a special cloud formation template for deploying and configuring RR with Mesosphere
-SDS Lifecycle Management Tool|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 RackHD P1|Complete|[Issues](http://blog.emccode.com/2015/12/08/introducing-rackhd-automate-bare-metal/)|Support the initial OSS presence for RackHD
 Mesos Platform Training|Complete|[Here](https://github.com/emccode/training/tree/master/mesos-workshop)|Create workshop for Mesos platform including persistent storage
 Docker Platform Training 1.9|Complete|[Here](https://github.com/emccode/training/tree/master/docker-workshops/docker-storage-networking)|Update training to include new storage and networking features of the Docker platform
