@@ -1,4 +1,4 @@
-1Q16 Blog Posts
+1Q16 OSS Project Roadmap
 ===
 
 
@@ -15,7 +15,7 @@ Openstack Fuel Plugin for ScaleIO P2|Proposed||To be defined
 DevOps Repo Consolidation|Proposed||Consolidate things like Puppet modules to one repo
 SDS Lifecycle Management Tool|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 
-1Q16 OSS Project Roadmap
+1Q16 Blog Posts
 ===
 
 Title|Status|Owner
