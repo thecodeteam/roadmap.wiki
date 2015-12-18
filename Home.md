@@ -14,6 +14,7 @@ Application Demos|Proposed||Create demos of applications using persistence featu
 Openstack Fuel Plugin for ScaleIO P2|Proposed||To be defined
 DevOps Repo Consolidation|Proposed||Consolidate things like Puppet modules to one repo
 SDS Lifecycle Management Tool|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
+Openstack and Containers|||Still to be defined
 
 1Q16 Blog Posts
 ===
