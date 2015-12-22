@@ -1,20 +1,24 @@
-1Q16 OSS Project Roadmap
+2Q16 OSS Project Roadmap
 ===
-
 
 Name|Status|Issues|Description
 ---|---|---|---
-Mesos and Storage Scheduling P3|Proposed||Create a framework that provides external storage resources and manages the lifecycle of the storage platform as a distributed application
 RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
-RackHD with Docker Machine|Proposed||Create plugin for Docker Machine to for consuming physical resources from RackHD
-Jujucharms with ScaleIO|Proposed||Enable ScaleIO with Ubuntu Jujucharms
-PaaS on Mesos with Volumes P2|Proposed||Provide persistence for other application platforms on Mesos
-REX-Ray 0.4|Proposed||Updates to include security, client/server modes, profiles, and multiple drivers configs
-Application Demos|Proposed||Create demos of applications using persistence features
 Openstack Fuel Plugin for ScaleIO P2|Proposed||To be defined
-DevOps Repo Consolidation|Proposed||Consolidate things like Puppet modules to one repo
 SDS Lifecycle Management Tool|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
-Openstack and Containers|Proposed||Still to be defined
+
+1Q16 OSS Project Roadmap
+===
+
+Name|Status|Issues|Description
+---|---|---|---
+Mesos and Storage Scheduling P3|Approved||Create a framework that provides external storage resources and manages the lifecycle of the storage platform as a distributed application
+RackHD with Docker Machine|Approved||Create plugin for Docker Machine to for consuming physical resources from RackHD
+Jujucharms with ScaleIO|Approved||Enable ScaleIO with Ubuntu Jujucharms
+PaaS on Mesos with Volumes P2|Approved||Provide persistence for other application platforms on Mesos
+REX-Ray 0.4|Approved||Updates to include security, client/server modes, profiles, and multiple drivers configs
+Application Demos|Approved||Create demos of applications using persistence features
+DevOps Repo Consolidation|Approved||Consolidate things like Puppet modules to one repo
 
 1Q16 Blog Posts
 ===
