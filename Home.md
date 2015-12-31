@@ -18,7 +18,6 @@ Jujucharms with ScaleIO|Approved||Enable ScaleIO with Ubuntu Jujucharms
 PaaS on Mesos with Volumes P2|Approved||Provide persistence for other application platforms on Mesos
 REX-Ray 0.4|Approved||Updates to include security, client/server modes, profiles, and multiple drivers configs
 Application Demos|Approved||Create demos of applications using persistence features
-DevOps Repo Consolidation|Approved||Consolidate things like Puppet modules to one repo
 Docker LibStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
 
 1Q16 Blog Posts
@@ -82,3 +81,4 @@ Name|Status|Issues|Description
 ---|---|---|---
 Infrastructure Debt|15Q4|Active|[Issues](https://github.com/emccode/roadmap/labels/debt%2FInfrastructure)|Issues that don't drive value but are necessary
 Project Repo Cleanup|15Q4|Proposed|
+DevOps Repo Consolidation|Approved||Consolidate things like Puppet modules to one repo
