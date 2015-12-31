@@ -31,7 +31,7 @@ REX-Ray drivers|Approved||@codenrhoden @dvonthenen|Add new drivers to REX-Ray
 ECS and Cloud Foundry|Active||@spiegela|Create ECS service broker
 Application Demos|Approved||@jonasrosland|Create demos of applications using persistence features
 Docker LibStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
-
+REX-Ray with Config Mgmt|Active||@codenrhoden|Create plugins for Ansible, Puppet, and Chef for installing and configuring RR
 
 1Q16 Blog Posts
 ===
@@ -63,6 +63,7 @@ Mesos and Storage Scheduling P2|Complete|[Here](https://github.com/emccode/mesos
 Docker Swarm and Persistent Volumes|Complete|[Here](http://blog.emccode.com/2015/11/03/use-docker-swarm-with-a-data-persistence-layer/)|@jonasrosland|Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
 REX-Ray 0.3|Complete|[Here](https://github.com/emccode/rexray/releases/tag/v0.3.0)|@akutz|Add REX-Ray drivers and features.
 REX-Ray Doc updates|Complete|[Here](http://rexray.readthedocs.org/en/stable/)|@emccode|Update documentation for consumers and devs
+
 4Q15 Blog Posts
 ===
 
