@@ -52,7 +52,7 @@ Cloud Native Infrastructure|Proposed|Clint
 ===
 
 Name|Status|Issues|DRI|Description
----|---|---|---
+---|---|---|---|---
 Openstack Fuel Plugin for ScaleIO|Complete|[Here](http://blog.emccode.com/2015/12/15/scaleio-integration-with-mirantis-openstack/)|@adrianmo @msalem2|Finish the Openstack Fuel Plugin for ScaleIO
 PaaS on Mesos with Volumes P1|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FPaaS%20on%20Mesos%20with%20Volumes)|@jonasrosland|Demonstrate other platforms on Mesos for managing applications with persistent storage
 External Volumes with Mesosphere and CF|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FExternal%20Volumes%20with%20Mesosphere%20and%20CF)|@drumulonimbus|Create a special cloud formation template for deploying and configuring RR with Mesosphere
