@@ -23,6 +23,7 @@ Name|Status|Issues|DRI|Description
 ---|---|---|---|---
 Mesos and Storage Scheduling P3|Approved||@cantbewong @dvonthenen|Create a framework that provides external storage resources and manages the lifecycle of the storage platform as a distributed application
 RackHD with Docker Machine|Approved||@kacole2|Create plugin for Docker Machine to for consuming physical resources from RackHD
+RackHD P2 in containers|Active||@kacole2|Deploy RackHD with Docker tools
 Jujucharms with ScaleIO|Approved||@drumulonimbus|Enable ScaleIO with Ubuntu Jujucharms
 PaaS on Mesos with Volumes P2|Approved|||Provide persistence for other application platforms on Mesos
 REX-Ray 0.4|Approved||@akutz @clintonskitson|Updates to include security, client/server modes, profiles, and multiple drivers configs
