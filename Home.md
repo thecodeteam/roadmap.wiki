@@ -19,6 +19,7 @@ PaaS on Mesos with Volumes P2|Approved||Provide persistence for other applicatio
 REX-Ray 0.4|Approved||Updates to include security, client/server modes, profiles, and multiple drivers configs
 Application Demos|Approved||Create demos of applications using persistence features
 DevOps Repo Consolidation|Approved||Consolidate things like Puppet modules to one repo
+Docker LibStorage|Proposed|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
 
 1Q16 Blog Posts
 ===
@@ -44,7 +45,6 @@ Docker Platform Training 1.9|Complete|[Here](https://github.com/emccode/training
 Mesos and Storage Scheduling P2|Complete|[Here](https://github.com/emccode/mesos-module-dvdi/releases/tag/v0.3.0)|Updates to mesos-module-dvdi, for containerization and current versions.
 Docker Swarm and Persistent Volumes|Complete|[Here](http://blog.emccode.com/2015/11/03/use-docker-swarm-with-a-data-persistence-layer/)|Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
 REX-Ray 0.3|Complete|[Here](https://github.com/emccode/rexray/releases/tag/v0.3.0)|Add REX-Ray drivers and features.
-Docker LibStorage|Proposed|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
 
 4Q15 Blog Posts
 ===
