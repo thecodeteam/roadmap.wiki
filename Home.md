@@ -1,11 +1,11 @@
 2016 Themes
 ===
-- Containers != Cloud Native Applications
-- Enterprise - HA, Clustering, Security, Container Schedulers
-- The many modes of PaaS with Persistence
-- Stepping down the stack
-- * as {code}
-- Enabling all container runtimes and schedulers
+1. Enterprise - HA, Clustering, Security, Container Schedulers
+2. The many modes of PaaS with Persistence
+3. Containers != Cloud Native Applications
+4. Stepping down the stack
+5. * as {code}
+6. Enabling all container runtimes and schedulers
 
 2Q16 OSS Project Roadmap
 ===
