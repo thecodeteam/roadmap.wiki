@@ -29,10 +29,15 @@ Docker LibStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is
 
 Title|Status|Owner
 ---|---|---
+OpenStack Heat with Docker Swarm and REX-Ray|In Progress|Drew
+Mesos Frameworks + Persistence and PaaS|In Progress|Jonas
+Container Schedulers and Volume Pre-Emption|Proposed|Steve
+REX-Ray and SDS tools for containers|Proposed|Clint
+An Example of CI with {code} projects|Proposed|Kenny
 Containers and Cloud Native|Proposed|Josh
 \*aaS, SD*, and * as {code}|Proposed|Clint 
 Different flavors of PaaS with persistence|Proposed|Jonas
-
+Cloud Native Infrastructure|Proposed|Clint
 
 4Q15 OSS Project Roadmap
 ===
@@ -57,13 +62,6 @@ Title|Status|Owner
 Dockercon EU 2015|Complete|Kenny
 4Q15 Projects|Complete|Clint
 RackHD P1|Complete|Kenny
-OpenStack Heat with Docker Swarm and REX-Ray|In Progress|Drew
-Mesos Frameworks + Persistence and PaaS|In Progress|Jonas
-Container Schedulers and Volume Pre-Emption|Proposed|Steve
-REX-Ray and SDS tools for containers|Proposed|Clint
-An Example of CI with {code} projects|Proposed|Kenny
-
-
 
 
 3Q15 OSS Project Roadmap
