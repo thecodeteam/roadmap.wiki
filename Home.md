@@ -1,6 +1,6 @@
 2016 Themes
 ===
-- Containers != Cloud Native
+- Containers != Cloud Native Applications
 - Enterprise - HA, Clustering, Security, Container Schedulers
 - The many modes of PaaS with Persistence
 - Stepping down the stack
