@@ -27,8 +27,7 @@ RackHD P2 in containers|Active||@kacole2|Deploy RackHD with Docker tools
 Jujucharms with ScaleIO|Approved||@drumulonimbus|Enable ScaleIO with Ubuntu Jujucharms
 PaaS on Mesos with Volumes P2|Approved|||Provide persistence for other application platforms on Mesos
 REX-Ray 0.4|Approved||@akutz @clintonskitson|Updates to include security, client/server modes, profiles, and multiple drivers configs
-REX-Ray Ceph driver|Approved||@codenrhoden|Add Ceph driver to REX-Ray
-REX-Ray Fuse driver|Approved||@dvonthenen|Add Fuse driver to REX-Ray
+REX-Ray drivers|Approved||@codenrhoden @dvonthenen|Add new drivers to REX-Ray
 ECS and Cloud Foundry|Active||@spiegela|Create ECS service broker
 Application Demos|Approved||@jonasrosland|Create demos of applications using persistence features
 Docker LibStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
@@ -52,17 +51,17 @@ Cloud Native Infrastructure|Proposed|Clint
 4Q15 OSS Project Roadmap
 ===
 
-Name|Status|Issues|Description
+Name|Status|Issues|DRI|Description
 ---|---|---|---
-Openstack Fuel Plugin for ScaleIO|Complete|[Here](http://blog.emccode.com/2015/12/15/scaleio-integration-with-mirantis-openstack/)|Finish the Openstack Fuel Plugin for ScaleIO
-PaaS on Mesos with Volumes P1|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FPaaS%20on%20Mesos%20with%20Volumes)|Demonstrate other platforms on Mesos for managing applications with persistent storage
-External Volumes with Mesosphere and CF|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FExternal%20Volumes%20with%20Mesosphere%20and%20CF)|Create a special cloud formation template for deploying and configuring RR with Mesosphere
-RackHD P1|Complete|[Here](http://blog.emccode.com/2015/12/08/introducing-rackhd-automate-bare-metal/)|Support the initial OSS presence for RackHD
-Mesos Platform Training|Complete|[Here](https://github.com/emccode/training/tree/master/mesos-workshop)|Create workshop for Mesos platform including persistent storage
-Docker Platform Training 1.9|Complete|[Here](https://github.com/emccode/training/tree/master/docker-workshops/docker-storage-networking)|Update training to include new storage and networking features of the Docker platform
-Mesos and Storage Scheduling P2|Complete|[Here](https://github.com/emccode/mesos-module-dvdi/releases/tag/v0.3.0)|Updates to mesos-module-dvdi, for containerization and current versions.
-Docker Swarm and Persistent Volumes|Complete|[Here](http://blog.emccode.com/2015/11/03/use-docker-swarm-with-a-data-persistence-layer/)|Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
-REX-Ray 0.3|Complete|[Here](https://github.com/emccode/rexray/releases/tag/v0.3.0)|Add REX-Ray drivers and features.
+Openstack Fuel Plugin for ScaleIO|Complete|[Here](http://blog.emccode.com/2015/12/15/scaleio-integration-with-mirantis-openstack/)|@adrianmo @msalem2|Finish the Openstack Fuel Plugin for ScaleIO
+PaaS on Mesos with Volumes P1|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FPaaS%20on%20Mesos%20with%20Volumes)|@jonasrosland|Demonstrate other platforms on Mesos for managing applications with persistent storage
+External Volumes with Mesosphere and CF|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FExternal%20Volumes%20with%20Mesosphere%20and%20CF)|@drumulonimbus|Create a special cloud formation template for deploying and configuring RR with Mesosphere
+RackHD P1|Complete|[Here](http://blog.emccode.com/2015/12/08/introducing-rackhd-automate-bare-metal/)|@kacole2|Support the initial OSS presence for RackHD
+Mesos Platform Training|Complete|[Here](https://github.com/emccode/training/tree/master/mesos-workshop)|@cantbewong|Create workshop for Mesos platform including persistent storage
+Docker Platform Training 1.9|Complete|[Here](https://github.com/emccode/training/tree/master/docker-workshops/docker-storage-networking)|@kacole2|Update training to include new storage and networking features of the Docker platform
+Mesos and Storage Scheduling P2|Complete|[Here](https://github.com/emccode/mesos-module-dvdi/releases/tag/v0.3.0)|@cantbewong @dvonthenen|Updates to mesos-module-dvdi, for containerization and current versions.
+Docker Swarm and Persistent Volumes|Complete|[Here](http://blog.emccode.com/2015/11/03/use-docker-swarm-with-a-data-persistence-layer/)|@kacole2|Enable and demonstrate the usage of persistent Volumes in Docker Swarm.
+REX-Ray 0.3|Complete|[Here](https://github.com/emccode/rexray/releases/tag/v0.3.0)|@akutz|Add REX-Ray drivers and features.
 
 4Q15 Blog Posts
 ===
