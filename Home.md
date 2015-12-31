@@ -10,15 +10,19 @@ SDS Lifecycle Management Tool|Proposed||Build tool for declaratively managing li
 1Q16 OSS Project Roadmap
 ===
 
-Name|Status|Issues|Description
----|---|---|---
-Mesos and Storage Scheduling P3|Approved||Create a framework that provides external storage resources and manages the lifecycle of the storage platform as a distributed application
-RackHD with Docker Machine|Approved||Create plugin for Docker Machine to for consuming physical resources from RackHD
-Jujucharms with ScaleIO|Approved||Enable ScaleIO with Ubuntu Jujucharms
-PaaS on Mesos with Volumes P2|Approved||Provide persistence for other application platforms on Mesos
-REX-Ray 0.4|Approved||Updates to include security, client/server modes, profiles, and multiple drivers configs
-Application Demos|Approved||Create demos of applications using persistence features
-Docker LibStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
+Name|Status|Issues|DRI|Description
+---|---|---|---|---
+Mesos and Storage Scheduling P3|Approved||@cantbewong @dvonthenen|Create a framework that provides external storage resources and manages the lifecycle of the storage platform as a distributed application
+RackHD with Docker Machine|Approved||@kacole2|Create plugin for Docker Machine to for consuming physical resources from RackHD
+Jujucharms with ScaleIO|Approved||@drumulonimbus|Enable ScaleIO with Ubuntu Jujucharms
+PaaS on Mesos with Volumes P2|Approved|||Provide persistence for other application platforms on Mesos
+REX-Ray 0.4|Approved||@akutz @clintonskitson|Updates to include security, client/server modes, profiles, and multiple drivers configs
+REX-Ray Ceph driver|Approved||@codenrhoden|Add Ceph driver to REX-Ray
+REX-Ray Fuse driver|Approved||@dvonthenen|Add Fuse driver to REX-Ray
+ECS and Cloud Foundry|Active||@spiegela|Create ECS service broker
+Application Demos|Approved||@jonasrosland|Create demos of applications using persistence features
+Docker LibStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
+
 
 1Q16 Blog Posts
 ===
