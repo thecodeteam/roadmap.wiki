@@ -38,15 +38,15 @@ Docker LibStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is
 
 Title|Status|Owner
 ---|---|---
-OpenStack Heat with Docker Swarm and REX-Ray|In Progress|Drew
-Mesos Frameworks + Persistence and PaaS|In Progress|Jonas
-Container Schedulers and Volume Pre-Emption|Proposed|Steve
-REX-Ray and SDS tools for containers|Proposed|Clint
-An Example of CI with {code} projects|Proposed|Kenny
-Containers and Cloud Native|Proposed|Josh
-\*aaS, SD*, and * as {code}|Proposed|Clint 
-Different flavors of PaaS with persistence|Proposed|Jonas
-Cloud Native Infrastructure|Proposed|Clint
+OpenStack Heat with Docker Swarm and REX-Ray|In Progress|@drumulonimbus
+Mesos Frameworks + Persistence and PaaS|In Progress|@jonasrosland
+Container Schedulers and Volume Pre-Emption|Proposed|@cantbewong
+REX-Ray and SDS tools for containers|Proposed|@clintonskitson
+An Example of CI with {code} projects|Proposed|@kacole2
+Containers and Cloud Native|Proposed|@koensayr
+\*aaS, SD*, and * as {code}|Proposed|@clintonskitson
+Different flavors of PaaS with persistence|Proposed|@jonasrosland
+Cloud Native Infrastructure|Proposed|@clintonskitson
 
 4Q15 OSS Project Roadmap
 ===
@@ -68,21 +68,21 @@ REX-Ray 0.3|Complete|[Here](https://github.com/emccode/rexray/releases/tag/v0.3.
 
 Title|Status|Owner
 ---|---|---
-Dockercon EU 2015|Complete|Kenny
-4Q15 Projects|Complete|Clint
-RackHD P1|Complete|Kenny
+Dockercon EU 2015|Complete|@kacole2
+4Q15 Projects|Complete|@clintonskitson
+RackHD P1|Complete|@kacole2
 
 
 3Q15 OSS Project Roadmap
 ===
 
-Name|Status|Issues|Description
----|---|---|---
-Docker and Storage Scheduling|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+and+Storage+Scheduling%22)|Enable a seamless experience for a Hyper-Converged pure Docker platform with ScaleIO as it’s storage layer.
-Mesos and Storage Scheduling P1|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FMesos+and+Storage+Scheduling%22)|Create the ability to consume external volumes with any Mesos framework.
-Mesos and Docker Persistent Volumes|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FMesos+and+Docker+Persistent+Volumes%22)|Enable persistent storage for containers to be consumed through Volume based storage for Docker.
-Cloud Formation and Storage Scheduling|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FCloud+Formation+and+Storage+Scheduling%22)|Enable storage scheduling to be performed for Docker during deployment
-REX-Ray 0.2|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A"project%2FREX-Ray+0.2")|Updates to include OSS best practices alignment, testing, and framework updates.
+Name|Status|Issues|DRI|Description
+---|---|---|---|---
+Docker and Storage Scheduling|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+and+Storage+Scheduling%22)|@kacole2|Enable a seamless experience for a Hyper-Converged pure Docker platform with ScaleIO as it’s storage layer.
+Mesos and Storage Scheduling P1|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FMesos+and+Storage+Scheduling%22)|@cantbewong|Create the ability to consume external volumes with any Mesos framework.
+Mesos and Docker Persistent Volumes|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FMesos+and+Docker+Persistent+Volumes%22)|@jonasrosland|Enable persistent storage for containers to be consumed through Volume based storage for Docker.
+Cloud Formation and Storage Scheduling|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FCloud+Formation+and+Storage+Scheduling%22)|@drumulonimbus|Enable storage scheduling to be performed for Docker during deployment
+REX-Ray 0.2|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A"project%2FREX-Ray+0.2")|@akutz|Updates to include OSS best practices alignment, testing, and framework updates.
 
 
 Debt
