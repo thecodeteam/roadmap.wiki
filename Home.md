@@ -41,6 +41,7 @@ Title|Status|Week|Owner
 ---|---|---|---
 15Q4 and 16Q1|In Progress|Jan-04|@clintonskitson
 REX-Ray 0.3 with VirtualBox|In Progress|Jan-04|@clintonskitson
+CF, ECS, and Service Broker|In Progress|Jan-11|@spiegela
 OpenStack Heat with Docker Swarm and REX-Ray|In Progress|Jan-11|@drumulonimbus
 Container Schedulers and Volume Pre-Emption|Proposed|Jan-11|@cantbewong
 Mesos Frameworks + Persistence and PaaS|In Progress|Jan-11|@jonasrosland
