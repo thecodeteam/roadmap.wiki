@@ -37,17 +37,18 @@ REX-Ray with Config Mgmt|Approved||@codenrhoden|Create plugins for Ansible, Pupp
 1Q16 Blog Posts
 ===
 
-Title|Status|Owner
----|---|---
-OpenStack Heat with Docker Swarm and REX-Ray|In Progress|@drumulonimbus
-Mesos Frameworks + Persistence and PaaS|In Progress|@jonasrosland
-Container Schedulers and Volume Pre-Emption|Proposed|@cantbewong
-REX-Ray and SDS tools for containers|Proposed|@clintonskitson
-An Example of CI with {code} projects|Proposed|@kacole2
-Containers and Cloud Native|Proposed|@koensayr
-\*aaS, SD*, and * as {code}|Proposed|@clintonskitson
-Different flavors of PaaS with persistence|Proposed|@jonasrosland
-Cloud Native Infrastructure|Proposed|@clintonskitson
+Title|Status|Week|Owner
+---|---|---|---
+15Q4 and 16Q1|In Progress|Jan-04|@clintonskitson
+REX-Ray 0.3 with VirtualBox|In Progress|Jan-04|@clintonskitson
+OpenStack Heat with Docker Swarm and REX-Ray|In Progress|Jan-11|@drumulonimbus
+Container Schedulers and Volume Pre-Emption|Proposed|Jan-11|@cantbewong
+Mesos Frameworks + Persistence and PaaS|In Progress|Jan-11|@jonasrosland
+Different flavors of PaaS with persistence|Proposed|Jan-18|@jonasrosland
+An Example of CI with {code} projects|Proposed||@kacole2
+Containers and Cloud Native|Proposed||@koensayr
+\*aaS, SD*, and * as {code}|Proposed||@clintonskitson
+Cloud Native Infrastructure|Proposed||@clintonskitson
 
 4Q15 OSS Project Roadmap
 ===
