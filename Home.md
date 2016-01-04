@@ -44,9 +44,9 @@ Title|Status|Week|Owner
 REX-Ray 0.3 with VirtualBox|In Progress|Jan-04|@clintonskitson
 CF, ECS, and Service Broker|In Progress|Jan-11|@spiegela
 OpenStack Heat with Docker Swarm and REX-Ray|In Progress|Jan-11|@drumulonimbus
-Container Schedulers and Volume Pre-Emption|Proposed|Jan-11|@cantbewong
-Mesos Frameworks + Persistence and PaaS|In Progress|Jan-11|@jonasrosland
-Different flavors of PaaS with persistence|Proposed|Jan-18|@jonasrosland
+Container Schedulers and Volume Pre-Emption|Proposed|Jan-18|@cantbewong
+Mesos Frameworks + Persistence and PaaS|In Progress|Jan-18|@jonasrosland
+Different flavors of PaaS with persistence|Proposed|Jan-25|@jonasrosland
 An Example of CI with {code} projects|Proposed||@kacole2
 Containers and Cloud Native|Proposed||@koensayr
 \*aaS, SD*, and * as {code}|Proposed||@clintonskitson
