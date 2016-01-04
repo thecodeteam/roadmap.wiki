@@ -2,6 +2,7 @@
 ===
 1. Containers and Persistence
 2. Enterprise - HA, Clustering, Security, Container Schedulers
+3. Un-Structured looks like Structured and vice versa
 3. The many modes of PaaS with Persistence
 4. Containers != Cloud Native Applications
 5. Stepping down the stack
