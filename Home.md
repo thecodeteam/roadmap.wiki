@@ -47,7 +47,7 @@ OpenStack Heat with Docker Swarm and REX-Ray|In Progress|Jan-11|@drumulonimbus
 Container Schedulers and Volume Pre-Emption|Proposed|Jan-18|@cantbewong
 Mesos Frameworks + Persistence and PaaS|In Progress|Jan-18|@jonasrosland
 Different flavors of PaaS with persistence|Proposed|Jan-25|@jonasrosland
-RackHD P2|Proposed|Feb-1|@kacole2
+Using RackHD with OS, CF, and Docker P2|Proposed|Feb-1|@kacole2
 REX-Ray and Automation|Proposed|Feb-1|@trhoden
 An Example of CI with {code} projects|Proposed||@kacole2
 Containers and Cloud Native|Proposed||@koensayr
