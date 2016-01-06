@@ -30,7 +30,7 @@ Jujucharms with ScaleIO|Approved||@drumulonimbus|Enable ScaleIO with Ubuntu Juju
 PaaS on Mesos with Volumes P2|Approved|||Provide persistence for other application platforms on Mesos
 REX-Ray 0.4|Approved||@akutz @clintonskitson|Updates to include security, client/server modes, profiles, and multiple drivers configs
 REX-Ray drivers|Approved||@codenrhoden @dvonthenen|Add new drivers to REX-Ray
-ECS and Cloud Foundry|Active|[Here](https://github.com/spiegela/ecs-cf-service-broker)|@spiegela|Create ECS service broker
+ECS and Cloud Foundry|Complete|[Here](http://blog.emccode.com/2016/01/05/emc-ecs-with-cloud-foundry/)|@spiegela|Create ECS service broker
 Application Demos|Approved||@jonasrosland|Create demos of applications using persistence features
 Docker LibStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
 REX-Ray with Config Mgmt|Active||@codenrhoden|Create plugins for Ansible, Puppet, and Chef for installing and configuring RR
@@ -42,7 +42,7 @@ Title|Status|Week|Owner
 ---|---|---|---
 15Q4 and 16Q1|In Progress|Jan-04|@clintonskitson
 REX-Ray 0.3 with VirtualBox|In Progress|Jan-04|@clintonskitson
-CF, ECS, and Service Broker|In Progress|Jan-11|@spiegela
+CF, ECS, and Service Broker|Complete|Jan-11|@spiegela
 OpenStack Heat with Docker Swarm and REX-Ray|In Progress|Jan-11|@drumulonimbus
 Container Schedulers and Volume Pre-Emption|Proposed|Jan-18|@cantbewong
 Mesos Frameworks + Persistence and PaaS|In Progress|Jan-18|@jonasrosland
