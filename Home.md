@@ -41,7 +41,7 @@ REX-Ray with Config Mgmt|Active||@codenrhoden|Create plugins for Ansible, Puppet
 Title|Status|Week|Owner
 ---|---|---|---
 CF, ECS, and Service Broker|Complete|Jan-04|@spiegela
-REX-Ray 0.3 with VirtualBox|In Progress|Jan-04|@clintonskitson
+REX-Ray 0.3 with VirtualBox|Complete|Jan-04|@clintonskitson
 15Q4 and 16Q1|In Progress|Jan-11|@clintonskitson
 OpenStack Heat with Docker Swarm and REX-Ray|In Progress|Jan-11|@drumulonimbus
 Container Schedulers and Volume Pre-Emption|Proposed|Jan-18|@cantbewong
