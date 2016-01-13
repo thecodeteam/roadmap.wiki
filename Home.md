@@ -42,8 +42,9 @@ Title|Status|Week|Owner
 ---|---|---|---
 CF, ECS, and Service Broker|Complete|Jan-04|@spiegela
 REX-Ray 0.3 with VirtualBox|Complete|Jan-04|@clintonskitson
-15Q4 and 16Q1|In Progress|Jan-11|@clintonskitson
+mesos-module-dvdi 0.4.0|In Progress|Jan-11|@cantbewong
 OpenStack Heat with Docker Swarm and REX-Ray|In Progress|Jan-11|@drumulonimbus
+15Q4 and 16Q1|In Progress|Jan-18|@clintonskitson
 Container Schedulers and Volume Pre-Emption|Proposed|Jan-18|@cantbewong
 Mesos Frameworks + Persistence and PaaS|In Progress|Jan-18|@jonasrosland
 Different flavors of PaaS with persistence|Proposed|Jan-25|@jonasrosland
