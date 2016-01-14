@@ -2,12 +2,13 @@
 ===
 1. Containers and Persistence
 2. Enterprise - HA, Clustering, Security, Container Schedulers
-3. Un-Structured looks like Structured and vice versa
-3. The many modes of PaaS with Persistence
-4. Containers != Cloud Native Applications
-5. Stepping down the stack
-6. * as {code}
-7. Enabling all container runtimes and schedulers
+3. Containers applications better and more secure
+4. Un-Structured looks like Structured and vice versa
+5. The many modes of PaaS with Persistence
+6. Containers != Cloud Native Applications
+7. Stepping down the stack
+8. * as {code}
+9. Enabling all container runtimes and schedulers
 
 2Q16 OSS Project Roadmap
 ===
