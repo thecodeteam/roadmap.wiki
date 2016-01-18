@@ -43,7 +43,7 @@ Title|Status|Week|Owner
 ---|---|---|---
 CF, ECS, and Service Broker|Complete|Jan-04|@spiegela
 REX-Ray 0.3 with VirtualBox|Complete|Jan-04|@clintonskitson
-mesos-module-dvdi 0.4.0|In Progress|Jan-11|@cantbewong
+mesos-module-dvdi 0.4.0|Complete|Jan-11|@cantbewong
 REX-Ray and Docker Toolbox|In Progress|Jan-18|@clintonskitson
 15Q4 and 16Q1|In Progress|Jan-18|@clintonskitson
 Mesos Frameworks + Persistence and PaaS|In Progress|Jan-18|@jonasrosland
