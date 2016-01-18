@@ -2,7 +2,7 @@
 ===
 1. Containers and Persistence
 2. Enterprise - HA, Clustering, Security, Container Schedulers
-3. Containers applications better and more secure
+3. Containers make applications better and more secure
 4. Un-Structured looks like Structured and vice versa
 5. The many modes of PaaS with Persistence
 6. Containers != Cloud Native Applications
