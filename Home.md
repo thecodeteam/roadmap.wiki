@@ -44,9 +44,9 @@ Title|Status|Week|Owner
 CF, ECS, and Service Broker|Complete|Jan-04|@spiegela
 REX-Ray 0.3 with VirtualBox|Complete|Jan-04|@clintonskitson
 mesos-module-dvdi 0.4.0|Complete|Jan-11|@cantbewong
-REX-Ray and Docker Toolbox|In Progress|Jan-18|@clintonskitson
+REX-Ray and Docker Toolbox|Complete|Jan-18|@clintonskitson
 15Q4 and 16Q1|In Progress|Jan-18|@clintonskitson
-Mesos Frameworks + Persistence and PaaS|In Progress|Jan-18|@jonasrosland
+Mesos Frameworks + Persistence and PaaS|Complete|Jan-18|@jonasrosland
 OpenStack Heat with Docker Swarm and REX-Ray|In Progress|Jan-25|@drumulonimbus
 Different flavors of PaaS with persistence|Proposed|Jan-25|@jonasrosland
 Using RackHD with OS, CF, and Docker P2|Proposed|Feb-1|@kacole2
