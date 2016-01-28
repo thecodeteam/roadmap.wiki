@@ -3,7 +3,7 @@
    - Shows functionality from a {code} blog post or video
     - Does not include continuous integration requirements
  - A project repo?
-  - Should always point to proper repo where demo is
+   - Should always point to proper repo where demo is
 - What deserves a dedicated repo? 
  - Can use continuous integration
  - Directly to config mgmt saas portal through Github should be in their own repo, ie. configtool-project
