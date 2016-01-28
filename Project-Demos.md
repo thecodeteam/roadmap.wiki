@@ -1,7 +1,7 @@
 - What type of automation should exist
  - Under the {code} repos?
-  - Shows functionality from a {code} blog post or video
-  - Does not include continuous integration requirements
+   - Shows functionality from a {code} blog post or video
+   - Does not include continuous integration requirements
  - A project repo?
   - Should always point to proper repo where demo is
 - What deserves a dedicated repo? 
