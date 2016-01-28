@@ -9,3 +9,4 @@
  - /puppet-scaleio
  - /ansible-scaleio
  - /vagrant
+ - /compose
