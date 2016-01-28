@@ -1,0 +1,9 @@
+- What type of automation should exist under the code repos?
+ - Shows functionality from a {code} blog post or video
+ - Does not include continuous integration requirements
+- What type of automation should exist under a project repo?
+ - Should always point to proper repo where demo is
+- Where should it go? Things that are continuous integration enabled or tie directly to config mgmt saas portal through Github should be in their own repo, ie. configtool-project
+ - /puppet-scaleio
+ - /ansible-scaleio
+ - /vagrant
