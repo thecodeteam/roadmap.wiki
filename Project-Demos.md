@@ -10,4 +10,4 @@
  - /ansible-scaleio
  - /vagrant
  - /compose
- - /dockerimages
+ - /docker
