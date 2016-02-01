@@ -49,6 +49,7 @@ Mesos Frameworks + Persistence and PaaS|Complete|Jan-18|@jonasrosland
 OpenStack Heat with Docker Swarm and REX-Ray|Complete|Jan-25|@drumulonimbus
 Different flavors of PaaS with persistence|Proposed|Feb-1|
 15Q4 and 16Q1|Proposed|Feb-1|@clintonskitson
+State of persistence in the eco-system|Proposed|Feb-8|@clintonskitson
 Containers and NFS the right way|Proposed|Feb-8|@clintonskitson
 Using RackHD with OS, CF, and Docker P2|Proposed|Feb-8|@kacole2
 REX-Ray and Automation|Proposed|Feb-8|@codenrhoden
