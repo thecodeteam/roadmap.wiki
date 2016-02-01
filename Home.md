@@ -47,11 +47,11 @@ mesos-module-dvdi 0.4.0|Complete|Jan-11|@cantbewong
 REX-Ray and Docker Toolbox|Complete|Jan-18|@clintonskitson
 Mesos Frameworks + Persistence and PaaS|Complete|Jan-18|@jonasrosland
 OpenStack Heat with Docker Swarm and REX-Ray|Complete|Jan-25|@drumulonimbus
-Containers and NFS the right way|Proposed|Feb-1|@clintonskitson
-15Q4 and 16Q1|Proposed|Feb-1|@clintonskitson
 Different flavors of PaaS with persistence|Proposed|Feb-1|
-Using RackHD with OS, CF, and Docker P2|Proposed|Feb-1|@kacole2
-REX-Ray and Automation|Proposed|Feb-1|@codenrhoden
+15Q4 and 16Q1|Proposed|Feb-1|@clintonskitson
+Containers and NFS the right way|Proposed|Feb-8|@clintonskitson
+Using RackHD with OS, CF, and Docker P2|Proposed|Feb-8|@kacole2
+REX-Ray and Automation|Proposed|Feb-8|@codenrhoden
 An Example of CI with {code} projects|Proposed||@kacole2
 Containers and Cloud Native|Proposed||@koensayr
 \*aaS, SD*, and * as {code}|Proposed||@clintonskitson
