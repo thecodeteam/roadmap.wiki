@@ -33,7 +33,7 @@ REX-Ray drivers|Approved||@codenrhoden @dvonthenen|Add new drivers to REX-Ray
 ECS and Cloud Foundry|Complete|[Here](http://blog.emccode.com/2016/01/05/emc-ecs-with-cloud-foundry/)|@spiegela|Create ECS service broker
 Application Demos|Approved||@jonasrosland|Create demos of applications using persistence features
 Docker LibStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
-REX-Ray with Config Mgmt|Active||@codenrhoden|Create plugins for Ansible, Puppet, and Chef for installing and configuring RR
+REX-Ray with Config Mgmt|Active||@codenrhoden|Create plugins for Ansible and Puppet for installing and configuring RR
 External Volumes with Mesosphere and CF|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FExternal%20Volumes%20with%20Mesosphere%20and%20CF)||Create a special cloud formation template for deploying and configuring RR with Mesosphere
 
 1Q16 Blog Posts
