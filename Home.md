@@ -48,13 +48,14 @@ REX-Ray and Docker Toolbox|Complete|Jan-18|@clintonskitson
 Mesos Frameworks + Persistence and PaaS|Complete|Jan-18|@jonasrosland
 OpenStack Heat with Docker Swarm and REX-Ray|Complete|Jan-25|@drumulonimbus
 Scale conference|Active|Feb-1|@cantbewong
-Different flavors of PaaS with persistence|Proposed|Feb-1|
-15Q4 and 16Q1|Proposed|Feb-1|@clintonskitson
+Docker 1.10 and Volumes|Active|Feb-1|@kacole2
+Different flavors of PaaS with persistence|Proposed|Feb-8|
+15Q4 and 16Q1|Proposed|Feb-8|@clintonskitson
 State of persistence in the eco-system|Proposed|Feb-8|@clintonskitson
-Elasticsearch and External Volumes with Mesos|Active|Feb-8|@dvonthenen
 Containers and NFS the right way|Proposed|Feb-8|@clintonskitson
 Using RackHD with OS, CF, and Docker P2|Proposed|Feb-8|@kacole2
 REX-Ray and Automation|Proposed|Feb-8|@codenrhoden
+Elasticsearch and External Volumes with Mesos|Active|Feb-15|@dvonthenen
 An Example of CI with {code} projects|Proposed||@kacole2
 Containers and Cloud Native|Proposed||@koensayr
 \*aaS, SD*, and * as {code}|Proposed||@clintonskitson
