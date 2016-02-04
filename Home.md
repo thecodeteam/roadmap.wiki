@@ -51,6 +51,7 @@ Scale conference|Active|Feb-1|@cantbewong
 Different flavors of PaaS with persistence|Proposed|Feb-1|
 15Q4 and 16Q1|Proposed|Feb-1|@clintonskitson
 State of persistence in the eco-system|Proposed|Feb-8|@clintonskitson
+Elasticsearch and External Volumes with Mesos|Active|Feb-8|@dvonthenen
 Containers and NFS the right way|Proposed|Feb-8|@clintonskitson
 Using RackHD with OS, CF, and Docker P2|Proposed|Feb-8|@kacole2
 REX-Ray and Automation|Proposed|Feb-8|@codenrhoden
