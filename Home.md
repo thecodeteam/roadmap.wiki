@@ -55,6 +55,7 @@ State of persistence in the eco-system|Proposed|Feb-8|@clintonskitson
 Containers and NFS the right way|Proposed|Feb-8|@clintonskitson
 Using RackHD with OS, CF, and Docker P2|Proposed|Feb-8|@kacole2
 REX-Ray and Automation|Proposed|Feb-8|@codenrhoden
+Docker Swarm 1.1, Docker Machine, and Persistence|Feb-15|
 Elasticsearch and External Volumes with Mesos|Active|Feb-15|@dvonthenen
 An Example of CI with {code} projects|Proposed||@kacole2
 Containers and Cloud Native|Proposed||@koensayr
