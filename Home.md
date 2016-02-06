@@ -47,8 +47,8 @@ mesos-module-dvdi 0.4.0|Complete|Jan-11|@cantbewong
 REX-Ray and Docker Toolbox|Complete|Jan-18|@clintonskitson
 Mesos Frameworks + Persistence and PaaS|Complete|Jan-18|@jonasrosland
 OpenStack Heat with Docker Swarm and REX-Ray|Complete|Jan-25|@drumulonimbus
-Scale conference|Active|Feb-1|@cantbewong
-Docker 1.10 and Volumes|Active|Feb-1|@kacole2
+Scale conference|Complete|Feb-1|@cantbewong
+Docker 1.10 and Volumes|Complete|Feb-1|@kacole2
 Different flavors of PaaS with persistence|Proposed|Feb-8|
 15Q4 and 16Q1|Proposed|Feb-8|@clintonskitson
 State of persistence in the eco-system|Proposed|Feb-8|@clintonskitson
