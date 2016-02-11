@@ -49,18 +49,19 @@ Mesos Frameworks + Persistence and PaaS|Complete|Jan-18|@jonasrosland
 OpenStack Heat with Docker Swarm and REX-Ray|Complete|Jan-25|@drumulonimbus
 Scale conference|Complete|Feb-1|@cantbewong
 Docker 1.10 and Volumes|Complete|Feb-1|@kacole2
-Different flavors of PaaS with persistence|Proposed|Feb-8|
-15Q4 and 16Q1|Proposed|Feb-8|@clintonskitson
-State of persistence in the eco-system|Proposed|Feb-8|@clintonskitson
-Containers and NFS the right way|Proposed|Feb-8|@clintonskitson
-Using RackHD with OS, CF, and Docker P2|Proposed|Feb-8|@kacole2
 REX-Ray and Automation|Complete|Feb-8|@codenrhoden
-Docker Swarm 1.1, Docker Machine, and Persistence|Feb-15|
-Elasticsearch and External Volumes with Mesos|Active|Feb-15|@dvonthenen
+Heard of mesos-playa?|In Progress|Feb-8|@clintonskitson
+Docker Swarm 1.1, Docker Machine, and Persistence|In Progress|Feb-15|@clintonskitson
+Persistence and Elasticsearch framework for Mesos|In Progress|Feb-15|@dvonthenen
+Different flavors of PaaS with persistence|Proposed|Feb-15|@clintonskitson
+Containers and NFS the right way|Proposed|Feb-15|@clintonskitson
+State of persistence in the eco-system|Proposed|Feb-22|@clintonskitson
+Using RackHD with OS, CF, and Docker P2|Proposed|Feb-22|@kacole2
+15Q4 and 16Q1|Proposed|Feb-22|@clintonskitson
 An Example of CI with {code} projects|Proposed||@kacole2
 Containers and Cloud Native|Proposed||@koensayr
-\*aaS, SD*, and * as {code}|Proposed||@clintonskitson
-Cloud Native Infrastructure|Proposed||@clintonskitson
+\*aaS, SD*, and * as {code}|Proposed||
+Cloud Native Infrastructure|Proposed||
 
 4Q15 OSS Project Roadmap
 ===
