@@ -55,6 +55,7 @@ Docker Swarm 1.1, Docker Machine, and Persistence|In Progress|Feb-15|@clintonski
 Persistence and Elasticsearch framework for Mesos|In Progress|Feb-15|@dvonthenen
 Different flavors of PaaS with persistence|Proposed|Feb-15|@clintonskitson
 Containers and NFS the right way|Proposed|Feb-15|@clintonskitson
+REX-ray Modules|Proposed|Feb-15|
 State of persistence in the eco-system|Proposed|Feb-22|@clintonskitson
 Using RackHD with OS, CF, and Docker P2|Proposed|Feb-22|@kacole2
 15Q4 and 16Q1|Proposed|Feb-22|@clintonskitson
