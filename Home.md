@@ -9,7 +9,6 @@
 7. Stepping down the stack
 8. Containers != Cloud Native Applications
 9. Un-Structured looks like Structured and vice versa
-10. Containers make applications better and more secure
 
 2Q16 OSS Project Roadmap
 ===
