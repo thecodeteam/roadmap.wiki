@@ -2,7 +2,7 @@
 ===
 1. Persistent applications and containers
 2. Container runtimes native with storage
-3. Enabling all container runtimes and schedulers with persistence
+3. Global storage scheduling for all container platforms
 4. Containers and Enterprise - HA, Clustering, Security, Container Schedulers
 5. The many modes of PaaS with Persistence
 6. * as {code}
