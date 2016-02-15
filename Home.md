@@ -54,6 +54,8 @@ REX-Ray and Automation|Complete|Feb-8|@codenrhoden
 Heard of mesos-playa?|Complete|Feb-8|@clintonskitson
 Persistence and Elasticsearch framework for Mesos|In Progress|Feb-15|@dvonthenen
 Strategy - Mesos|In Progress|Feb-15|@clintonskitson
+What is juju and storage opp|In Progress|Feb-22|@drumonlibus
+CF and Mesos|In Progress|Feb-27|@codenrhoden
 Strategy - REX-Ray|Proposed|Feb-22|@clintonskitson
 Docker Swarm 1.1, Docker Machine, and Persistence|In Progress|Feb-22|@clintonskitson
 Different flavors of PaaS with persistence|Proposed|Feb-22|@clintonskitson
