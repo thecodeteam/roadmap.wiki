@@ -51,12 +51,13 @@ OpenStack Heat with Docker Swarm and REX-Ray|Complete|Jan-25|@drumulonimbus
 Scale conference|Complete|Feb-1|@cantbewong
 Docker 1.10 and Volumes|Complete|Feb-1|@kacole2
 REX-Ray and Automation|Complete|Feb-8|@codenrhoden
-Heard of mesos-playa?|In Progress|Feb-8|@clintonskitson
-Docker Swarm 1.1, Docker Machine, and Persistence|In Progress|Feb-15|@clintonskitson
+Heard of mesos-playa?|Complete|Feb-8|@clintonskitson
 Persistence and Elasticsearch framework for Mesos|In Progress|Feb-15|@dvonthenen
-Different flavors of PaaS with persistence|Proposed|Feb-15|@clintonskitson
-Containers and NFS the right way|Proposed|Feb-15|@clintonskitson
-REX-ray Modules|Proposed|Feb-15|
+Strategy - Mesos|In Progress|Feb-15|@clintonskitson
+Strategy - REX-Ray|Proposed|Feb-22|@clintonskitson
+Docker Swarm 1.1, Docker Machine, and Persistence|In Progress|Feb-22|@clintonskitson
+Different flavors of PaaS with persistence|Proposed|Feb-22|@clintonskitson
+Containers and NFS the right way|Proposed|Feb-22|@clintonskitson
 State of persistence in the eco-system|Proposed|Feb-22|@clintonskitson
 Using RackHD with OS, CF, and Docker P2|Proposed|Feb-22|@kacole2
 15Q4 and 16Q1|Proposed|Feb-22|@clintonskitson
