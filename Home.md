@@ -18,6 +18,8 @@ Name|Status|Issues|Description
 RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
 Openstack Fuel Plugin for ScaleIO P2|Proposed||To be defined
 SDS Lifecycle Management Tool|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
+PaaS on Mesos with Volumes P2|Approved||Provide persistence for other application platforms on Mesos
+REX-Ray drivers|Approved|@codenrhoden @dvonthenen|Add new drivers to REX-Ray
 
 1Q16 OSS Project Roadmap
 ===
@@ -26,16 +28,13 @@ Name|Status|Issues|DRI|Description
 ---|---|---|---|---
 Mesos and Storage Scheduling P3|Approved||@cantbewong @dvonthenen|Create a framework that provides external storage resources and manages the lifecycle of the storage platform as a distributed application
 RackHD with Docker Machine|Approved||@kacole2|Create plugin for Docker Machine to for consuming physical resources from RackHD
-RackHD P2 in containers|Active||@kacole2|Deploy RackHD with Docker tools
 Jujucharms with ScaleIO|Approved||@drumulonimbus|Enable ScaleIO with Ubuntu Jujucharms
-PaaS on Mesos with Volumes P2|Approved|||Provide persistence for other application platforms on Mesos
 REX-Ray 0.4|Approved||@akutz @clintonskitson|Updates to include security, client/server modes, profiles, and multiple drivers configs
-REX-Ray drivers|Approved||@codenrhoden @dvonthenen|Add new drivers to REX-Ray
 ECS and Cloud Foundry|Complete|[Here](http://blog.emccode.com/2016/01/05/emc-ecs-with-cloud-foundry/)|@spiegela|Create ECS service broker
 Application Demos|Approved||@jonasrosland|Create demos of applications using persistence features
 Docker LibStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
 REX-Ray with Config Mgmt|Complete|[Here](http://blog.emccode.com/2016/02/09/automating-docker-swarm-and-rex-ray-installs-in-gce-with-ansible/)|@codenrhoden|Create plugins for Ansible and Puppet for installing and configuring RR
-External Volumes with Mesosphere and CF|Active|[Issues](https://github.com/emccode/roadmap/labels/project%2FExternal%20Volumes%20with%20Mesosphere%20and%20CF)||Create a special cloud formation template for deploying and configuring RR with Mesosphere
+External Volumes with Mesosphere and CF|Paused|[Issues](https://github.com/emccode/roadmap/labels/project%2FExternal%20Volumes%20with%20Mesosphere%20and%20CF)||Create a special cloud formation template for deploying and configuring RR with Mesosphere
 
 1Q16 Blog Posts
 ===
