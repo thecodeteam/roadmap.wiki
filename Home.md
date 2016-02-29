@@ -52,11 +52,13 @@ Scale conference|Complete|Feb-1|@cantbewong
 Docker 1.10 and Volumes|Complete|Feb-1|@kacole2
 REX-Ray and Automation|Complete|Feb-8|@codenrhoden
 Heard of mesos-playa?|Complete|Feb-8|@clintonskitson
-Persistence and Elasticsearch framework for Mesos|In Progress|Feb-15|@dvonthenen
-Strategy - Mesos|In Progress|Feb-15|@clintonskitson
-What is juju and storage opp|In Progress|Feb-22|@drumonlibus
-CF and Mesos|In Progress|Feb-27|@codenrhoden
-Strategy - REX-Ray|Proposed|Feb-22|@clintonskitson
+Persistence and Elasticsearch framework for Mesos|Complete|Feb-15|@dvonthenen
+Challenges with Containers Part 1|Complete|Feb-22|@koensayr
+Kubernetes & REX-Ray|In Progress|Feb-29|@clintonskitson
+What is juju and storage opp|In Progress|Feb-29|@drumonlibus
+CF and Mesos|In Progress|Feb-29|@codenrhoden
+Strategy - Mesos|In Progress|Mar-6|@clintonskitson
+Strategy - REX-Ray|Proposed|Mar-6|@clintonskitson
 Docker Swarm 1.1, Docker Machine, and Persistence|In Progress|Feb-22|@clintonskitson
 Different flavors of PaaS with persistence|Proposed|Feb-22|@clintonskitson
 Containers and NFS the right way|Proposed|Feb-22|@clintonskitson
