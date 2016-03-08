@@ -28,8 +28,8 @@ Name|Status|Issues|DRI|Description
 ---|---|---|---|---
 Mesos and Storage Scheduling P3|Approved||@cantbewong @dvonthenen|Create a framework that provides external storage resources and manages the lifecycle of the storage platform as a distributed application
 RackHD with Docker Machine|Approved||@kacole2|Create plugin for Docker Machine to for consuming physical resources from RackHD
-Kubernetes with REX-Ray|Approved||@clintonskitson|Demo RR with Kubernetes
-Jujucharms with ScaleIO|Approved||@drumulonimbus|Enable ScaleIO with Ubuntu Jujucharms
+Kubernetes with REX-Ray|Complete|[here](http://blog.emccode.com/2016/03/03/docker-toolbox-with-kubernetes-rex-ray-and-persistent-volumes/)|@clintonskitson|Demo RR with Kubernetes
+Jujucharms with ScaleIO|Complete||@drumulonimbus|Enable ScaleIO with Ubuntu Jujucharms
 REX-Ray 0.4|Approved||@akutz @clintonskitson|Updates to include security, client/server modes, profiles, and multiple drivers configs
 ECS and Cloud Foundry|Complete|[Here](http://blog.emccode.com/2016/01/05/emc-ecs-with-cloud-foundry/)|@spiegela|Create ECS service broker
 Application Demos|Approved||@jonasrosland|Create demos of applications using persistence features
