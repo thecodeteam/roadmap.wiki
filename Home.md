@@ -60,12 +60,18 @@ RackHD with Docker Machine|Complete|Mar-14|@kacole2
 What is juju and storage opp|Complete|Mar-21|@drumonlibus
 Strategy - Mesos|In Progress|Mar-6|@clintonskitson
 Strategy - REX-Ray|Proposed|Mar-6|@clintonskitson
-Docker Swarm 1.1, Docker Machine, and Persistence|In Progress|Feb-22|@clintonskitson
-Different flavors of PaaS with persistence|Proposed|Feb-22|@clintonskitson
-Containers and NFS the right way|Proposed|Feb-22|@clintonskitson
-State of persistence in the eco-system|Proposed|Feb-22|@clintonskitson
-Using RackHD with OS, CF, and Docker P2|Proposed|Feb-22|@kacole2
-15Q4 and 16Q1|Proposed|Feb-22|@clintonskitson
+{code} at EMCW|Proposed|Mar-28|
+{code} at EMCW|Proposed|Apr-4|
+{code} at EMCW|Proposed|Apr-11|
+{code} at EMCW|Proposed|Apr-18|
+{code} at EMCW|Proposed|Apr-25|
+{code} at EMCW|Proposed|May-1|
+Docker Swarm 1.1, Docker Machine, and Persistence|In Progress||@clintonskitson
+Different flavors of PaaS with persistence|Proposed||@clintonskitson
+Containers and NFS the right way|Proposed||@clintonskitson
+State of persistence in the eco-system|Proposed||@clintonskitson
+Using RackHD with OS, CF, and Docker P2|Proposed||@kacole2
+15Q4 and 16Q1|Proposed||@clintonskitson
 An Example of CI with {code} projects|Proposed||@kacole2
 Containers and Cloud Native|Proposed||@koensayr
 \*aaS, SD*, and * as {code}|Proposed||
