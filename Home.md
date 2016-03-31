@@ -58,7 +58,7 @@ Kubernetes & REX-Ray|Complete|Feb-22|@clintonskitson
 CF and Mesos|Complete|Mar-7|@codenrhoden
 RackHD with Docker Machine|Complete|Mar-14|@kacole2
 What is juju and storage opp|Complete|Mar-21|@drumonlibus
-Code and Modern Operations at EMCW2016|Proposed|Mar-28|@clintonskitson
+Code and Modern Operations at EMCW2016|Complete|Mar-28|@clintonskitson
 {code} at EMCW|Proposed|Apr-4|
 {code} at EMCW|Proposed|Apr-11|
 {code} at EMCW|Proposed|Apr-18|
