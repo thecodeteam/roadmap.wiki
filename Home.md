@@ -58,14 +58,14 @@ Kubernetes & REX-Ray|Complete|Feb-22|@clintonskitson
 CF and Mesos|Complete|Mar-7|@codenrhoden
 RackHD with Docker Machine|Complete|Mar-14|@kacole2
 What is juju and storage opp|Complete|Mar-21|@drumonlibus
-Strategy - Mesos|In Progress|Mar-6|@clintonskitson
-Strategy - REX-Ray|Proposed|Mar-6|@clintonskitson
-{code} at EMCW|Proposed|Mar-28|
+Code and Modern Operations at EMCW2016|Proposed|Mar-28|@clintonskitson
 {code} at EMCW|Proposed|Apr-4|
 {code} at EMCW|Proposed|Apr-11|
 {code} at EMCW|Proposed|Apr-18|
 {code} at EMCW|Proposed|Apr-25|
 {code} at EMCW|Proposed|May-1|
+Strategy - Mesos|In Progress||@clintonskitson
+Strategy - REX-Ray|Proposed||@clintonskitson
 Docker Swarm 1.1, Docker Machine, and Persistence|In Progress||@clintonskitson
 Different flavors of PaaS with persistence|Proposed||@clintonskitson
 Containers and NFS the right way|Proposed||@clintonskitson
