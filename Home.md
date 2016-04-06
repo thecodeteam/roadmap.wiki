@@ -48,6 +48,10 @@ SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS p
 RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
 RackHD with Docker Machine|Approved||Updates to include de-provisioning
 RackHD with Kubernetes|Approved||Machine lifecycle management from k8
+Containerized HDFS with persistence|Proposed|||
+DSSD and containers|Proposed|||
+Volumes working across container platforms|Proposed|||
+Frameworks for ECS and ScaleIO|||
 
 1Q16 OSS Project Roadmap
 ===
