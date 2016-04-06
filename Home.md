@@ -10,16 +10,38 @@
 8. Containers != Cloud Native Applications
 9. Un-Structured looks like Structured and vice versa
 
+2Q16 Blog Posts
+===
+
+Title|Status|Week|Owner
+---|---|---|---
+{code} at EMCW|Proposed|Apr-4|
+{code} at EMCW|Proposed|Apr-11|
+{code} at EMCW|Proposed|Apr-18|
+{code} at EMCW|Proposed|Apr-25|
+{code} at EMCW|Proposed|May-1|
+Strategy - Mesos|Proposed||@clintonskitson
+Strategy - REX-Ray|Proposed||@clintonskitson
+Docker Swarm 1.1, Docker Machine, and Persistence|In Progress||
+Different flavors of PaaS with persistence|Proposed||
+Containers and NFS the right way|Proposed||
+State of persistence in the eco-system|Proposed||
+Using RackHD with OS, CF, and Docker P2|Proposed||
+An Example of CI with {code} projects|Proposed||
+Containers and Cloud Native|Proposed||
+\*aaS, SD*, and * as {code}|Proposed||
+
+
 2Q16 OSS Project Roadmap
 ===
 
 Name|Status|Issues|Description
 ---|---|---|---
+Polly|Active||A storage scheduler for container platforms
 RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
-Openstack Fuel Plugin for ScaleIO P2|Proposed||To be defined
 SDS Lifecycle Management Tool|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 PaaS on Mesos with Volumes P2|Approved||Provide persistence for other application platforms on Mesos
-REX-Ray drivers|Approved|@codenrhoden @dvonthenen|Add new drivers to REX-Ray
+REX-Ray drivers|Proposed|@codenrhoden @dvonthenen|Add new drivers to REX-Ray
 Mesos and Storage Scheduling P3|Approved||@cantbewong @dvonthenen|Create a framework that provides external storage resources and manages the lifecycle of the storage platform as a distributed application
 Application Demos|Approved||@jonasrosland|Create demos of applications using persistence features
 
