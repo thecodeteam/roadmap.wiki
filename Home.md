@@ -3,12 +3,13 @@
 1. Persistent applications and containers
 2. Container runtimes native with storage
 3. Global storage scheduling for all container platforms
-4. Containers and Enterprise - HA, Clustering, Security, Container Schedulers
-5. The many modes of PaaS with Persistence
-6. * as {code}
-7. Stepping down the stack
-8. Containers != Cloud Native Applications
-9. Un-Structured looks like Structured and vice versa
+4. Two layer scheduling
+5. Bare metal provisioning
+6. Containers and Enterprise - HA, Clustering, Security, Container Schedulers
+7. The many modes of PaaS with Persistence
+8. * as {code}
+9. Containers != Cloud Native Applications
+10. Un-Structured looks like Structured and vice versa
 
 2Q16 Blog Posts
 ===
@@ -38,12 +39,15 @@ Containers and Cloud Native|Proposed||
 Name|Status|Issues|Description
 ---|---|---|---
 Polly|Active||A storage scheduler for container platforms
-RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
-SDS Lifecycle Management Tool|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
+libStorage drivers|Approved||Add new drivers to libStorage and migrate existing to 0.4
+mesos-module-dvdi into Mesos|Approved||Absorb the dvdi module into Mesos
+Application Demos|Proposed||Create demos of applications using persistence features
+Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
 PaaS on Mesos with Volumes P2|Approved||Provide persistence for other application platforms on Mesos
-REX-Ray drivers|Proposed|@codenrhoden @dvonthenen|Add new drivers to REX-Ray
-Mesos and Storage Scheduling P3|Approved||@cantbewong @dvonthenen|Create a framework that provides external storage resources and manages the lifecycle of the storage platform as a distributed application
-Application Demos|Approved||@jonasrosland|Create demos of applications using persistence features
+SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
+RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
+RackHD with Docker Machine|Approved||Updates to include de-provisioning
+RackHD with Kubernetes|Approved||Machine lifecycle management from k8
 
 1Q16 OSS Project Roadmap
 ===
