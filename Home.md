@@ -38,6 +38,7 @@ Containers and Cloud Native|Proposed||
 
 Name|Status|Issues|Description
 ---|---|---|---
+Rancher to Polly|Proposed||Integrate volumes as 1st class
 Polly|Active||A storage scheduler for container platforms
 libStorage drivers|Approved||Add new drivers to libStorage and migrate existing to 0.4
 mesos-module-dvdi into Mesos|Approved||Absorb the dvdi module into Mesos
