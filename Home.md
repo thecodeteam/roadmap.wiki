@@ -21,6 +21,7 @@ Docker 1.11 and Swarm|Proposed|Apr-18|
 DCOS Launch|Proposed|Apr-18|
 OSS at EMC|Proposed|Apr-25|
 Partner Posts|Proposed|Apr-25|
+{code} passport|Proposed|Apr-25|
 {code} sessions|Proposed|May-2|@kenny
 {code} sessions|Proposed|May-2|@jonasrosland
 {code} sessions|Proposed|May-2|@codenrhoden
