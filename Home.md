@@ -16,17 +16,21 @@
 
 Title|Status|Week|Owner
 ---|---|---|---
-{code} at EMCW|Proposed|Apr-4|
-{code} at EMCW|Proposed|Apr-11|
-{code} at EMCW|Proposed|Apr-18|
-{code} at EMCW|Proposed|Apr-25|
-{code} at EMCW|Proposed|May-1|
+Code and Modern Ops|Complete|Apr-1
+Docker 1.11 and Swarm|Proposed|Apr-18|
+DCOS Launch|Proposed|Apr-18|
+OSS at EMC|Proposed|Apr-25|
+Partner Posts|Proposed|Apr-25|
+{code} sessions|Proposed|May-2|@kenny
+{code} sessions|Proposed|May-2|@jonasrosland
+{code} sessions|Proposed|May-2|@codenrhoden
+{code} sessions|Proposed|May-2|@clintonskitson
+{code} sessions|Proposed|May-2|@cduchesne
+State of persistence in the eco-system|Proposed||
 Strategy - Mesos|Proposed||@clintonskitson
 Strategy - REX-Ray|Proposed||@clintonskitson
-Docker Swarm 1.1, Docker Machine, and Persistence|In Progress||
 Different flavors of PaaS with persistence|Proposed||
 Containers and NFS the right way|Proposed||
-State of persistence in the eco-system|Proposed||
 Using RackHD with OS, CF, and Docker P2|Proposed||
 An Example of CI with {code} projects|Proposed||
 Containers and Cloud Native|Proposed||
