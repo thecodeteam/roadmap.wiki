@@ -22,6 +22,7 @@ DCOS Launch|Proposed|Apr-18|
 OSS at EMC|Proposed|Apr-25|
 Partner Posts|Proposed|Apr-25|
 {code} passport|Proposed|Apr-25|
+RR 0.4 and Polly 0.1|Proposed|May-2|@clintonskitson
 {code} sessions|Proposed|May-2|@kenny
 {code} sessions|Proposed|May-2|@jonasrosland
 {code} sessions|Proposed|May-2|@codenrhoden
