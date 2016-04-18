@@ -27,7 +27,7 @@ Partner Posts|Proposed|Apr-25|
 {code} sessions|Proposed|May-2|@codenrhoden
 {code} sessions|Proposed|May-2|@clintonskitson
 {code} sessions|Proposed|May-2|@cduchesne
-State of persistence in the eco-system|Proposed||
+State of persistence in the eco-system|Proposed|May-16|
 Strategy - Mesos|Proposed||@clintonskitson
 Strategy - REX-Ray|Proposed||@clintonskitson
 Different flavors of PaaS with persistence|Proposed||
