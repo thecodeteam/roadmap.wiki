@@ -17,7 +17,7 @@
 Title|Status|Week|Owner
 ---|---|---|---
 Code and Modern Ops|Complete|Apr-1
-Docker 1.11 and Swarm|Complete|Apr-18|
+Docker 1.11 and Swarm|Complete|Apr-18|@clintonskitson
 DCOS Launch|Proposed|Apr-18|
 REX-Ray 0.3.3 and AWS|Proposed|Apr-18|
 REX-Ray 0.3.3, Vagrant and SIOv2|Proposed|Apr-18|
