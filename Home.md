@@ -47,8 +47,8 @@ Name|Status|Issues|Description
 RackHD with Kubernetes|Complete||@codenrhoden|Machine lifecycle management from k8
 RackHD with Docker Machine|Approved||@kenny|Updates to include de-provisioning
 mesos-module-libstorage|Approved||@dvonthenen|Create new module for libstorage integration
-Rancher to Polly|Proposed||Integrate volumes as 1st class
-Polly|Active||A storage scheduler for container platforms
+Rancher to Polly|Proposed|||Integrate volumes as 1st class
+Polly|Active||@cantbewong|A storage scheduler for container platforms
 libStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement a portable and remotable plugin architecture for storage across open source projects.
 libStorage drivers|Approved||Add new drivers to libStorage and migrate existing to 0.4
 mesos-module-dvdi into Mesos|Approved||Absorb the dvdi module into Mesos
