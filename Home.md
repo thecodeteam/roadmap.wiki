@@ -44,8 +44,9 @@ An Example of CI with {code} projects|Proposed||
 
 Name|Status|Issues|Description
 ---|---|---|---
-RackHD with Kubernetes|Complete||Machine lifecycle management from k8
-RackHD with Docker Machine|Approved||Updates to include de-provisioning
+RackHD with Kubernetes|Complete||@codenrhoden|Machine lifecycle management from k8
+RackHD with Docker Machine|Approved||@kenny|Updates to include de-provisioning
+mesos-module-libstorage|Approved||@dvonthenen|Create new module for libstorage integration
 Rancher to Polly|Proposed||Integrate volumes as 1st class
 Polly|Active||A storage scheduler for container platforms
 libStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement a portable and remotable plugin architecture for storage across open source projects.
