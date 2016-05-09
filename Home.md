@@ -4,7 +4,8 @@
 2. Container runtimes native with storage
 3. Global storage scheduling for all container platforms
 4. Two layer scheduling
-5. Bare metal provisioning
+5. Bare metal provisioning for platforms
+6. Applying container management to other containerizations technologies
 6. Containers and Enterprise - HA, Clustering, Security, Container Schedulers
 7. The many modes of PaaS with Persistence
 8. * as {code}
