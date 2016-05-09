@@ -24,9 +24,9 @@ Partner Posts|Complete|May-2|
 {code} sessions|Proposed|May-9|@kenny
 RR 0.4.0, Polly 0.1, libStorage 0.1|Proposed|May-9|@clintonskitson
 OSS at EMC|Proposed|May-16|
-CF+Mesos (cf summit)|Proposed|May-9|@jonasrosland
-REX-Ray and AWS|Proposed|May-23|
+CF+Mesos (cf summit)|Proposed|May-23|@jonasrosland
 REX-Ray 0.3.3, Vagrant and SIOv2|Proposed|May-23|
+REX-Ray and AWS|Proposed|May-30|
 {code} sessions|Proposed|May-30|@codenrhoden
 {code} sessions|Proposed|May-30|@clintonskitson
 {code} sessions|Proposed|May-30|@cduchesne
