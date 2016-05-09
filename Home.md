@@ -22,10 +22,10 @@ Docker 1.11 and Swarm|Complete|Apr-18|@clintonskitson
 EMCW Passport|Complete|Apr-25|@mux
 Partner Posts|Complete|May-2|
 {code} sessions|Proposed|May-9|@kenny
-{code} sessions|Proposed|May-9|@jonasrosland
-OSS at EMC|Proposed|May-16
-RR 0.4 and Polly 0.1|Proposed|May-23|@clintonskitson
-REX-Ray 0.3.3 and AWS|Proposed|May-23|
+RR 0.4.0, Polly 0.1, libStorage 0.1|Proposed|May-9|@clintonskitson
+OSS at EMC|Proposed|May-16|
+CF+Mesos (cf summit)|Proposed|May-9|@jonasrosland
+REX-Ray and AWS|Proposed|May-23|
 REX-Ray 0.3.3, Vagrant and SIOv2|Proposed|May-23|
 {code} sessions|Proposed|May-30|@codenrhoden
 {code} sessions|Proposed|May-30|@clintonskitson
