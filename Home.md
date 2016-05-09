@@ -19,27 +19,23 @@ Title|Status|Week|Owner
 ---|---|---|---
 Code and Modern Ops|Complete|Apr-1
 Docker 1.11 and Swarm|Complete|Apr-18|@clintonskitson
-DCOS Launch|Proposed|Apr-18|
-REX-Ray 0.3.3 and AWS|Proposed|Apr-18|
-REX-Ray 0.3.3, Vagrant and SIOv2|Proposed|Apr-18|
-OSS at EMC|Proposed|Apr-25|
-Partner Posts|Proposed|Apr-25|
-{code} passport|Proposed|Apr-25|
-RR 0.4 and Polly 0.1|Proposed|May-2|@clintonskitson
-{code} sessions|Proposed|May-2|@kenny
-{code} sessions|Proposed|May-2|@jonasrosland
-{code} sessions|Proposed|May-2|@codenrhoden
-{code} sessions|Proposed|May-2|@clintonskitson
-{code} sessions|Proposed|May-2|@cduchesne
+EMCW Passport|Complete|Apr-25|@mux
+Partner Posts|Complete|May-2|
+{code} sessions|Proposed|May-9|@kenny
+{code} sessions|Proposed|May-9|@jonasrosland
+OSS at EMC|Proposed|May-16
+RR 0.4 and Polly 0.1|Proposed|May-23|@clintonskitson
+REX-Ray 0.3.3 and AWS|Proposed|May-23|
+REX-Ray 0.3.3, Vagrant and SIOv2|Proposed|May-23|
+{code} sessions|Proposed|May-30|@codenrhoden
+{code} sessions|Proposed|May-30|@clintonskitson
+{code} sessions|Proposed|May-30|@cduchesne
 State of persistence in the eco-system|Proposed|May-16|
 Strategy - Mesos|Proposed||@clintonskitson
 Strategy - REX-Ray|Proposed||@clintonskitson
 Different flavors of PaaS with persistence|Proposed||
 Containers and NFS the right way|Proposed||
-Using RackHD with OS, CF, and Docker P2|Proposed||
 An Example of CI with {code} projects|Proposed||
-Containers and Cloud Native|Proposed||
-\*aaS, SD*, and * as {code}|Proposed||
 
 
 2Q16 OSS Project Roadmap
@@ -47,20 +43,21 @@ Containers and Cloud Native|Proposed||
 
 Name|Status|Issues|Description
 ---|---|---|---
+RackHD with Kubernetes|Complete||Machine lifecycle management from k8
+RackHD with Docker Machine|Approved||Updates to include de-provisioning
 Rancher to Polly|Proposed||Integrate volumes as 1st class
 Polly|Active||A storage scheduler for container platforms
+libStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement a portable and remotable plugin architecture for storage across open source projects.
 libStorage drivers|Approved||Add new drivers to libStorage and migrate existing to 0.4
 mesos-module-dvdi into Mesos|Approved||Absorb the dvdi module into Mesos
 Application Demos|Proposed||Create demos of applications using persistence features
-Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
 PaaS on Mesos with Volumes P2|Approved||Provide persistence for other application platforms on Mesos
+Volumes working across container platforms|Proposed|||
+Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
 SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
-RackHD with Docker Machine|Approved||Updates to include de-provisioning
-RackHD with Kubernetes|Approved||Machine lifecycle management from k8
 Containerized HDFS with persistence|Proposed|||
 DSSD and containers|Proposed|||
-Volumes working across container platforms|Proposed|||
 Frameworks for ECS and ScaleIO|||
 
 1Q16 OSS Project Roadmap
@@ -73,7 +70,6 @@ Kubernetes with REX-Ray|Complete|[here](http://blog.emccode.com/2016/03/03/docke
 Jujucharms with ScaleIO|Complete||@drumulonimbus|Enable ScaleIO with Ubuntu Jujucharms
 REX-Ray 0.4|Approved||@akutz @clintonskitson|Updates to include security, client/server modes, profiles, and multiple drivers configs
 ECS and Cloud Foundry|Complete|[Here](http://blog.emccode.com/2016/01/05/emc-ecs-with-cloud-foundry/)|@spiegela|Create ECS service broker
-Docker LibStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement an incremental approach to creating libStorage for external Volume Management for Docker and Linux.
 REX-Ray with Config Mgmt|Complete|[Here](http://blog.emccode.com/2016/02/09/automating-docker-swarm-and-rex-ray-installs-in-gce-with-ansible/)|@codenrhoden|Create plugins for Ansible and Puppet for installing and configuring RR
 External Volumes with Mesosphere and CF|Paused|[Issues](https://github.com/emccode/roadmap/labels/project%2FExternal%20Volumes%20with%20Mesosphere%20and%20CF)||Create a special cloud formation template for deploying and configuring RR with Mesosphere
 
