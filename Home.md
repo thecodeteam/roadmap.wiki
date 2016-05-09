@@ -23,7 +23,7 @@ EMCW Passport|Complete|Apr-25|@mux
 Partner Posts|Complete|May-2|
 {code} sessions|Proposed|May-9|@kenny
 RR 0.4.0, Polly 0.1, libStorage 0.1|Proposed|May-9|@clintonskitson
-REX-Ray 0.4.0, Vagrant and SIOv2|Proposed|May-16|
+REX-Ray 0.4.0, Vagrant and SIOv2|Proposed|May-16|@cduchesne
 OSS at EMC|Proposed|May-16|
 CF+Mesos (cf summit)|Proposed|May-23|@jonasrosland
 REX-Ray and AWS|Proposed|May-30|
