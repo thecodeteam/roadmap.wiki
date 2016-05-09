@@ -21,12 +21,13 @@ Code and Modern Ops|Complete|Apr-1
 Docker 1.11 and Swarm|Complete|Apr-18|@clintonskitson
 EMCW Passport|Complete|Apr-25|@mux
 Partner Posts|Complete|May-2|
-{code} sessions|Proposed|May-9|@kenny
+{code} sessions|Active|May-9|@kenny
+EMCW2016 Review|Active|May-9|@jonasrosland
 RR 0.4.0, Polly 0.1, libStorage 0.1|Proposed|May-9|@clintonskitson
-REX-Ray 0.4.0, Vagrant and SIOv2|Proposed|May-16|@cduchesne
-REX-Ray and AWS|Proposed|May-16|@mux
+REX-Ray 0.4.0, Vagrant and SIOv2|Active|May-16|@cduchesne
+REX-Ray and AWS|Active|May-16|@mux
 OSS at EMC|Proposed|May-16|
-CF+Mesos (cf summit)|Proposed|May-23|@jonasrosland
+CF+Mesos (cf summit)|Active|May-23|@jonasrosland
 {code} sessions|Proposed|May-30|@codenrhoden
 {code} sessions|Proposed|May-30|@clintonskitson
 {code} sessions|Proposed|May-30|@cduchesne
