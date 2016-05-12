@@ -55,6 +55,7 @@ Frameworks with external storage|||
 
 Name|Status|Issues|Description
 ---|---|---|---
+REX-Ray 0.4|Approved||@akutz @clintonskitson|Updates to include security, client/server modes, profiles, and multiple drivers configs
 libStorage and Kubernetes|Active||@vladimivivien|Integrate libstorage to k8
 Rancher to Polly|Proposed||@codenrhoden|Integrate volumes as 1st class
 Docker and libStorage|Proposed|||
@@ -75,7 +76,6 @@ Name|Status|Issues|DRI|Description
 RackHD with Docker Machine|Complete|[here](http://blog.emccode.com/2016/03/16/announcing-the-docker-machine-driver-for-rackhd/)|@kacole2|Create plugin for Docker Machine to for consuming physical resources from RackHD
 Kubernetes with REX-Ray|Complete|[here](http://blog.emccode.com/2016/03/03/docker-toolbox-with-kubernetes-rex-ray-and-persistent-volumes/)|@clintonskitson|Demo RR with Kubernetes
 Jujucharms with ScaleIO|Complete||@drumulonimbus|Enable ScaleIO with Ubuntu Jujucharms
-REX-Ray 0.4|Approved||@akutz @clintonskitson|Updates to include security, client/server modes, profiles, and multiple drivers configs
 ECS and Cloud Foundry|Complete|[Here](http://blog.emccode.com/2016/01/05/emc-ecs-with-cloud-foundry/)|@spiegela|Create ECS service broker
 REX-Ray with Config Mgmt|Complete|[Here](http://blog.emccode.com/2016/02/09/automating-docker-swarm-and-rex-ray-installs-in-gce-with-ansible/)|@codenrhoden|Create plugins for Ansible and Puppet for installing and configuring RR
 External Volumes with Mesosphere and CF|Paused|[Issues](https://github.com/emccode/roadmap/labels/project%2FExternal%20Volumes%20with%20Mesosphere%20and%20CF)||Create a special cloud formation template for deploying and configuring RR with Mesosphere
