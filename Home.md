@@ -21,7 +21,7 @@ Code and Modern Ops|Complete|Apr-1
 Docker 1.11 and Swarm|Complete|Apr-18|@clintonskitson
 EMCW Passport|Complete|Apr-25|@mux
 Partner Posts|Complete|May-2|
-{code} sessions|Active|May-9|@kenny
+{code} sessions|Complete|May-9|@kenny
 EMCW2016 Review|Active|May-9|@jonasrosland
 RR 0.4.0, Polly 0.1, libStorage 0.1|Proposed|May-9|@clintonskitson
 REX-Ray 0.4.0, Vagrant and SIOv2|Active|May-16|@cduchesne
