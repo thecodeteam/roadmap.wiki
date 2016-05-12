@@ -55,7 +55,7 @@ Frameworks with external storage|||
 
 Name|Status|Issues|Description
 ---|---|---|---
-REX-Ray 0.4|Approved||@akutz @clintonskitson|Updates to include security, client/server modes, profiles, and multiple drivers configs
+REX-Ray 0.4|Approved||@akutz|Updates to include security, client/server modes, profiles, and multiple drivers configs
 libStorage and Kubernetes|Active||@vladimivivien|Integrate libstorage to k8
 Rancher to Polly|Proposed||@codenrhoden|Integrate volumes as 1st class
 Docker and libStorage|Proposed|||
