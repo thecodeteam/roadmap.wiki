@@ -39,28 +39,33 @@ Containers and NFS the right way|Proposed||
 An Example of CI with {code} projects|Proposed||
 
 
+3Q16 OSS Project Roadmap
+===
+Name|Status|Issues|Description
+---|---|---|---
+Volumes working across container platforms|Proposed|||
+Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
+SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
+Frameworks for ECS and ScaleIO|||
+Polly as a framework|||
+Frameworks with external storage|||
+
 2Q16 OSS Project Roadmap
 ===
 
 Name|Status|Issues|Description
 ---|---|---|---
+libStorage and Kubernetes|Active||@vladimivivien|Integrate libstorage to k8
+Rancher to Polly|Proposed||@codenrhoden|Integrate volumes as 1st class
+Docker and libStorage|Proposed|||
 RackHD with Kubernetes|Complete||@codenrhoden|Machine lifecycle management from k8
-RackHD with Docker Machine|Approved||@kenny|Updates to include de-provisioning
-mesos-module-libstorage|Approved||@dvonthenen|Create new module for libstorage integration
-Rancher to Polly|Proposed|||Integrate volumes as 1st class
+RackHD with Docker Machine|Complete||@kenny|Updates to include de-provisioning
+mesos-module-libstorage|Approved||@cantbewong|Create new module for libstorage integration
 Polly|Active||@cantbewong|A storage scheduler for container platforms
 libStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement a portable and remotable plugin architecture for storage across open source projects.
 libStorage drivers|Approved||Add new drivers to libStorage and migrate existing to 0.4
-mesos-module-dvdi into Mesos|Approved||Absorb the dvdi module into Mesos
 Application Demos|Proposed||Create demos of applications using persistence features
-PaaS on Mesos with Volumes P2|Approved||Provide persistence for other application platforms on Mesos
-Volumes working across container platforms|Proposed|||
-Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
-SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
-Containerized HDFS with persistence|Proposed|||
-DSSD and containers|Proposed|||
-Frameworks for ECS and ScaleIO|||
 
 1Q16 OSS Project Roadmap
 ===
