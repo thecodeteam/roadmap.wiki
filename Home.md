@@ -53,7 +53,7 @@ Frameworks with external storage|||
 2Q16 OSS Project Roadmap
 ===
 
-Name|Status|Issues|Description
+Name|Status|Issues|Person|Description
 ---|---|---|---
 REX-Ray 0.4|Approved||@akutz|Updates to include security, client/server modes, profiles, and multiple drivers configs
 libStorage and Kubernetes|Active||@vladimivivien|Integrate libstorage to k8
