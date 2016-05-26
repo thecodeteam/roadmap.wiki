@@ -9,8 +9,7 @@
 6. Containers and Enterprise - HA, Clustering, Security, Container Schedulers
 7. The many modes of PaaS with Persistence
 8. * as {code}
-9. Containers != Cloud Native Applications
-10. Un-Structured looks like Structured and vice versa
+
 
 2Q16 Blog Posts
 ===
@@ -22,33 +21,48 @@ Docker 1.11 and Swarm|Complete|Apr-18|@clintonskitson
 EMCW Passport|Complete|Apr-25|@mux
 Partner Posts|Complete|May-2|
 {code} sessions|Complete|May-9|@kenny
-EMCW2016 Review|Active|May-9|@jonasrosland
-RR 0.4.0, Polly 0.1, libStorage 0.1|Proposed|May-9|@clintonskitson
-REX-Ray 0.4.0, Vagrant and SIOv2|Active|May-16|@cduchesne
-REX-Ray and AWS|Active|May-16|@mux
-OSS at EMC|Proposed|May-16|
-CF+Mesos (cf summit)|Active|May-23|@jonasrosland
-{code} sessions|Proposed|May-30|@codenrhoden
+EMCW2016 Review|Complete|May-9|@jonasrosland
+CF+Mesos (cf summit)|Active|May-22|@jonasrosland
+OSCON2016 Review|Complete|May-22|@cantbewong
+RR 0.4.0, Polly 0.1, libStorage 0.1|Active|May-30|
+REX-Ray 0.4.0, Vagrant and SIOv2|Active|May-30|@cduchesne
+REX-Ray and AWS|Active|May-30|@mux
 {code} sessions|Proposed|May-30|@clintonskitson
 {code} sessions|Proposed|May-30|@cduchesne
-State of persistence in the eco-system|Proposed|May-16|
-Strategy - Mesos|Proposed||@clintonskitson
-Strategy - REX-Ray|Proposed||@clintonskitson
+OSS at EMC|Proposed||
+State of persistence in the eco-system|Proposed||
+Strategy - Mesos|Proposed||
+Strategy - REX-Ray|Proposed||
 Different flavors of PaaS with persistence|Proposed||
-Containers and NFS the right way|Proposed||
 An Example of CI with {code} projects|Proposed||
 
 
-3Q16 OSS Project Roadmap
+2H16 OSS Product Roadmap
 ===
 Name|Status|Issues|Description
 ---|---|---|---
-Volumes working across container platforms|Proposed|||
+libStorage 0.2|Proposed||Service and client auth, encryption with volumes, storage pools, dynamic service configuration
+Polly 0.2|Proposed||Volume scheduler interface, GUI, mesos framework
+libStorage drivers|Approved|||Add new drivers to libStorage and migrate existing to 0.4
 Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
+Docker and libStorage|Proposed|||
+Mesos and libStorage|Proposed|||
 SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
-Frameworks for ECS and ScaleIO|||
-Polly as a framework|||
-Frameworks with external storage|||
+RackHD with Mesos|Proposed|||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
+Rancher to Polly|Proposed||@codenrhoden|Integrate volumes as 1st class
+REX-Ray CI with platforms|Proposed||Nightly testing of REX-Ray with capable platforms
+
+2H16 Technical Marketing Roadmap
+===
+
+Name|Status|Issues|Description
+---|---|---|---
+Application Demos|Proposed|||Create demos of applications using persistence features
+EMC {code} Summit|||
+OSS and your customers|||
+Product presentation updates|||
+EU - DockerCon, MesosCon, OSCON|||
+
 
 2Q16 OSS Project Roadmap
 ===
@@ -57,16 +71,12 @@ Name|Status|Issues|Person|Description
 ---|---|---|---|---
 REX-Ray 0.4|Approved||@akutz|Updates to include security, client/server modes, profiles, and multiple drivers configs
 libStorage and Kubernetes|Active||@vladimivivien|Integrate libstorage to k8
-Rancher to Polly|Proposed||@codenrhoden|Integrate volumes as 1st class
-Docker and libStorage|Proposed|||
 RackHD with Kubernetes|Complete||@codenrhoden|Machine lifecycle management from k8
+RackHDCLI|Active||@codenrhoden|Functional CLI for RackHD management and integration opporunities
 RackHD with Docker Machine|Complete||@kenny|Updates to include de-provisioning
-mesos-module-libstorage|Approved||@cantbewong|Create new module for libstorage integration
-Polly|Active||@cantbewong|A storage scheduler for container platforms
-libStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement a portable and remotable plugin architecture for storage across open source projects.
-libStorage drivers|Approved|||Add new drivers to libStorage and migrate existing to 0.4
-Application Demos|Proposed|||Create demos of applications using persistence features
-RackHD with Mesos|Proposed|||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
+mesos-module-libstorage|Active||@cantbewong|Create new module for libstorage integration
+Polly|Complete||@cantbewong|A storage scheduler for container platforms
+libStorage|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement a portable and remotable plugin architecture for storage across open source projects.
 
 1Q16 OSS Project Roadmap
 ===
