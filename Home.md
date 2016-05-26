@@ -22,11 +22,11 @@
 
 Title|Status|Week|Owner
 ---|---|---|---
-Introducing a ScaleIO framework for Mesos||
-Volume scheduling for schedulers||
-Docker for Mac and external volumes||
-Volumes work across application platforms||
-Joining lifecycle of app+container+hardware||
+Introducing a ScaleIO framework for Mesos|Proposed|
+Volume scheduling for schedulers|Proposed|
+Docker for Mac and external volumes|Proposed|
+Volumes work across application platforms|Proposed|
+Joining lifecycle of app+container+hardware|Proposed|
 OSS at EMC|Proposed||
 State of persistence in the eco-system|Proposed||
 Strategy - Mesos|Proposed||
