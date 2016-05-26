@@ -35,6 +35,17 @@ RackHD with Mesos|Proposed||Create a framework that provides external hardware r
 Rancher to Polly|Proposed||Integrate volumes as 1st class
 REX-Ray CI with platforms|Proposed||Nightly testing of REX-Ray with capable platforms
 
+2H16 Technical Marketing Roadmap
+===
+
+Name|Status|Issues|Description
+---|---|---|---
+Application Demos|Proposed|||Create demos of applications using persistence features
+EMC {code} Summit|Proposed||
+OSS and your customers|Proposed||
+Product presentation updates|Proposed||
+EU - DockerCon, MesosCon, OSCON|Proposed||
+
 2H16 Blog Posts
 ===
 
@@ -51,18 +62,6 @@ Strategy - Mesos|Proposed||
 Strategy - REX-Ray|Proposed||
 Different flavors of PaaS with persistence|Proposed||
 An Example of CI with {code} projects|Proposed||
-
-
-2H16 Technical Marketing Roadmap
-===
-
-Name|Status|Issues|Description
----|---|---|---
-Application Demos|Proposed|||Create demos of applications using persistence features
-EMC {code} Summit|Proposed||
-OSS and your customers|Proposed||
-Product presentation updates|Proposed||
-EU - DockerCon, MesosCon, OSCON|Proposed||
 
 
 2Q16 Blog Posts
