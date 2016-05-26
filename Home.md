@@ -8,9 +8,9 @@
 2016 Themes
 ===
 1. Application platforms and the Enterprise - HA, Clustering, Security, Container Schedulers, Protection
-2. EMC storage platforms managed as persistent applications
-3. Persistent applications and containers
-4. Storage features and implmentation common among container runtimes and schedulers
+2. Persistent applications and containers
+3. Storage features and implmentation common among container runtimes and schedulers
+4. EMC storage platforms managed as persistent applications
 5. Two layer application scheduling from all
 6. Bare metal provisioning for application platforms
 7. Applying container management to other containerizations technologies
