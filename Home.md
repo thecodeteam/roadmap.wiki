@@ -1,11 +1,17 @@
+2016 Goals
+===
+1. Storage does not play role in decision between application platforms
+2. Application platforms can deploy their own physical infrastructure
+3. EMC storage platforms can be managed as applications
+
 2016 Themes
 ===
 1. Application platforms and the Enterprise - HA, Clustering, Security, Container Schedulers, Protection
-2. EMC storage platforms as persistent applications
+2. EMC storage platforms managed as persistent applications
 3. Persistent applications and containers
-4. Storage for all container runtimes and schedulers
-5. Two layer application scheduling
-6. Bare metal provisioning for platforms
+4. Storage features and implmentation common among container runtimes and schedulers
+5. Two layer application scheduling from all
+6. Bare metal provisioning for application platforms
 7. Applying container management to other containerizations technologies
 8. * as {code}
 
