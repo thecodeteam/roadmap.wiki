@@ -11,7 +11,7 @@
 1. Application platforms and the Enterprise - HA, Clustering, Security, Container Schedulers, Protection, Monitoring
 2. Persistent applications and containers
 3. Storage features and implmentation common among container runtimes and schedulers
-4. EMC storage platforms managed as persistent applications
+4. EMC storage platforms are just scale-out persistent applications
 5. Two layer application scheduling from all
 6. Bare metal provisioning for application platforms
 7. Applying container management to other containerizations technologies
