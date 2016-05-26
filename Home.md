@@ -41,13 +41,13 @@ Name|Status|Issues|Description
 ---|---|---|---
 SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 Mesos and external resources|Proposed||
-Protection for containers|Proposed||Introduce protection to container platforms
+Docker and libStorage|Proposed||Storage native to platforms
+Mesos and libStorage|Proposed||Storage native to platforms
 libStorage 0.2|Proposed||Service and client auth, encryption with volumes, storage pools, dynamic service configuration
 Polly 0.2|Proposed||Volume scheduler interface, GUI, mesos framework
 libStorage drivers|Approved|||Driver assimilation, NFS, VFS, Fuse, XHyve, vSphere, Ceph
 Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
-Docker and libStorage|Proposed||Storage native to platforms
-Mesos and libStorage|Proposed||Storage native to platforms
+Protection for containers|Proposed||Introduce protection to container platforms
 RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
 Rancher to Polly|Proposed||Integrate volumes as 1st class
 REX-Ray CI with platforms|Proposed|Nightly testing of REX-Ray with capable platforms
