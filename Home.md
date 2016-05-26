@@ -8,7 +8,7 @@
 
 2016 Themes
 ===
-1. Application platforms and the Enterprise - HA, Clustering, Security, Container Schedulers, Protection
+1. Application platforms and the Enterprise - HA, Clustering, Security, Container Schedulers, Protection, Monitoring
 2. Persistent applications and containers
 3. Storage features and implmentation common among container runtimes and schedulers
 4. EMC storage platforms managed as persistent applications
@@ -36,6 +36,7 @@ Protection for containers|Proposed||Introduce protection to container platforms
 RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
 Rancher to Polly|Proposed||Integrate volumes as 1st class
 REX-Ray CI with platforms|Proposed||Nightly testing of REX-Ray with capable platforms
+libStorage to Snap|Proposed||Instrumentation for storage infrastructure
 
 2H16 Technical Marketing Roadmap
 ===
