@@ -29,6 +29,7 @@ SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS p
 Mesos and external resources|Proposed||Add ability to offer volumes and physical resources
 Docker and libStorage|Proposed||Storage native to platforms
 Mesos and libStorage|Proposed||Storage native to platforms
+Rkt and libStorage|Proposed||Storage native to platforms
 Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
 Protection for containers|Proposed||Introduce protection to container platforms
 RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
