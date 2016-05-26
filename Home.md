@@ -58,10 +58,10 @@ REX-Ray CI with platforms|Proposed||Nightly testing of REX-Ray with capable plat
 Name|Status|Issues|Description
 ---|---|---|---
 Application Demos|Proposed|||Create demos of applications using persistence features
-EMC {code} Summit|||
-OSS and your customers|||
-Product presentation updates|||
-EU - DockerCon, MesosCon, OSCON|||
+EMC {code} Summit|Proposed||
+OSS and your customers|Proposed||
+Product presentation updates|Proposed||
+EU - DockerCon, MesosCon, OSCON|Proposed||
 
 
 2Q16 Blog Posts
