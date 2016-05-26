@@ -22,6 +22,11 @@
 
 Title|Status|Week|Owner
 ---|---|---|---
+Introducing a ScaleIO framework for Mesos||
+Volume scheduling for schedulers||
+Docker for Mac and external volumes||
+Volumes work across application platforms||
+Joining lifecycle of app+container+hardware||
 OSS at EMC|Proposed||
 State of persistence in the eco-system|Proposed||
 Strategy - Mesos|Proposed||
@@ -35,16 +40,17 @@ An Example of CI with {code} projects|Proposed||
 Name|Status|Issues|Description
 ---|---|---|---
 SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
+Mesos and external resources|Proposed||
 Protection for containers|Proposed||Introduce protection to container platforms
 libStorage 0.2|Proposed||Service and client auth, encryption with volumes, storage pools, dynamic service configuration
 Polly 0.2|Proposed||Volume scheduler interface, GUI, mesos framework
 libStorage drivers|Approved|||Driver assimilation, NFS, VFS, Fuse, XHyve, vSphere, Ceph
 Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
-Docker and libStorage|Proposed|||
-Mesos and libStorage|Proposed|||
-RackHD with Mesos|Proposed|||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
-Rancher to Polly|Proposed||@codenrhoden|Integrate volumes as 1st class
-REX-Ray CI with platforms|Proposed||Nightly testing of REX-Ray with capable platforms
+Docker and libStorage|Proposed||Storage native to platforms
+Mesos and libStorage|Proposed||Storage native to platforms
+RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
+Rancher to Polly|Proposed||Integrate volumes as 1st class
+REX-Ray CI with platforms|Proposed|Nightly testing of REX-Ray with capable platforms
 
 2H16 Technical Marketing Roadmap
 ===
@@ -69,26 +75,29 @@ EMCW Passport|Complete|Apr-25|@mux
 Partner Posts|Complete|May-2|
 {code} sessions|Complete|May-9|@kenny
 EMCW2016 Review|Complete|May-9|@jonasrosland
-CF+Mesos (cf summit)|Active|May-22|@jonasrosland
+CF+Mesos (cf summit)|Complete|May-22|@jonasrosland
 OSCON2016 Review|Complete|May-22|@cantbewong
-RR 0.4.0, Polly 0.1, libStorage 0.1|Active|May-30|
-REX-Ray 0.4.0, Vagrant and SIOv2|Active|May-30|@cduchesne
+Polly 0.1|Active|May-30|@cduchesne
 REX-Ray and AWS|Active|May-30|@mux
-{code} sessions|Proposed|May-30|@clintonskitson
-{code} sessions|Proposed|May-30|@cduchesne
-
+Vagrant, RR 0.4.0, libStorage 0.1|Active|May-30|
+RackHD CLI|Proposed|Jun-4|@codenrhoden
+Portable storage driver framework|Proposed|Jun-4|
+K8 and libStorage|Proposed|Jun-11|
+Mesos and libStorage|Proposed|Jun-18|
+{code} sessions|Proposed||@clintonskitson
+{code} sessions|Proposed||@cduchesne
 
 2Q16 OSS Project Roadmap
 ===
 
 Name|Status|Issues|Person|Description
 ---|---|---|---|---
-REX-Ray 0.4|Approved||@akutz|Updates to include security, client/server modes, profiles, and multiple drivers configs
+REX-Ray 0.4|Active||@akutz|Updates to include security, client/server modes, profiles, and multiple drivers configs
 libStorage and Kubernetes|Active||@vladimivivien|Integrate libstorage to k8
-RackHD with Kubernetes|Complete||@codenrhoden|Machine lifecycle management from k8
 RackHDCLI|Active||@codenrhoden|Functional CLI for RackHD management and integration opporunities
-RackHD with Docker Machine|Complete||@kenny|Updates to include de-provisioning
 mesos-module-libstorage|Active||@cantbewong|Create new module for libstorage integration
+RackHD with Kubernetes|Complete||@codenrhoden|Machine lifecycle management from k8
+RackHD with Docker Machine|Complete||@kenny|Updates to include de-provisioning
 Polly|Complete||@cantbewong|A storage scheduler for container platforms
 libStorage|Complete|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement a portable and remotable plugin architecture for storage across open source projects.
 
