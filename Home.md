@@ -199,4 +199,4 @@ Name|Status|Issues|Description
 ---|---|---|---
 Infrastructure Debt|15Q4|Complete|[Issues](https://github.com/emccode/roadmap/labels/debt%2FInfrastructure)|Issues that don't drive value but are necessary
 Project Repo Cleanup|15Q4|Complete|
-DevOps Repo Consolidation|16Q1|Approved|Consolidate things like Puppet modules to one repo
+DevOps Repo Consolidation|16Q1|Complete|Consolidate things like Puppet modules to one repo
