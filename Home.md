@@ -40,7 +40,7 @@ An Example of CI with {code} projects|Proposed||
 Name|Status|Issues|Description
 ---|---|---|---
 SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
-Mesos and external resources|Proposed||
+Mesos and external resources|Proposed||Add ability to offer volumes and physical resources
 Docker and libStorage|Proposed||Storage native to platforms
 Mesos and libStorage|Proposed||Storage native to platforms
 libStorage 0.2|Proposed||Service and client auth, encryption with volumes, storage pools, dynamic service configuration
