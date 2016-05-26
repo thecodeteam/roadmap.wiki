@@ -3,7 +3,8 @@
 1. Enable open source infrastructure and integration to EMCII
 2. Storage does not play role in decision between application platforms
 3. Application platforms can deploy their own physical infrastructure
-4. EMC storage platforms can be managed as applications
+4. Applications on platforms can natively be storage aware
+5. EMC storage platforms can be managed as applications
 
 2016 Themes
 ===
