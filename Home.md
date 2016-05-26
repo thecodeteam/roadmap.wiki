@@ -1,6 +1,6 @@
 2016 Goals
 ===
-1. Enable open source infrastructure and integration to EMC
+1. Enable open source infrastructure and integration to EMCII
 2. Storage does not play role in decision between application platforms
 3. Application platforms can deploy their own physical infrastructure
 4. EMC storage platforms can be managed as applications
