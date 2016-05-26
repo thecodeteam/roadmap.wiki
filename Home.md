@@ -43,7 +43,7 @@ Name|Status|Issues|Description
 ---|---|---|---
 libStorage 0.2|Proposed||Service and client auth, encryption with volumes, storage pools, dynamic service configuration
 Polly 0.2|Proposed||Volume scheduler interface, GUI, mesos framework
-libStorage drivers|Approved|||Add new drivers to libStorage and migrate existing to 0.4
+libStorage drivers|Approved|||Driver assimilation, NFS, VFS, Fuse, XHyve, vSphere, Ceph
 Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
 Docker and libStorage|Proposed|||
 Mesos and libStorage|Proposed|||
