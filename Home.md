@@ -137,23 +137,6 @@ CF and Mesos|Complete|Mar-7|@codenrhoden
 RackHD with Docker Machine|Complete|Mar-14|@kacole2
 What is juju and storage opp|Complete|Mar-21|@drumonlibus
 Code and Modern Operations at EMCW2016|Complete|Mar-28|@clintonskitson
-{code} at EMCW|Proposed|Apr-4|
-{code} at EMCW|Proposed|Apr-11|
-{code} at EMCW|Proposed|Apr-18|
-{code} at EMCW|Proposed|Apr-25|
-{code} at EMCW|Proposed|May-1|
-Strategy - Mesos|In Progress||@clintonskitson
-Strategy - REX-Ray|Proposed||@clintonskitson
-Docker Swarm 1.1, Docker Machine, and Persistence|In Progress||@clintonskitson
-Different flavors of PaaS with persistence|Proposed||@clintonskitson
-Containers and NFS the right way|Proposed||@clintonskitson
-State of persistence in the eco-system|Proposed||@clintonskitson
-Using RackHD with OS, CF, and Docker P2|Proposed||@kacole2
-15Q4 and 16Q1|Proposed||@clintonskitson
-An Example of CI with {code} projects|Proposed||@kacole2
-Containers and Cloud Native|Proposed||@koensayr
-\*aaS, SD*, and * as {code}|Proposed||
-Cloud Native Infrastructure|Proposed||
 
 4Q15 OSS Project Roadmap
 ===
