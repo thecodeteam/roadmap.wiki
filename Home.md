@@ -1,14 +1,55 @@
 2016 Themes
 ===
-1. Persistent applications and containers
-2. Container runtimes native with storage
-3. Global storage scheduling for all container platforms
-4. Two layer scheduling
-5. Bare metal provisioning for platforms
-6. Applying container management to other containerizations technologies
-6. Containers and Enterprise - HA, Clustering, Security, Container Schedulers
-7. The many modes of PaaS with Persistence
+1. Application platforms and the Enterprise - HA, Clustering, Security, Container Schedulers, Protection
+2. EMC storage platforms as persistent applications
+3. Persistent applications and containers
+4. Storage for all container runtimes and schedulers
+5. Two layer application scheduling
+6. Bare metal provisioning for platforms
+7. Applying container management to other containerizations technologies
 8. * as {code}
+
+
+
+2H16 Blog Posts
+===
+
+Title|Status|Week|Owner
+---|---|---|---
+OSS at EMC|Proposed||
+State of persistence in the eco-system|Proposed||
+Strategy - Mesos|Proposed||
+Strategy - REX-Ray|Proposed||
+Different flavors of PaaS with persistence|Proposed||
+An Example of CI with {code} projects|Proposed||
+
+
+2H16 OSS Product Roadmap
+===
+Name|Status|Issues|Description
+---|---|---|---
+SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
+Protection for containers|Proposed||Introduce protection to container platforms
+libStorage 0.2|Proposed||Service and client auth, encryption with volumes, storage pools, dynamic service configuration
+Polly 0.2|Proposed||Volume scheduler interface, GUI, mesos framework
+libStorage drivers|Approved|||Driver assimilation, NFS, VFS, Fuse, XHyve, vSphere, Ceph
+Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
+Docker and libStorage|Proposed|||
+Mesos and libStorage|Proposed|||
+RackHD with Mesos|Proposed|||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
+Rancher to Polly|Proposed||@codenrhoden|Integrate volumes as 1st class
+REX-Ray CI with platforms|Proposed||Nightly testing of REX-Ray with capable platforms
+
+2H16 Technical Marketing Roadmap
+===
+
+Name|Status|Issues|Description
+---|---|---|---
+Application Demos|Proposed|||Create demos of applications using persistence features
+EMC {code} Summit|||
+OSS and your customers|||
+Product presentation updates|||
+EU - DockerCon, MesosCon, OSCON|||
 
 
 2Q16 Blog Posts
@@ -29,39 +70,6 @@ REX-Ray 0.4.0, Vagrant and SIOv2|Active|May-30|@cduchesne
 REX-Ray and AWS|Active|May-30|@mux
 {code} sessions|Proposed|May-30|@clintonskitson
 {code} sessions|Proposed|May-30|@cduchesne
-OSS at EMC|Proposed||
-State of persistence in the eco-system|Proposed||
-Strategy - Mesos|Proposed||
-Strategy - REX-Ray|Proposed||
-Different flavors of PaaS with persistence|Proposed||
-An Example of CI with {code} projects|Proposed||
-
-
-2H16 OSS Product Roadmap
-===
-Name|Status|Issues|Description
----|---|---|---
-libStorage 0.2|Proposed||Service and client auth, encryption with volumes, storage pools, dynamic service configuration
-Polly 0.2|Proposed||Volume scheduler interface, GUI, mesos framework
-libStorage drivers|Approved|||Driver assimilation, NFS, VFS, Fuse, XHyve, vSphere, Ceph
-Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
-Docker and libStorage|Proposed|||
-Mesos and libStorage|Proposed|||
-SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
-RackHD with Mesos|Proposed|||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
-Rancher to Polly|Proposed||@codenrhoden|Integrate volumes as 1st class
-REX-Ray CI with platforms|Proposed||Nightly testing of REX-Ray with capable platforms
-
-2H16 Technical Marketing Roadmap
-===
-
-Name|Status|Issues|Description
----|---|---|---
-Application Demos|Proposed|||Create demos of applications using persistence features
-EMC {code} Summit|||
-OSS and your customers|||
-Product presentation updates|||
-EU - DockerCon, MesosCon, OSCON|||
 
 
 2Q16 OSS Project Roadmap
