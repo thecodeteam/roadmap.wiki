@@ -64,9 +64,9 @@ RackHD with Docker Machine|Complete||@kenny|Updates to include de-provisioning
 mesos-module-libstorage|Approved||@cantbewong|Create new module for libstorage integration
 Polly|Active||@cantbewong|A storage scheduler for container platforms
 libStorage|Active|[Issues](https://github.com/emccode/roadmap/issues?q=is%3Aissue+label%3A%22project%2FDocker+LibStorage%22)|@akutz|Implement a portable and remotable plugin architecture for storage across open source projects.
-libStorage drivers|Approved||Add new drivers to libStorage and migrate existing to 0.4
-Application Demos|Proposed||Create demos of applications using persistence features
-RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
+libStorage drivers|Approved|||Add new drivers to libStorage and migrate existing to 0.4
+Application Demos|Proposed|||Create demos of applications using persistence features
+RackHD with Mesos|Proposed|||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
 
 1Q16 OSS Project Roadmap
 ===
