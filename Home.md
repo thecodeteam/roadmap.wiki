@@ -21,13 +21,13 @@
 ===
 Name|Status|Issues|Description
 ---|---|---|---
+libStorage 0.2|Proposed||Service and client auth, encryption with volumes, storage pools, dynamic service configuration
+Polly 0.2|Proposed||GUI, scale, high availability, volume scheduler interface, mesos framework integration
+libStorage drivers|Approved||Driver assimilation, NFS, VFS, Fuse, XHyve, vSphere, Ceph
 SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 Mesos and external resources|Proposed||Add ability to offer volumes and physical resources
 Docker and libStorage|Proposed||Storage native to platforms
 Mesos and libStorage|Proposed||Storage native to platforms
-libStorage 0.2|Proposed||Service and client auth, encryption with volumes, storage pools, dynamic service configuration
-Polly 0.2|Proposed||Volume scheduler interface, GUI, mesos framework
-libStorage drivers|Approved||Driver assimilation, NFS, VFS, Fuse, XHyve, vSphere, Ceph
 Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
 Protection for containers|Proposed||Introduce protection to container platforms
 RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
@@ -96,6 +96,7 @@ REX-Ray 0.4|Active||@akutz|Updates to include security, client/server modes, pro
 libStorage and Kubernetes|Active||@vladimivivien|Integrate libstorage to k8
 RackHDCLI|Active||@codenrhoden|Functional CLI for RackHD management and integration opporunities
 mesos-module-libstorage|Active||@cantbewong|Create new module for libstorage integration
+Polly 0.1.1|Active||@dvonthenen|Stability and usability enhancements
 RackHD with Kubernetes|Complete||@codenrhoden|Machine lifecycle management from k8
 RackHD with Docker Machine|Complete||@kenny|Updates to include de-provisioning
 Polly|Complete||@cantbewong|A storage scheduler for container platforms
