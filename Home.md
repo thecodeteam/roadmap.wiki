@@ -80,13 +80,13 @@ Partner Posts|Complete|May-2|
 EMCW2016 Review|Complete|May-9|@jonasrosland
 CF+Mesos (cf summit)|Complete|May-22|@jonasrosland
 OSCON2016 Review|Complete|May-22|@cantbewong
-Polly 0.1|Active|May-30|@cduchesne
-REX-Ray and AWS|Active|May-30|@mux
-Vagrant, RR 0.4.0, libStorage 0.1|Active|May-30|
-RackHD CLI|Proposed|Jun-4|@codenrhoden
-Portable storage driver framework|Proposed|Jun-4|
-K8 and libStorage|Proposed|Jun-11|
-Mesos and libStorage|Proposed|Jun-18|
+Polly 0.1|Active||@cduchesne
+REX-Ray and AWS|Active||@mux
+Vagrant, RR 0.4.0, libStorage 0.1|Active||
+RackHD CLI|Proposed||@codenrhoden
+Portable storage driver framework|Proposed||
+K8 and libStorage|Proposed||
+Mesos and libStorage|Proposed||
 {code} sessions|Proposed||@clintonskitson
 {code} sessions|Proposed||@cduchesne
 
