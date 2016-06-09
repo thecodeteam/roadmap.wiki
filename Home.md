@@ -37,8 +37,8 @@ Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17|3Q17
 1||Security|||||X|
 2|[Polly](https://github.com/emccode/polly)|Features|X|||X|X|
 2||Reliability||X||||
-2||Usability|||X|X|X|
-2||Availability|||X|||
+2||Usability|||X|||
+2||Availability||||X||
 2||Tenancy|||||X|
 2||Security|||||X|
 2||Scalability||||||X
