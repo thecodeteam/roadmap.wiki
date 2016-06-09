@@ -19,27 +19,28 @@
 
 OSS Goal and Theme Timelines
 ===
-Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17|3Q17|4Q17
----|---|---|---|---|---|---|---|---|---
-1|REX-Ray|Features|X||||||
-1|libStorage|Stability|X|X|||||
-1||Embed Upstream|X|X|X||||
-1||Drivers||X|X||||
-1||Features||||X|X||
-1||Scalability||||X|X||
-1||Availability||||X|||
-1||Security|||||X||
-2|Polly|Features|X|||X|X||
-2||Reliability||X|||||
-2||Usability|||X|X|X||
-2||Availability|||X||||
-2||Scalability|||||X||
-2||Security|||||X||
-3|Persistent Applications with storage|||X|X||||
-4|RackHD in platforms||||X|X|X||
-5|ScaleIO as a persistent application|||||X|X||
-1|Protection|||||||X|X
-1|Monitoring|||||||X|X
+Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17|3Q17
+---|---|---|---|---|---|---|---|---
+1|REX-Ray|Features|X|||||
+1|libStorage|Stability|X|X||||
+1||Embed Upstream|X|X|X|||
+1||Drivers||X|X|||
+1||Features||||X|X|
+1||Scalability||||X|X|
+1||Availability||||X||
+1||Security|||||X|
+2|Polly|Features|X|||X|X|
+2||Reliability||X||||
+2||Usability|||X|X|X|
+2||Availability|||X|||
+2||Scalability|||||X|
+2||Security|||||X|
+3|Persistent Applications with storage|||X|X|||
+4|RackHD in platforms||||X|X|X|
+5|ScaleIO as a persistent application|||||X|X|
+1|Protection|||||||X
+1|Monitoring|||||||X
+
 Partner Activity
 ===
 Partner|2Q16|3Q16|4Q16|1Q17|2Q17
