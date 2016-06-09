@@ -28,9 +28,9 @@ Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17
 2|Polly|Reliability|X|X|||
 2||Usability|||X|X|X
 2||Features||||X|X
-3|RackHD||||X|X|X
-4|Persistent Applications|||X|X||
-5|ScaleIO|||||X|X
+3|RackHD in platforms||||X|X|X
+4|Persistent Applications with storage|||X|X||
+5|ScaleIO as a persistent application|||||X|X
 
 2H16 OSS Product Roadmap
 ===
