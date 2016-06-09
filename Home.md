@@ -20,7 +20,10 @@
 OSS Goal and Theme Timelines
 ===
 Critical Dates
+- 4Q16 US - DellWorld
+- 1Q17 EU - DockerCon
 - 2Q17 US - EMCW, OSCON, MesosCon, DockerCon
+- 3Q17 EU - OSCON, MesosCon
 
 Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17|3Q17
 ---|---|---|---|---|---|---|---|---
