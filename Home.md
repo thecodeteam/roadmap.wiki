@@ -33,8 +33,9 @@ Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17|3Q17
 2||Reliability||X||||
 2||Usability|||X|X|X|
 2||Availability|||X|||
-2||Scalability|||||X|
+2||Tenancy|||||X|
 2||Security|||||X|
+2||Scalability||||||X
 3|Persistent Applications with storage|||X|X|||
 4|RackHD in platforms||||X|X|X|
 5|ScaleIO as a persistent application|||||X|X|
@@ -59,9 +60,9 @@ Name|Status|Issues|Description
 ---|---|---|---
 libStorage 0.2|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.2.0)|Service and client auth, encryption with volumes, storage pools, dynamic service configuration, drivers
 libStorage 0.3|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.3.0)|
-Polly 0.2|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.2.0)|GUI, scale, high availability, volume scheduler interface, mesos framework integration
-Polly 0.3|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.3.0)|
-REX-Ray 0.5|Proposed|[Issues](https://github.com/emccode/rexray/milestones/0.5.0)|
+Polly 0.2|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.2.0)|GUI, volume scheduler interface, mesos framework integration
+Polly 0.3|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.3.0)|Scalability, security
+REX-Ray 0.5|Proposed|[Issues](https://github.com/emccode/rexray/milestones/0.5.0)|Security, tenancy
 SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 Mesos and external resources|Proposed||Add ability to offer volumes and physical resources
 Docker and libStorage|Proposed||Storage native to platforms
