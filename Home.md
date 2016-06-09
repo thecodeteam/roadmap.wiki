@@ -19,7 +19,7 @@
 
 OSS Goal and Theme Timelines
 ===
-Critical Dates
+Critical dates to consider for exposing features and functionality of projects.
 - 4Q16 US - DellWorld
 - 1Q17 EU - DockerCon
 - 2Q17 US - EMCW, OSCON, MesosCon, DockerCon
