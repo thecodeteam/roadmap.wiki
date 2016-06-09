@@ -23,14 +23,18 @@ Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17
 ---|---|---|---|---|---|---|---
 1|REX-Ray|Features|X||||
 1|libStorage|Stability|X|X|||
-1||Availability|||X|X|
-1||Integration|X|X|||
+1||Embed Upstream|X|X|||
 1||Drivers||X|X|X|X
 1||Features||||X|X
+1||Scalability||||X|X
+1||Availability||||X|
+1||Security||||X|
 2|Polly|Reliability|X|X|||
 2||Availability|||X||
 2||Usability|||X|X|X
 2||Features||||X|X
+2||Scalability|||||X
+2||Security|||||X
 3|RackHD in platforms||||X|X|X
 4|Persistent Applications with storage|||X|X||
 5|ScaleIO as a persistent application|||||X|X
