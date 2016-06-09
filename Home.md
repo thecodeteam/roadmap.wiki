@@ -1,4 +1,4 @@
-2016 Goals
+Goals
 ===
 1. Enable open source infrastructure and integration to EMCII
 2. Storage does not play role in decision between application platforms
@@ -6,7 +6,7 @@
 4. Application platforms can deploy their own physical infrastructure
 5. EMC storage platforms can be managed as applications
 
-2016 Themes
+Themes
 ===
 1. Application platforms and the Enterprise - HA, Clustering, Security, Container Schedulers, Protection, Monitoring
 2. Persistent applications and containers
