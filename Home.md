@@ -21,11 +21,13 @@ OSS Goal and Theme Timelines
 ===
 Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17
 ---|---|---|---|---|---|---|---
-1|libStorage|Reliability|X|X|||
+1|REX-Ray|Features|X||||
+1|libStorage|Stability|X|X|||
 1||Integration|X|X|||
 1||Drivers||X|X|X|X
 1||Features||||X|X
 2|Polly|Reliability|X|X|||
+2||Availability|||X||
 2||Usability|||X|X|X
 2||Features||||X|X
 3|RackHD in platforms||||X|X|X
