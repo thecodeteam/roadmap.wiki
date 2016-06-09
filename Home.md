@@ -2,8 +2,8 @@
 ===
 1. Enable open source infrastructure and integration to EMCII
 2. Storage does not play role in decision between application platforms
-3. Application platforms can deploy their own physical infrastructure
-4. Applications on platforms can natively be storage aware
+3. Applications on platforms can natively be storage aware
+4. Application platforms can deploy their own physical infrastructure
 5. EMC storage platforms can be managed as applications
 
 2016 Themes
@@ -35,8 +35,8 @@ Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17
 2||Availability|||X||
 2||Scalability|||||X
 2||Security|||||X
-3|RackHD in platforms||||X|X|X
-4|Persistent Applications with storage|||X|X||
+3|Persistent Applications with storage|||X|X||
+4|RackHD in platforms||||X|X|X
 5|ScaleIO as a persistent application|||||X|X
 
 2H16 OSS Product Roadmap
