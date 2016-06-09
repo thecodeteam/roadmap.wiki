@@ -45,6 +45,7 @@ Partner Activity
 ===
 Partner|2Q16|3Q16|4Q16|1Q17|2Q17
 ---|---|---|---|---|---
+Rancher|X|X|||
 Mesosphere||X|X||
 Docker||||X|X
 Google|X||||
@@ -56,9 +57,11 @@ Hashicorp|||||X
 ===
 Name|Status|Issues|Description
 ---|---|---|---
-libStorage 0.2|Proposed||Service and client auth, encryption with volumes, storage pools, dynamic service configuration
-Polly 0.2|Proposed||GUI, scale, high availability, volume scheduler interface, mesos framework integration
-libStorage drivers|Approved||Driver assimilation, NFS, VFS, Fuse, XHyve, vSphere, Ceph
+libStorage 0.2|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.2.0)|Service and client auth, encryption with volumes, storage pools, dynamic service configuration, drivers
+libStorage 0.3|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.3.0)|
+Polly 0.2|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.2.0)|GUI, scale, high availability, volume scheduler interface, mesos framework integration
+Polly 0.3|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.3.0)|
+REX-Ray 0.5|Proposed|[Issues](https://github.com/emccode/rexray/milestones/0.5.0)|
 SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 Mesos and external resources|Proposed||Add ability to offer volumes and physical resources
 Docker and libStorage|Proposed||Storage native to platforms
