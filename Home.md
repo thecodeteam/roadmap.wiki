@@ -13,7 +13,7 @@ Goal|Projects|2Q16|3Q16|4Q16|1Q17|2Q17
 1|REX-Ray|X|X|X||
 2|libStorage, Polly|X|X|X|X|X
 3|RackHD|||X|X|X
-4|Cassandra, Redis||X|X||
+4|Persistent Applications||X|X||
 5|ScaleIO||||X|X
 
 2016 Themes
