@@ -19,6 +19,9 @@
 
 OSS Goal and Theme Timelines
 ===
+Critical Dates
+- 2Q17 US - EMCW, OSCON, MesosCon, DockerCon
+
 Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17|3Q17
 ---|---|---|---|---|---|---|---|---
 1|[REX-Ray](https://github.com/emccode/rexray/milestones)|Features|X|||||
