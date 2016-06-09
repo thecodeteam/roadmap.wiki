@@ -6,16 +6,6 @@
 4. Applications on platforms can natively be storage aware
 5. EMC storage platforms can be managed as applications
 
-OSS Goal Timelines
-===
-Goal|Projects|2Q16|3Q16|4Q16|1Q17|2Q17
----|---|---|---|---|---|---
-1|REX-Ray|X|X|X||
-2|libStorage, Polly|X|X|X|X|X
-3|RackHD|||X|X|X
-4|Persistent Applications||X|X||
-5|ScaleIO||||X|X
-
 2016 Themes
 ===
 1. Application platforms and the Enterprise - HA, Clustering, Security, Container Schedulers, Protection, Monitoring
@@ -27,7 +17,20 @@ Goal|Projects|2Q16|3Q16|4Q16|1Q17|2Q17
 7. Applying container management to other containerizations technologies
 8. * as {code}
 
-
+OSS Goal and Theme Timelines
+===
+Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17
+---|---|---|---|---|---|---|---
+1|libStorage|Reliability|X|X|||
+1||Integration|X|X|||
+1||Drivers||X|X|X|X
+1||Features||||X|X
+2|Polly|Reliability|X|X|||
+2||Usability|||X|X|X
+2||Features||||X|X
+3|RackHD||||X|X|X
+4|Persistent Applications|||X|X||
+5|ScaleIO|||||X|X
 
 2H16 OSS Product Roadmap
 ===
