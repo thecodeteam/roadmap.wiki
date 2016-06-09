@@ -22,14 +22,14 @@ OSS Goal and Theme Timelines
 Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17|3Q17
 ---|---|---|---|---|---|---|---|---
 1|[REX-Ray](https://github.com/emccode/rexray/milestones)|Features|X|||||
-1|libStorage|Stability|X|X||||
+1|[libStorage](https://github.com/emccode/libstorage)|Stability|X|X||||
 1||Embed Upstream|X|X|X|||
 1||Drivers||X|X|||
 1||Features||||X|X|
 1||Scalability||||X|X|
 1||Availability||||X||
 1||Security|||||X|
-2|Polly|Features|X|||X|X|
+2|[Polly](https://github.com/emccode/polly)|Features|X|||X|X|
 2||Reliability||X||||
 2||Usability|||X|X|X|
 2||Availability|||X|||
