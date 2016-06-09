@@ -39,6 +39,17 @@ Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17
 4|RackHD in platforms||||X|X|X
 5|ScaleIO as a persistent application|||||X|X
 
+Partner Activity
+===
+Partner|2Q16|3Q16|4Q16|1Q17|2Q17
+---|---|---|---|---|---
+Mesosphere||X|X||
+Docker||||X|X
+Google|X||||
+CoreOS||X|||
+Hashicorp|||||X
+
+
 2H16 OSS Product Roadmap
 ===
 Name|Status|Issues|Description
