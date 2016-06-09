@@ -30,8 +30,8 @@ Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17
 1||Availability||||X|
 1||Security||||X|
 2|Polly|Reliability|X|X|||
-2||Availability|||X||
 2||Usability|||X|X|X
+2||Availability|||X||
 2||Features||||X|X
 2||Scalability|||||X
 2||Security|||||X
