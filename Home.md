@@ -23,6 +23,7 @@ Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17
 ---|---|---|---|---|---|---|---
 1|REX-Ray|Features|X||||
 1|libStorage|Stability|X|X|||
+1|libStorage|Availability|||X|X|
 1||Integration|X|X|||
 1||Drivers||X|X|X|X
 1||Features||||X|X
