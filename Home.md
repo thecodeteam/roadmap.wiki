@@ -80,11 +80,11 @@ libStorage to Snap|Proposed||Instrumentation for storage infrastructure
 
 Name|Status|Issues|Description
 ---|---|---|---
+Product presentation updates|Proposed||
 Application Demos|Proposed|||Create demos of applications using persistence features
+EU - DockerCon, MesosCon, OSCON|Proposed||
 EMC {code} Summit|Proposed||
 OSS and your customers|Proposed||
-Product presentation updates|Proposed||
-EU - DockerCon, MesosCon, OSCON|Proposed||
 
 2H16 Blog Posts
 ===
