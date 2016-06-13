@@ -124,12 +124,12 @@ EMCW2016 Review|Complete|May-9|@jonasrosland
 CF+Mesos (cf summit)|Complete|May-22|@jonasrosland
 OSCON2016 Review|Complete|May-22|@cantbewong
 Docker 1.12 and storage|Active|Jun-13|@cduchesne
+K8 and libStorage|Proposed||@vladimirvivien
 Polly 0.1|Active||@cduchesne
 REX-Ray and AWS|Active||@mux
 Vagrant, RR 0.4.0, libStorage 0.1|Active||
 RackHD CLI|Proposed||@codenrhoden
 Portable storage driver framework|Proposed||
-K8 and libStorage|Proposed||
 Mesos and libStorage|Proposed||
 {code} sessions|Proposed||@clintonskitson
 {code} sessions|Proposed||@cduchesne
