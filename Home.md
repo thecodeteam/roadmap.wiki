@@ -27,7 +27,8 @@ Critical dates to consider for exposing features and functionality of projects.
 
 Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17|3Q17
 ---|---|---|---|---|---|---|---|---
-1|[REX-Ray](https://github.com/emccode/rexray/milestones)|Features|X|X||||
+1|[REX-Ray](https://github.com/emccode/rexray/milestones)|Features|X|||||
+1||Security||X||||
 1|[libStorage](https://github.com/emccode/libstorage)|Core|X|X||||
 1||Embed Upstream|X|X|X|||
 1||Drivers||X|X|||
