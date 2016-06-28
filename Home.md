@@ -124,14 +124,15 @@ Partner Posts|Complete|May-2|
 EMCW2016 Review|Complete|May-9|@jonasrosland
 CF+Mesos (cf summit)|Complete|May-22|@jonasrosland
 OSCON2016 Review|Complete|May-22|@cantbewong
-Docker 1.12 and storage|Active|Jun-13|@cduchesne
-K8 and libStorage|Proposed||@vladimirvivien
-Polly 0.1|Active||@cduchesne
-REX-Ray and AWS|Active||@mux
-Vagrant, RR 0.4.0, libStorage 0.1|Active||
+Docker 1.12 and storage|Complete|Jun-20|@cduchesne
+ECS and collectd|Complete|Jun-27|@mux
+K8 and libStorage|Active|Jul-7|@vladimirvivien
+Polly 0.1.1|Active|Jul-11|@cduchesne
+RR 0.4 and libStorage 0.1|Active|Jul-11|@akutz
 RackHD CLI|Proposed||@codenrhoden
+Mesos and libStorage|Proposed||@cantbewong
+REX-Ray and AWS|Active||@mux
 Portable storage driver framework|Proposed||
-Mesos and libStorage|Proposed||
 {code} sessions|Proposed||@clintonskitson
 {code} sessions|Proposed||@cduchesne
 
@@ -145,6 +146,7 @@ libStorage and Kubernetes|Active||@vladimivivien|Integrate libstorage to k8
 RackHDCLI|Active||@codenrhoden|Functional CLI for RackHD management and integration opporunities
 mesos-module-libstorage|Active||@cantbewong|Create new module for libstorage integration
 Polly 0.1.1|Active||@dvonthenen|Stability and usability enhancements
+ECS and Collectd|Complete|[Here](https://blog.emccode.com/2016/06/27/monitoring-emc-elastic-cloud-storage-with-grafana/)|@mux and @jonasrosland|Monitor ECS with open source tools
 RackHD with Kubernetes|Complete||@codenrhoden|Machine lifecycle management from k8
 RackHD with Docker Machine|Complete||@kenny|Updates to include de-provisioning
 Polly|Complete||@cantbewong|A storage scheduler for container platforms
