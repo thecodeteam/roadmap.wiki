@@ -98,6 +98,7 @@ OSS and your customers|Proposed||
 
 Title|Status|Week|Owner
 ---|---|---|---
+REX-Ray and/or libStorage|Proposed||@clintonskitson
 Introducing a ScaleIO framework for Mesos|Proposed|
 Volume scheduling for schedulers|Proposed|
 Docker for Mac and external volumes|Proposed|
