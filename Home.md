@@ -82,7 +82,7 @@ Title|Status|Week|Owner
 ---|---|---|---
 ContainerCon Tokyo|Complete|Jul-18|@contbewong
 Snap and ScaleIO|Complete|Jul-25|@mux
-Updated demos|Proposed|Aug-1|@kcoleman
+Updated demos|Proposed|Aug-1|
 ScaleIO mesos framework|Proposed||@dvonthenen
 Storage strategy|Proposed||@clintonskitson
 K8 and libStorage|Proposed||@vladimirvivien
