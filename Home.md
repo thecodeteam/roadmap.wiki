@@ -127,11 +127,8 @@ ECS and collectd|Complete|Jun-27|@mux
 
 Name|Status|Issues|Person|Description
 ---|---|---|---|---
-REX-Ray 0.4|Active||@akutz|Updates to include security, client/server modes, profiles, and multiple drivers configs
-libStorage and Kubernetes|Active||@vladimivivien|Integrate libstorage to k8
-RackHDCLI|Active||@codenrhoden|Functional CLI for RackHD management and integration opporunities
-mesos-module-libstorage|Active||@cantbewong|Create new module for libstorage integration
-Polly 0.1.1|Active||@dvonthenen|Stability and usability enhancements
+REX-Ray 0.4|Complete||@akutz|Updates to include security, client/server modes, profiles, and multiple drivers configs
+Polly 0.1.1|Complete||@dvonthenen|Stability and usability enhancements
 ECS and Collectd|Complete|[Here](https://blog.emccode.com/2016/06/27/monitoring-emc-elastic-cloud-storage-with-grafana/)|@mux and @jonasrosland|Monitor ECS with open source tools
 RackHD with Kubernetes|Complete||@codenrhoden|Machine lifecycle management from k8
 RackHD with Docker Machine|Complete||@kenny|Updates to include de-provisioning
