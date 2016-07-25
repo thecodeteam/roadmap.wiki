@@ -25,52 +25,16 @@ Critical dates to consider for exposing features and functionality of projects.
 - 2Q17 US - EMCW, OSCON, MesosCon, DockerCon
 - 3Q17 EU - OSCON, MesosCon
 
-Goal|Projects|Theme|2Q16|3Q16|4Q16|1Q17|2Q17|3Q17
----|---|---|---|---|---|---|---|---
-1|[REX-Ray](https://github.com/emccode/rexray/milestones)|Features|X|||||
-1||Security||X||||
-1|[libStorage](https://github.com/emccode/libstorage/milestones)|Core|X|X||||
-1||Embed Upstream|X|X|X|||
-1||Drivers||X|X|||
-1||Features||||X|X|
-1||Scalability||||X|X|
-1||Availability||||X||
-1||Security|||||X|
-2|[Polly](https://github.com/emccode/polly/milestones)|Features|X|||X|X|
-2||Core||X||||
-2||Usability|||X|||
-2||Availability||||X||
-2||Tenancy|||||X|
-2||Security|||||X|
-2||Scalability||||||X
-3|Persistent Applications with storage|||X|X|||
-4|RackHD in platforms||||X|X|X|
-5|ScaleIO as a persistent application|||||X|X|
-1|Protection|||||||X
-1|Monitoring|||||||X
-
-Partner Activity
-===
-Partner|2Q16|3Q16|4Q16|1Q17|2Q17
----|---|---|---|---|---
-Rancher|X|X|||
-Mesosphere||X|X||
-Docker||||X|X
-Google|X||||
-CoreOS||X|||
-Hashicorp|||||X
-
 
 2H16 OSS Product Roadmap
 ===
 Name|Status|Issues|Description
 ---|---|---|---
-libStorage 0.2|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.2.0)|Service and client auth, encryption with volumes, storage pools, dynamic service configuration, drivers
+libStorage 0.2|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.3.0)|
 libStorage 0.3|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.3.0)|
 Polly 0.2|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.2.0)|GUI, volume scheduler interface, mesos framework integration
 Polly 0.3|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.3.0)|Scalability, security
 REX-Ray 0.5|Proposed|[Issues](https://github.com/emccode/rexray/milestones/0.5.0)|Security, tenancy
-SDS Framework|Proposed||Build tool for declaratively managing lifecycle of SDS platforms
 Mesos and external resources|Proposed||Add ability to offer volumes and physical resources
 Docker and libStorage|Proposed||Storage native to platforms
 Mesos and libStorage|Proposed||Storage native to platforms
@@ -111,6 +75,36 @@ Strategy - REX-Ray|Proposed||
 Different flavors of PaaS with persistence|Proposed||
 An Example of CI with {code} projects|Proposed||
 
+3Q16 Blog Posts
+===
+
+Title|Status|Week|Owner
+---|---|---|---
+ContainerCon Tokyo|Complete|Jul-18|@contbewong
+Snap and ScaleIO|Complete|Jul-25|@mux
+Updated demos|Proposed|Aug-1|@kcoleman
+ScaleIO mesos framework|Proposed||@dvonthenen
+Storage strategy|Proposed||@clintonskitson
+K8 and libStorage|Proposed||@vladimirvivien
+Polly 0.1.1|Proposed||@cduchesne
+RR 0.4 and libStorage 0.1|Active|Aug-9|@akutz
+RackHD CLI, and machine driver update|Proposed|Aug-9|@codenrhoden
+Mesos and libStorage|Proposed||@cantbewong
+Portable storage driver framework|Proposed||
+
+
+3Q16 OSS Product Roadmap
+===
+Name|Status|Issues|Description
+---|---|---|---
+libStorage|Active||Iterative updates with drivers for VFS, EC2, OpenStack
+K8 and libStorage|Active||Implement libStorage client in K8
+REX-Ray|Proposed||Updated integration testing
+Polly|Proposed||New caching layer for scale
+ScaleIO Mesos Framework|Active||Deploy SIO and configure for persistence on Mesos agents
+Docker Machine RackHD|Active||RackHD to include pool provisioning and full orchestration
+ScaleIO and Snap|Complete||Integrate SIO and Snap for monitoring
+Mesos module libStorage|Proposed||Create module for libStorage
 
 2Q16 Blog Posts
 ===
@@ -127,15 +121,6 @@ CF+Mesos (cf summit)|Complete|May-22|@jonasrosland
 OSCON2016 Review|Complete|May-22|@cantbewong
 Docker 1.12 and storage|Complete|Jun-20|@cduchesne
 ECS and collectd|Complete|Jun-27|@mux
-K8 and libStorage|Active|Jul-7|@vladimirvivien
-Polly 0.1.1|Active|Jul-11|@cduchesne
-RR 0.4 and libStorage 0.1|Active|Jul-11|@akutz
-RackHD CLI|Proposed||@codenrhoden
-Mesos and libStorage|Proposed||@cantbewong
-REX-Ray and AWS|Active||@mux
-Portable storage driver framework|Proposed||
-{code} sessions|Proposed||@clintonskitson
-{code} sessions|Proposed||@cduchesne
 
 2Q16 OSS Project Roadmap
 ===
