@@ -87,7 +87,7 @@ RackHD CLI, and machine driver update|Proposed|Aug-22|@codenrhoden
 RackHD homelab|Proposed|Aug-22|@codenrhoden
 ScaleIO mesos framework|Proposed|Aug-29|@dvonthenen
 Minecraft and persistence|Proposed|Sep-4
-AWS EBS and EFS|Proposed|Sep-4|
+REX-Ray AWS EBS and EFS|Proposed|Sep-4|EBS enhanced, EFS community contributed
 Storage strategy|Proposed||@clintonskitson
 K8 and libStorage|Proposed||@vladimirvivien
 Polly 0.1.1|Proposed||@cduchesne
