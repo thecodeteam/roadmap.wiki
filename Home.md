@@ -62,7 +62,7 @@ OSS and your customers|Proposed||
 
 Title|Status|Week|Owner
 ---|---|---|---
-REX-Ray and/or libStorage|Proposed||@clintonskitson
+REX-Ray and/or libStorage|Proposed||
 Introducing a ScaleIO framework for Mesos|Proposed|
 Volume scheduling for schedulers|Proposed|
 Docker for Mac and external volumes|Proposed|
@@ -82,13 +82,14 @@ Title|Status|Week|Owner
 ---|---|---|---
 ContainerCon Tokyo|Complete|Jul-18|@contbewong
 Snap and ScaleIO|Complete|Jul-25|@mux
-Updated demos|Proposed|Aug-1|
-ScaleIO mesos framework|Proposed||@dvonthenen
+Mesos 1.0|Complete|Aug-1|@kcoleman
+RackHD CLI, and machine driver update|Proposed|Aug-22|@codenrhoden
+RackHD homelab|Proposed|Aug-22|@codenrhoden
+ScaleIO mesos framework|Proposed|Aug-29|@dvonthenen
 Storage strategy|Proposed||@clintonskitson
 K8 and libStorage|Proposed||@vladimirvivien
 Polly 0.1.1|Proposed||@cduchesne
-RR 0.4 and libStorage 0.1|Active|Aug-9|@akutz
-RackHD CLI, and machine driver update|Proposed|Aug-9|@codenrhoden
+RR 0.4 and libStorage 0.1|Active||@akutz
 Mesos and libStorage|Proposed||@cantbewong
 Portable storage driver framework|Proposed||
 
