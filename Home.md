@@ -1,6 +1,6 @@
 Industry Trends
 ===
-1. Container to Application platform progression
+1. Container to Application Platform progression
   1. Enterprise concerns for scale, scheduling, HA, clustering, security, protection, and monitoring
   2. Pure-play applications platforms
   3. Postponing of standardization
