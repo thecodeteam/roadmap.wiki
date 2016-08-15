@@ -39,6 +39,19 @@ Critical dates to consider for exposing features and functionality of projects.
 - 4Q17 US - KubeCon
 
 
+3Q16 OSS Product Roadmap
+===
+Name|Status|Issues|Description
+---|---|---|---
+ScaleIO Mesos Framework|Active||Deploy SIO and configure for persistence on Mesos agents
+Docker Machine RackHD|Active||RackHD to include pool provisioning and full orchestration
+libStorage|Active||Iterative updates with drivers for VFS, EC2, OpenStack
+K8 and libStorage|Active||Implement libStorage client in K8
+Mesos module libStorage|Proposed||Create module for libStorage
+Polly|Proposed||New caching layer for scale
+ScaleIO and Snap|Complete||Integrate SIO and Snap for monitoring
+
+
 3Q16 Blog Posts
 ===
 
@@ -59,20 +72,6 @@ Polly 0.1.1|Proposed||@cduchesne
 RR 0.4 and libStorage 0.1|Active||@akutz
 Mesos and libStorage|Proposed||@cantbewong
 Portable storage driver framework|Proposed||
-
-
-3Q16 OSS Product Roadmap
-===
-Name|Status|Issues|Description
----|---|---|---
-libStorage|Active||Iterative updates with drivers for VFS, EC2, OpenStack
-K8 and libStorage|Active||Implement libStorage client in K8
-REX-Ray|Proposed||Updated integration testing
-Polly|Proposed||New caching layer for scale
-ScaleIO Mesos Framework|Active||Deploy SIO and configure for persistence on Mesos agents
-Docker Machine RackHD|Active||RackHD to include pool provisioning and full orchestration
-ScaleIO and Snap|Complete||Integrate SIO and Snap for monitoring
-Mesos module libStorage|Proposed||Create module for libStorage
 
 
 2H16 OSS Product Roadmap
