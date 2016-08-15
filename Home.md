@@ -25,6 +25,7 @@ Goals
   1. Focus on open source tools and integration to EMCII
   2. Ensure product roadmaps inclusive of projects and open source tools
 2. Enable solutions for private cloud deployments of container and application platforms
+  1. Embed persistence features with application management
   1. Ensure storage does not play role in decision between application platforms
   2. Enable application platforms to deploy their own physical infrastructure
 3. Simplify the management of SDS
