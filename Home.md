@@ -83,6 +83,7 @@ Title|Status|Week|Owner
 ContainerCon Tokyo|Complete|Jul-18|@contbewong
 Snap and ScaleIO|Complete|Jul-25|@mux
 Mesos 1.0|Complete|Aug-1|@kcoleman
+Drone Nationals|Complete|Aug-8|@mux
 RackHD home lab|Proposed|Aug-15|@codenrhoden
 RackHD CLI, release, and machine driver update|Proposed|Aug-22|@codenrhoden
 ScaleIO mesos framework|Proposed|Aug-29|@dvonthenen
