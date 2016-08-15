@@ -19,7 +19,7 @@ Industry Trends
 5. DevOps and Open Source
   1. Enterprises embrace software and automation
 
-3Q2016 Goals
+Goals
 ===
 1. Make EMC relevant to the DevOps persona
   1. Focus on open source tools and integration to EMCII
