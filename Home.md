@@ -44,7 +44,7 @@ Critical dates to consider for exposing features and functionality of projects.
 Name|Status|Issues|Description
 ---|---|---|---
 ScaleIO Mesos Framework|Active||Deploy SIO and configure for persistence on Mesos agents
-Docker Machine RackHD|Active||RackHD to include pool provisioning and full orchestration
+Docker Machine, Kuberenets, and RackHD|Active||RackHD to include pool provisioning and full orchestration
 libStorage|Active||Iterative updates with drivers for VFS, EC2, OpenStack
 K8 and libStorage|Active||Implement libStorage client in K8
 Mesos module libStorage|Proposed||Create module for libStorage
