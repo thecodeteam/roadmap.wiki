@@ -1,9 +1,10 @@
 Industry Trends
 ===
-1. Application platforms and the Enterprise
-  1. Scale, scheduling, HA, clustering, security, protection, and monitoring
-  2. Postponing of standardization
-  3. Pure-play applications platforms
+1. Container to application platform progression
+  1. Enterprise concerns for scale, scheduling, HA, clustering, security, protection, and monitoring
+  2. Pure-play applications platforms
+  3. Postponing of standardization
+  4. Runtime opportunities expand beyond containers
 2. Persistent storage for applications and containers
   1. Storage as 1st class resource
   2. Additional use cases are possible with containers
@@ -13,7 +14,6 @@ Industry Trends
   1. Two layer application scheduling from all
   2. Distributed persistent applications managed like micro-services
   3. Storage platforms are just scale-out persistent applications
-  4. Application platforms with more workload options become super-set of container functionality
 4. Platform self-actualization of resources
   1. Bare metal provisioning for application platforms
 5. DevOps and Open Source
