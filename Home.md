@@ -1,21 +1,33 @@
-Goals
+Industry Trends
 ===
-1. Enable open source infrastructure and integration to EMCII
-2. Storage does not play role in decision between application platforms
-3. Applications on platforms can natively be storage aware
-4. Application platforms can deploy their own physical infrastructure
-5. EMC storage platforms can be managed as applications
-
-Themes
-===
-1. Application platforms and the Enterprise - HA, Clustering, Security, Container Schedulers, Protection, Monitoring
+1. Application platforms and the Enterprise
+  1. Focus on HA, Clustering, Security, Container Schedulers, Protection, Monitoring
+  2. Pure-play applications platforms
 2. Persistent applications and containers
-3. Storage features and implementation common among container runtimes and schedulers
-4. EMC storage platforms are just scale-out persistent applications
-5. Two layer application scheduling from all
-6. Bare metal provisioning for application platforms
-7. Applying container management to other containerizations technologies
-8. * as {code}
+  1. Storage features and implementation common among container runtimes and schedulers
+  2. Storage sprawl for application platforms
+3. Simplify micro-services, applications, and containers as a service
+  1. Storage platforms are just scale-out persistent applications
+  2. Two layer application scheduling from all
+  3. Scale becomes innate and scheduling is programmable
+4. Platform self-actualization of resources
+  1. Bare metal provisioning for application platforms
+  2. Beyond containers for applications
+  3. Applying container management to other containerization technologies
+5. DevOps and Open Source
+  1. * as {code}
+
+3Q2016 Goals
+===
+1. Make EMC relevant to the DevOps persona
+  1. Focus on open source tools and integration to EMCII
+2. Enable solutions for private cloud deployments of containers
+  1. Ensure storage does not play role in decision between application platforms
+  2. Enable applications on platforms to natively be storage aware
+  3. Enable application platforms to deploy their own physical infrastructure
+3. Simplify the management of SDS
+  1. Enable EMC storage platforms to be managed as distributed applications
+
 
 OSS Goal and Theme Timelines
 ===
@@ -26,54 +38,6 @@ Critical dates to consider for exposing features and functionality of projects.
 - 3Q17 EU - OSCON, MesosCon
 
 
-2H16 OSS Product Roadmap
-===
-Name|Status|Issues|Description
----|---|---|---
-libStorage 0.2|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.3.0)|
-libStorage 0.3|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.3.0)|
-Polly 0.2|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.2.0)|GUI, volume scheduler interface, mesos framework integration
-Polly 0.3|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.3.0)|Scalability, security
-REX-Ray 0.5|Proposed|[Issues](https://github.com/emccode/rexray/milestones/0.5.0)|Security, tenancy
-Mesos and external resources|Proposed||Add ability to offer volumes and physical resources
-Docker and libStorage|Proposed||Storage native to platforms
-Mesos and libStorage|Proposed||Storage native to platforms
-Rkt and libStorage|Proposed||Storage native to platforms
-Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
-Protection for containers|Proposed||Introduce protection to container platforms
-RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
-Rancher to Polly|Proposed||Integrate volumes as 1st class
-REX-Ray CI with platforms|Proposed||Nightly testing of REX-Ray with capable platforms
-libStorage to Snap|Proposed||Instrumentation for storage infrastructure
-
-2H16 Technical Marketing Roadmap
-===
-
-Name|Status|Issues|Description
----|---|---|---
-Product presentation updates|Proposed||
-Application Demos|Proposed|||Create demos of applications using persistence features
-EU - DockerCon, MesosCon, OSCON|Proposed||
-EMC {code} Summit|Proposed||
-OSS and your customers|Proposed||
-
-2H16 Blog Posts
-===
-
-Title|Status|Week|Owner
----|---|---|---
-REX-Ray and/or libStorage|Proposed||
-Introducing a ScaleIO framework for Mesos|Proposed|
-Volume scheduling for schedulers|Proposed|
-Docker for Mac and external volumes|Proposed|
-Volumes work across application platforms|Proposed|
-Joining lifecycle of app+container+hardware|Proposed|
-OSS at EMC|Proposed||
-State of persistence in the eco-system|Proposed||
-Strategy - Mesos|Proposed||
-Strategy - REX-Ray|Proposed||
-Different flavors of PaaS with persistence|Proposed||
-An Example of CI with {code} projects|Proposed||
 
 3Q16 Blog Posts
 ===
@@ -109,6 +73,56 @@ ScaleIO Mesos Framework|Active||Deploy SIO and configure for persistence on Meso
 Docker Machine RackHD|Active||RackHD to include pool provisioning and full orchestration
 ScaleIO and Snap|Complete||Integrate SIO and Snap for monitoring
 Mesos module libStorage|Proposed||Create module for libStorage
+
+
+2H16 OSS Product Roadmap
+===
+Name|Status|Issues|Description
+---|---|---|---
+libStorage 0.2|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.3.0)|
+libStorage 0.3|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.3.0)|
+Polly 0.2|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.2.0)|GUI, volume scheduler interface, mesos framework integration
+Polly 0.3|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.3.0)|Scalability, security
+REX-Ray 0.5|Proposed|[Issues](https://github.com/emccode/rexray/milestones/0.5.0)|Security, tenancy
+Mesos and external resources|Proposed||Add ability to offer volumes and physical resources
+Docker and libStorage|Proposed||Storage native to platforms
+Mesos and libStorage|Proposed||Storage native to platforms
+Rkt and libStorage|Proposed||Storage native to platforms
+Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
+Protection for containers|Proposed||Introduce protection to container platforms
+RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
+Rancher to Polly|Proposed||Integrate volumes as 1st class
+REX-Ray CI with platforms|Proposed||Nightly testing of REX-Ray with capable platforms
+libStorage to Snap|Proposed||Instrumentation for storage infrastructure
+
+4Q16 Technical Marketing Roadmap
+===
+
+Name|Status|Issues|Description
+---|---|---|---
+Product presentation updates|Proposed||
+Application Demos|Proposed|||Create demos of applications using persistence features
+EU - DockerCon, MesosCon, OSCON|Proposed||
+EMC {code} Summit|Proposed||
+OSS and your customers|Proposed||
+
+4Q16 Blog Posts
+===
+
+Title|Status|Week|Owner
+---|---|---|---
+REX-Ray and/or libStorage|Proposed||
+Introducing a ScaleIO framework for Mesos|Proposed|
+Volume scheduling for schedulers|Proposed|
+Docker for Mac and external volumes|Proposed|
+Volumes work across application platforms|Proposed|
+Joining lifecycle of app+container+hardware|Proposed|
+OSS at EMC|Proposed||
+State of persistence in the eco-system|Proposed||
+Strategy - Mesos|Proposed||
+Strategy - REX-Ray|Proposed||
+Different flavors of PaaS with persistence|Proposed||
+An Example of CI with {code} projects|Proposed||
 
 2Q16 Blog Posts
 ===
