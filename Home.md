@@ -3,6 +3,7 @@ Industry Trends
 1. Application platforms and the Enterprise
   1. Focus on HA, Clustering, Security, Container Schedulers, Protection, Monitoring
   2. Pure-play applications platforms
+  3. Postponing standardization
 2. Persistent applications and containers
   1. Storage features and implementation common among container runtimes and schedulers
   2. Storage sprawl for application platforms
