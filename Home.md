@@ -1,20 +1,21 @@
 Industry Trends
 ===
 1. Application platforms and the Enterprise
-  1. Focus on HA, Clustering, Security, Container Schedulers, Protection, Monitoring
-  2. Pure-play applications platforms
-  3. Postponing standardization
-2. Persistent applications and containers
-  1. Storage features and implementation common among container runtimes and schedulers
-  2. Storage sprawl for application platforms
-3. Simplify micro-services, applications, and containers as a service
-  1. Storage platforms are just scale-out persistent applications
-  2. Two layer application scheduling from all
-  3. Scale becomes innate and scheduling is programmable
+  1. Scale, scheduling, HA, clustering, security, protection, and monitoring
+  2. Postponing of standardization
+  3. Pure-play applications platforms
+2. Persistent storage for applications and containers
+  1. Storage as 1st class resource
+  2. Additional use cases are possible with containers
+  3. Storage sprawl for application platforms
+  4. Native storage platform support
+3. Simplify operating micro-services, applications, and containers as a service
+  1. Two layer application scheduling from all
+  2. Distributed persistent applications managed like micro-services
+  3. Storage platforms are just scale-out persistent applications
+  4. Application platforms with more workload options become super-set of container functionality
 4. Platform self-actualization of resources
   1. Bare metal provisioning for application platforms
-  2. Beyond containers for applications
-  3. Applying container management to other containerization technologies
 5. DevOps and Open Source
   1. * as {code}
 
@@ -24,11 +25,9 @@ Industry Trends
   1. Focus on open source tools and integration to EMCII
 2. Enable solutions for private cloud deployments of containers
   1. Ensure storage does not play role in decision between application platforms
-  2. Enable applications on platforms to natively be storage aware
-  3. Enable application platforms to deploy their own physical infrastructure
+  2. Enable application platforms to deploy their own physical infrastructure
 3. Simplify the management of SDS
   1. Enable EMC storage platforms to be managed as distributed applications
-
 
 OSS Goal and Theme Timelines
 ===
@@ -37,7 +36,7 @@ Critical dates to consider for exposing features and functionality of projects.
 - 1Q17 EU - DockerCon
 - 2Q17 US - EMCW, OSCON, MesosCon, DockerCon
 - 3Q17 EU - OSCON, MesosCon
-
+- 4Q17 US - KubeCon
 
 
 3Q16 Blog Posts
