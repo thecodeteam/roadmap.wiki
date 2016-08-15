@@ -45,13 +45,13 @@ Critical dates to consider for exposing features and functionality of projects.
 ===
 Name|Status|Issues|Who|Description
 ---|---|---|---|---
-ScaleIO Mesos Framework|Active||@dvonthenen|Deploy SIO and configure for persistence on Mesos agents
+ScaleIO Mesos Framework|Active||@dvonthenen|Configure persistents on Mesos agents and deploy SIO
 Docker Machine, Kuberenets, and RackHD|Active||@codenrhoden|RackHD to include pool provisioning and full orchestration
-libStorage|Active||@akutz @vlad @akirawong @pheng|Iterative updates with drivers for VFS, EC2, OpenStack
-K8 and libStorage|Active||@cantbewong|Implement libStorage client in K8
-ScaleIO and container platforms|Active||@clintonskitson|Influence SIO supported solutions
+libStorage|Active||@akutz @vlad @akirawong @pheng|Iterative updates with drivers for VFS, AWS EC2, AWS EFS, OpenStack
+K8 and libStorage|Active||@cantbewong|Integrate libStorage to K8
+ScaleIO and container platforms|Active||@clintonskitson|Influence formal SIO supported solutions
 ScaleIO and monitoring|Active||@mux|Build drivers for monitoring SIO with open source tools
-Mesos module libStorage|Proposed|||Create module for libStorage
+Mesos module libStorage|Proposed|||Integrate libStorage to Mesos through module
 Polly|Proposed|||New caching layer for scale
 ScaleIO and Snap|Complete||@mux|Integrate SIO and Snap for monitoring
 
