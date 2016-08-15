@@ -48,7 +48,7 @@ ScaleIO Mesos Framework|Active||Deploy SIO and configure for persistence on Meso
 Docker Machine, Kuberenets, and RackHD|Active||RackHD to include pool provisioning and full orchestration
 libStorage|Active||Iterative updates with drivers for VFS, EC2, OpenStack
 K8 and libStorage|Active||Implement libStorage client in K8
-ScaleIO and container platforms|Active||Influence SIO use cases
+ScaleIO and container platforms|Active||Influence SIO supported solutions
 Mesos module libStorage|Proposed||Create module for libStorage
 Polly|Proposed||New caching layer for scale
 ScaleIO and Snap|Complete||Integrate SIO and Snap for monitoring
