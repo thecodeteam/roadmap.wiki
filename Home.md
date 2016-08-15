@@ -74,7 +74,7 @@ Mesos and libStorage|Proposed||@cantbewong
 Portable storage driver framework|Proposed||
 
 
-2H16 OSS Product Roadmap
+4Q16 OSS Product Roadmap
 ===
 Name|Status|Issues|Description
 ---|---|---|---
