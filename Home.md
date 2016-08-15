@@ -39,7 +39,7 @@ Critical dates to consider for exposing features and functionality of projects.
 - 4Q17 US - KubeCon
 
 
-3Q16 OSS Product Roadmap
+3Q16 OSS Project Roadmap
 ===
 Name|Status|Issues|Description
 ---|---|---|---
@@ -74,7 +74,7 @@ Mesos and libStorage|Proposed||@cantbewong
 Portable storage driver framework|Proposed||
 
 
-4Q16 OSS Product Roadmap
+4Q16 OSS Project Roadmap
 ===
 Name|Status|Issues|Description
 ---|---|---|---
