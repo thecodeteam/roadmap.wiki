@@ -42,17 +42,17 @@ Critical dates to consider for exposing features and functionality of projects.
 
 3Q16 OSS Project Roadmap
 ===
-Name|Status|Issues|Description
+Name|Status|Issues|Who|Description
 ---|---|---|---
-ScaleIO Mesos Framework|Active||Deploy SIO and configure for persistence on Mesos agents
-Docker Machine, Kuberenets, and RackHD|Active||RackHD to include pool provisioning and full orchestration
-libStorage|Active||Iterative updates with drivers for VFS, EC2, OpenStack
-K8 and libStorage|Active||Implement libStorage client in K8
-ScaleIO and container platforms|Active||Influence SIO supported solutions
-ScaleIO and monitoring|Active||Build drivers for monitoring SIO with open source tools
-Mesos module libStorage|Proposed||Create module for libStorage
-Polly|Proposed||New caching layer for scale
-ScaleIO and Snap|Complete||Integrate SIO and Snap for monitoring
+ScaleIO Mesos Framework|Active||@dvonthenen|Deploy SIO and configure for persistence on Mesos agents
+Docker Machine, Kuberenets, and RackHD|Active||@codenrhoden|RackHD to include pool provisioning and full orchestration
+libStorage|Active||@akutz @vlad @akirawong @pheng|Iterative updates with drivers for VFS, EC2, OpenStack
+K8 and libStorage|Active||@cantbewong|Implement libStorage client in K8
+ScaleIO and container platforms|Active||@clintonskitson|Influence SIO supported solutions
+ScaleIO and monitoring|Active||@mux|Build drivers for monitoring SIO with open source tools
+Mesos module libStorage|Proposed|||Create module for libStorage
+Polly|Proposed|||New caching layer for scale
+ScaleIO and Snap|Complete||@mux|Integrate SIO and Snap for monitoring
 
 
 3Q16 Blog Posts
