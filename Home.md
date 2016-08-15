@@ -43,7 +43,7 @@ Critical dates to consider for exposing features and functionality of projects.
 3Q16 OSS Project Roadmap
 ===
 Name|Status|Issues|Who|Description
----|---|---|---
+---|---|---|---|---
 ScaleIO Mesos Framework|Active||@dvonthenen|Deploy SIO and configure for persistence on Mesos agents
 Docker Machine, Kuberenets, and RackHD|Active||@codenrhoden|RackHD to include pool provisioning and full orchestration
 libStorage|Active||@akutz @vlad @akirawong @pheng|Iterative updates with drivers for VFS, EC2, OpenStack
