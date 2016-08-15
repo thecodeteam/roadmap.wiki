@@ -17,7 +17,7 @@ Industry Trends
 4. Platform self-actualization of resources
   1. Bare metal provisioning for application platforms
 5. DevOps and Open Source
-  1. Enterprises embrace software and automation
+  1. Enterprises embrace developer oriented approaches to operations unlocking containers, open source software, and automation benefits
 
 Goals
 ===
