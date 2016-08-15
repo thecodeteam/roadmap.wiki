@@ -29,7 +29,7 @@ Industry Trends
 3. Simplify the management of SDS
   1. Enable EMC storage platforms to be managed as distributed applications
 
-OSS Goal and Theme Timelines
+Tracked Marketing Events
 ===
 Critical dates to consider for exposing features and functionality of projects.
 - 4Q16 US - DellWorld
