@@ -49,6 +49,7 @@ Docker Machine, Kuberenets, and RackHD|Active||RackHD to include pool provisioni
 libStorage|Active||Iterative updates with drivers for VFS, EC2, OpenStack
 K8 and libStorage|Active||Implement libStorage client in K8
 ScaleIO and container platforms|Active||Influence SIO supported solutions
+ScaleIO and monitoring|Active||Build drivers for monitoring SIO with open source tools
 Mesos module libStorage|Proposed||Create module for libStorage
 Polly|Proposed||New caching layer for scale
 ScaleIO and Snap|Complete||Integrate SIO and Snap for monitoring
