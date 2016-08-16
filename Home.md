@@ -33,9 +33,12 @@ Goals
 
 Messaging
 ===
-1. A modern data center optimizes resource usage
-  1. DevOps and Open Source is an enabler 
-  2. Software-based and Software-defined infrastructure
+1. A modern data center uses resources efficiently
+  1. DevOps and Open Source
+  2. Software-based and Software-defined
+  3. Focused on operating the application
+  4. Choice for all workloads
+  5. Solutions readily fulfill the hierarchy
 
 Tracked Marketing Events
 ===
@@ -57,8 +60,7 @@ REX-Ray and libStorage release|Active|[Issue](https://github.com/emccode/libstor
 K8 and libStorage|Active|[Issue](https://github.com/emccode/roadmap/issues/133)|@cantbewong|Integrate libStorage to K8
 ScaleIO and container platforms|Active||@clintonskitson|Influence formal SIO supported solutions
 Monitor ScaleIO with Prometheus|Active|[Issue](https://github.com/emccode/roadmap/issues/164)|@mux|Build drivers for monitoring SIO with open source tools
-Mesos module libStorage|Proposed|[Issue](https://github.com/emccode/roadmap/issues/137)||Integrate libStorage to Mesos through module
-Polly|Proposed|[Issue](https://github.com/emccode/polly/issues/91)||New caching layer for scale
+Polly|Unresourced|[Issue](https://github.com/emccode/polly/issues/91)||New caching layer for scale
 Monitor ScaleIO and Snap|Complete|[Here](https://blog.emccode.com/2016/07/26/monitoring-emc-scaleio-with-grafana-using-intel-sdis-snap/)|@mux|Integrate SIO and Snap for monitoring
 
 
@@ -80,29 +82,27 @@ Storage strategy|Proposed||@clintonskitson
 K8 and libStorage|Proposed||@vladimirvivien
 Polly 0.1.1|Proposed||@cduchesne
 RR 0.4 and libStorage 0.1|Active||@akutz
-Mesos and libStorage|Proposed||@cantbewong
 Portable storage driver framework|Proposed||
 
 
 4Q16 OSS Project Roadmap
 ===
-Name|Status|Issues|Description
----|---|---|---
-libStorage 0.2|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.3.0)|
-libStorage 0.3|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.3.0)|
-Polly 0.2|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.2.0)|GUI, volume scheduler interface, mesos framework integration
-Polly 0.3|Proposed|[Issues](https://github.com/emccode/polly/milestones/0.3.0)|Scalability, security
-REX-Ray 0.5|Proposed|[Issues](https://github.com/emccode/rexray/milestones/0.5.0)|Security, tenancy
-Mesos and external resources|Proposed||Add ability to offer volumes and physical resources
-Docker and libStorage|Proposed||Storage native to platforms
-Mesos and libStorage|Proposed||Storage native to platforms
-Rkt and libStorage|Proposed||Storage native to platforms
-Integrate persistence into apps|Proposed||Integrate application frameworks into persistence features
-Protection for containers|Proposed||Introduce protection to container platforms
-RackHD with Mesos|Proposed||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
-Rancher to Polly|Proposed||Integrate volumes as 1st class
-REX-Ray CI with platforms|Proposed||Nightly testing of REX-Ray with capable platforms
-libStorage to Snap|Proposed||Instrumentation for storage infrastructure
+Name|Status|Issues|Who|Description
+---|---|---|---|---
+libStorage and REX-Ray release|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.2.0)|@cduchesne @akutz @codenrhoden|Drivers, Containerization, Docker plugin updates, driver decentralization
+ScaleIO Mesos Framework|Proposed||@dvonthenen|Lifecycle of ScaleIO platform
+Integrate persistence into apps|Proposed||@dvonthenen|Redis, Cassandra
+Monitoring|Proposed||@mux|monitoring something
+Mesos module libStorage|Proposed|[Issue](https://github.com/emccode/roadmap/issues/137)|@cantbewong|Integrate libStorage to Mesos through module
+Polly 0.2|Unresourced|[Issues](https://github.com/emccode/polly/milestones/0.2.0)||GUI, volume scheduler interface, mesos framework integration
+Mesos and external resources|Unresourced|||Add ability to offer volumes and physical resources
+Docker and libStorage|Unresourced|||Storage native to platforms
+Mesos and libStorage|Unresourced|||Storage native to platforms
+Rkt and libStorage|Unresourced|||Storage native to platforms
+Protection for containers|Unresourced|||Introduce protection to container platforms
+RackHD with Mesos|Unresourced|||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
+Rancher to Polly|Unresourced|||Integrate volumes as 1st class
+REX-Ray CI with platforms|Unresourced|||Nightly testing of REX-Ray with capable platforms
 
 4Q16 Technical Marketing Roadmap
 ===
