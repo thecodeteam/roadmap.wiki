@@ -89,7 +89,7 @@ Portable storage driver framework|Proposed||
 ===
 Name|Status|Issues|Who|Description
 ---|---|---|---|---
-libStorage and REX-Ray release|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.2.0)|@cduchesne @akutz @codenrhoden|Drivers, Containerization, Docker plugin updates, driver decentralization
+libStorage and REX-Ray release|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.2.0)|@cduchesne @akutz @vlad @codenrhoden|Drivers, Containerization, Docker plugin updates, driver decentralization
 ScaleIO Mesos Framework|Proposed||@dvonthenen|Lifecycle of ScaleIO platform
 Integrate persistence into apps|Proposed||@dvonthenen|Redis, Cassandra
 Monitoring|Proposed||@mux|monitoring something
