@@ -31,6 +31,12 @@ Goals
 3. Simplify the management of SDS
   1. Enable EMC storage platforms to be managed as distributed applications
 
+Messaging
+===
+1. A modern data center optimizes resource usage
+  1. DevOps and Open Source is an enabler 
+  2. Software-based and Software-defined
+
 Tracked Marketing Events
 ===
 Critical dates to consider for exposing features and functionality of projects.
