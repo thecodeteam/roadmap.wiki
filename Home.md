@@ -36,9 +36,9 @@ Messaging
 1. A modern data center uses resources efficiently
   1. DevOps and Open Source
   2. Software-based and Software-defined
-  3. Focused on operating the application
-  4. Choice for all workloads
-  5. Solutions readily fulfill the hierarchy
+  3. Infrastructure is operated for and as applications
+  4. Focused on operating the application
+  5. Harmony among all workloads, stateful and stateless
 
 Tracked Marketing Events
 ===
@@ -82,7 +82,7 @@ Storage strategy|Proposed||@clintonskitson
 K8 and libStorage|Proposed||@vladimirvivien
 Polly 0.1.1|Proposed||@cduchesne
 RR 0.4 and libStorage 0.1|Active||@akutz
-Portable storage driver framework|Proposed||
+
 
 
 4Q16 OSS Project Roadmap
@@ -120,16 +120,14 @@ EU - DockerCon, MesosCon, OSCON|Proposed||
 Title|Status|Week|Owner
 ---|---|---|---
 Docker Plugin updates|Proposed||
-REX-Ray and/or libStorage|Proposed||
-Volume scheduling for schedulers|Proposed|
-Docker for Mac and external volumes|Proposed|
-Volumes work across application platforms|Proposed|
-Joining lifecycle of app+container+hardware|Proposed|
+REX-Ray is easiest way to build a plugin|Proposed||
+Mesos manages ScaleIO|Proposed||
+Redis and Cassandra with persistence|Proposed||
+Getting native with libStorage and Mesos|Proposed||
+Docker for Mac and external volumes|Proposed||
+Volumes work across application platforms|Proposed||
+Joining lifecycle of app+container+hardware|Proposed||
 OSS at EMC|Proposed||
-State of persistence in the eco-system|Proposed||
-Strategy - Mesos|Proposed||
-Strategy - REX-Ray|Proposed||
-Different flavors of PaaS with persistence|Proposed||
 An Example of CI with {code} projects|Proposed||
 
 2Q16 Blog Posts
