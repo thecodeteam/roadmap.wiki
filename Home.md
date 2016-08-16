@@ -35,7 +35,7 @@ Messaging
 ===
 1. A modern data center optimizes resource usage
   1. DevOps and Open Source is an enabler 
-  2. Software-based and Software-defined
+  2. Software-based and Software-defined infrastructure
 
 Tracked Marketing Events
 ===
