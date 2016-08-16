@@ -112,16 +112,15 @@ Name|Status|Issues|Description
 Product presentation updates|Proposed||
 Application Demos|Proposed|||Create demos of applications using persistence features
 EU - DockerCon, MesosCon, OSCON|Proposed||
-EMC {code} Summit|Proposed||
-OSS and your customers|Proposed||
+
 
 4Q16 Blog Posts
 ===
 
 Title|Status|Week|Owner
 ---|---|---|---
+Docker Plugin updates|Proposed||
 REX-Ray and/or libStorage|Proposed||
-Introducing a ScaleIO framework for Mesos|Proposed|
 Volume scheduling for schedulers|Proposed|
 Docker for Mac and external volumes|Proposed|
 Volumes work across application platforms|Proposed|
