@@ -104,16 +104,6 @@ RackHD with Mesos|Unresourced|||Create a framework that provides external hardwa
 Rancher to Polly|Unresourced|||Integrate volumes as 1st class
 REX-Ray CI with platforms|Unresourced|||Nightly testing of REX-Ray with capable platforms
 
-4Q16 Technical Marketing Roadmap
-===
-
-Name|Status|Issues|Description
----|---|---|---
-Product presentation updates|Proposed||
-Application Demos|Proposed|||Create demos of applications using persistence features
-EU - DockerCon, MesosCon, OSCON|Proposed||
-
-
 4Q16 Blog Posts
 ===
 
