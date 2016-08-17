@@ -39,10 +39,10 @@ Messaging
 1. A modern data center uses resources efficiently
   1. DevOps and Open Source
   2. Software-based and Software-defined
-  3. Infrastructure is operated for and as applications
-  4. Focused on operating the application
-  5. Harmony among all workloads, stateful and stateless
-  6. Satisfies the hierarchy of needs
+2. Infrastructure in a modern data center is operated as applications
+  1. All workloads- stateful and stateless
+  2. Satisfies the hierarchy of needs
+3. EMC software helps you get there quicker
 
 Tracked Marketing Events
 ===
