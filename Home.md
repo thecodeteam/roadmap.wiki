@@ -12,8 +12,9 @@ Industry Trends
   4. Native storage platform support
 3. Simplify operating micro-services, applications, and containers as a service
   1. Two layer application scheduling from all
-  2. Distributed persistent applications managed like micro-services
-  3. Storage platforms are just scale-out persistent applications
+  2. Multiple micro-services managed as a service or application
+  3. Distributed persistent applications managed like micro-services
+  4. Storage platforms as scale-out persistent applications
 4. Platform self-actualization of resources
   1. Bare metal provisioning for application platforms
 5. DevOps and Open Source
