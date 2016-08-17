@@ -6,8 +6,8 @@ Industry Trends
   3. Postponing of standardization
   4. Runtime opportunities expand beyond containers
 2. Persistent storage for applications and containers
-  1. Storage as 1st class resource
-  2. Additional use cases are possible with containers
+  1. Additional use cases are possible with containers
+  2. Storage as 1st class resource
   3. Storage sprawl for application platforms
   4. Native storage platform support
 3. Simplify operating micro-services, applications, and containers as a service
