@@ -1,10 +1,11 @@
 Industry Trends
 ===
 1. Container to Application Platform progression
-  1. Enterprise concerns for all workloads, scale, scheduling, HA, clustering, security, protection, and monitoring
-  2. Pure-play application platforms
-  3. Postponing of standardization
-  4. Runtime opportunities expand beyond containers
+  1. Runtime opportunities expand beyond containers
+  2. Applications have the value
+  3. Enterprise concerns for all workloads, scale, scheduling, HA, clustering, security, protection, and monitoring
+  4. Pure-play application platforms
+  5. Postponing of standardization
 2. Persistent storage for applications and containers
   1. Additional use cases are possible with containers
   2. Applications can be storage-aware
