@@ -41,6 +41,7 @@ Messaging
   3. Infrastructure is operated for and as applications
   4. Focused on operating the application
   5. Harmony among all workloads, stateful and stateless
+  6. Satisfies the hierarchy of needs
 
 Tracked Marketing Events
 ===
