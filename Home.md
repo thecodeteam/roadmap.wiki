@@ -6,6 +6,7 @@ Industry Trends
   3. Enterprise concerns for all workloads, scale, scheduling, HA, clustering, security, protection, and monitoring
   4. Pure-play application platforms
   5. Postponing of standardization
+  6. Application stores
 2. Persistent storage for applications and containers
   1. Additional use cases are possible with containers
   2. Applications can be storage-aware
@@ -19,6 +20,7 @@ Industry Trends
   4. Storage platforms as scale-out persistent applications
 4. Platform self-actualization of resources
   1. Bare metal provisioning for application platforms
+  2. Container images replace configuration management importance
 5. DevOps and Open Source
   1. Enterprises embrace developer oriented approaches to operations unlocking containers, open source software, and automation benefits
 
