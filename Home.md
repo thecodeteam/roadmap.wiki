@@ -79,8 +79,9 @@ ContainerCon Tokyo|Complete|Jul-18|@contbewong
 Snap and ScaleIO|Complete|Jul-25|@mux
 Mesos 1.0|Complete|Aug-1|@kcoleman
 Drone Nationals|Complete|Aug-8|@mux
-RackHD home lab|Proposed|Aug-15|@codenrhoden
-RackHD CLI, release, and machine driver update|Proposed|Aug-22|@codenrhoden
+RackHD home lab|Complete|Aug-22|@codenrhoden
+RackHD machine driver release & update|Proposed|Aug-22|@codenrhoden
+RackHD CLI release & update|Proposed|Aug-29|@codenrhoden
 ScaleIO mesos framework|Proposed|Aug-29|@dvonthenen
 Minecraft and persistence|Proposed|Sep-4
 REX-Ray AWS EBS and EFS|Proposed|Sep-4|EBS enhanced, EFS community contributed
