@@ -58,11 +58,11 @@ Critical dates to consider for exposing features and functionality of projects.
 
 3Q16 OSS Project Roadmap
 ===
-Name|Status|Issues|Who|Description
+Name|Status|Link|Who|Description
 ---|---|---|---|---
 ScaleIO Mesos Framework|Active|[Issue](https://github.com/emccode/roadmap/issues/146)|@dvonthenen|Configure persistence on Mesos agents and deploy SIO
 Docker Machine and RackHD|Active|[Issue](https://github.com/emccode/roadmap/issues/142)|@codenrhoden|RackHD to include pool provisioning and full orchestration
-REX-Ray and libStorage release|Active|[Issue](https://github.com/emccode/libstorage/milestone/3)|@akutz @vlad @akirawong @pheng|Iterative updates with drivers for VFS, AWS EC2, AWS EFS, OpenStack
+REX-Ray and libStorage release|Active|[REX-Ray Milestone](https://github.com/emccode/rexray/milestone/10) [libStorage Milestone](https://github.com/emccode/libstorage/milestone/12)|@akutz @vlad @akirawong @pheng|Iterative updates with drivers for VFS, AWS EC2, AWS EFS, OpenStack
 K8 and libStorage|Active|[Issue](https://github.com/emccode/roadmap/issues/133)|@cantbewong|Integrate libStorage to K8
 ScaleIO and container platforms|Active||@clintonskitson|Influence formal SIO supported solutions
 Monitor ScaleIO with Prometheus|Active|[Issue](https://github.com/emccode/roadmap/issues/164)|@mux|Build drivers for monitoring SIO with open source tools
