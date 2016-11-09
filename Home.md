@@ -87,7 +87,7 @@ REX-Ray Ceph update|Proposed||@kenny
 ScaleIO Framework 0.2|Proposed||@davidvonthenen
 Cassandra with macVLAN|Proposed||@cduchesne
 Docker 1.13 Plugin updates|Proposed||
-REX-Ray AWS EBS and EFS|Proposed|Sep-4|@kenny
+REX-Ray AWS EBS and EFS|Proposed||
 REX-Ray is easiest way to build a plugin|Proposed||
 REX and Digital Ocean|Proposed||
 Joining lifecycle of app+container+hardware|Proposed||
