@@ -74,6 +74,27 @@ RackHD with Mesos|Unresourced|||Create a framework that provides external hardwa
 RackHD with InfraKit|Unresourced|||Create integration to allow Docker provisioning through new InfraKit framework
 REX-Ray CI with platforms|Unresourced|||Nightly testing of REX-Ray with capable platforms
 
+4Q16 Blog Posts
+===
+Title|Status|Week|Owner
+---|---|---|---
+RackHD CLI release & update|Proposed|Aug-29|@codenrhoden
+Docker Plugin updates|Proposed||
+REX-Ray is easiest way to build a plugin|Proposed||
+Mesos manages ScaleIO|Proposed||
+Redis and Cassandra with persistence|Proposed||
+Getting native with libStorage and Mesos|Proposed||
+Docker for Mac and external volumes|Proposed||
+Volumes work across application platforms|Proposed||
+Joining lifecycle of app+container+hardware|Proposed||
+OSS at EMC|Proposed||
+An Example of CI with {code} projects|Proposed||
+REX-Ray AWS EBS and EFS|Proposed|Sep-4|EBS enhanced, EFS community contributed
+Storage strategy|Proposed||@clintonskitson
+K8 and libStorage|Proposed||@vladimirvivien
+Polly 0.1.1|Proposed||@cduchesne
+RR 0.4 and libStorage 0.1|Active||@akutz
+
 
 3Q16 OSS Project Roadmap
 ===
@@ -97,30 +118,8 @@ Mesos 1.0|Complete|Aug-1|@kcoleman
 Drone Nationals|Complete|Aug-8|@mux
 RackHD home lab|Complete|Aug-22|@codenrhoden
 RackHD machine driver release & update|Proposed|Aug-22|@codenrhoden
-RackHD CLI release & update|Proposed|Aug-29|@codenrhoden
 ScaleIO mesos framework|Proposed|Aug-29|@dvonthenen
 Minecraft and persistence|Proposed|Sep-4
-REX-Ray AWS EBS and EFS|Proposed|Sep-4|EBS enhanced, EFS community contributed
-Storage strategy|Proposed||@clintonskitson
-K8 and libStorage|Proposed||@vladimirvivien
-Polly 0.1.1|Proposed||@cduchesne
-RR 0.4 and libStorage 0.1|Active||@akutz
-
-4Q16 Blog Posts
-===
-
-Title|Status|Week|Owner
----|---|---|---
-Docker Plugin updates|Proposed||
-REX-Ray is easiest way to build a plugin|Proposed||
-Mesos manages ScaleIO|Proposed||
-Redis and Cassandra with persistence|Proposed||
-Getting native with libStorage and Mesos|Proposed||
-Docker for Mac and external volumes|Proposed||
-Volumes work across application platforms|Proposed||
-Joining lifecycle of app+container+hardware|Proposed||
-OSS at EMC|Proposed||
-An Example of CI with {code} projects|Proposed||
 
 2Q16 Blog Posts
 ===
