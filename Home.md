@@ -59,10 +59,10 @@ Critical dates to consider for exposing features and functionality of projects.
 ===
 Name|Status|Link|Who|Description
 ---|---|---|---|---
-K8 and libStorage|Active|[Issue](https://github.com/emccode/roadmap/issues/133)|@cantbewong|Integrate libStorage to K8
+K8 and libStorage|Active|[Issue](https://github.com/emccode/roadmap/issues/133)|@cantbewong @vladimirvivien|Integrate libStorage to K8
 Cloud Native and libStorage|Proposed|||Integrate libStorage to eco-system
-REX-Ray release|Active|[0.7](https://github.com/codedellemc/rexray/milestone/16)|@cduchesne|Ceph, Digital Ocean, OpenStack, architecture updates
-ScaleIO Mesos Framework 0.2|Active||@dvonthenen|Lifecycle of ScaleIO platform
+REX-Ray release|Active|[0.7](https://github.com/codedellemc/rexray/milestone/16)|@cduchesne @akutz @codenrhoden|Ceph, Digital Ocean, OpenStack, architecture updates
+ScaleIO Mesos Framework 0.2|Active|[0.2](https://github.com/codedellemc/scaleio-framework/milestone/1)|@dvonthenen|Lifecycle of ScaleIO platform
 ScaleIO and container platforms|Active||@clintonskitson|Influence formal SIO supported solutions
 Monitor ScaleIO with Prometheus|Active|[Issue](https://github.com/emccode/roadmap/issues/164)|@mux|Build drivers for monitoring SIO with open source tools
 Integrate persistence into apps|Proposed||@dvonthenen|Redis, Cassandra
