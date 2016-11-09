@@ -69,7 +69,7 @@ Monitor ScaleIO with Prometheus|Active|[Issue](https://github.com/emccode/roadma
 ===
 Name|Status|Link|Who|Description
 ---|---|---|---|---
-ScaleIO Mesos Framework 0.1|Complete|[here]https://blog.codedellemc.com/2016/09/29/scaleio-framework-for-apache-mesos/|@dvonthenen|Configure persistence on Mesos agents and deploy SIO
+ScaleIO Mesos Framework 0.1|Complete|[here](https://blog.codedellemc.com/2016/09/29/scaleio-framework-for-apache-mesos/)|@dvonthenen|Configure persistence on Mesos agents and deploy SIO
 Docker Machine and RackHD|Complete|[here](https://blog.codedellemc.com/2016/10/11/rackhd-machine-driver-v0-2-0/)|@codenrhoden|RackHD to include pool provisioning and full orchestration
 REX-Ray and libStorage release|Complete|[REX-Ray Milestone](https://github.com/emccode/rexray/milestone/10) [libStorage Milestone](https://github.com/emccode/libstorage/milestone/12)|@akutz @vlad @akirawong @pheng|Iterative updates with drivers for VFS, AWS EC2, AWS EFS
 Polly|Unresourced|[Issue](https://github.com/emccode/polly/issues/91)||New caching layer for scale
