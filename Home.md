@@ -78,24 +78,19 @@ REX-Ray CI with platforms|Unresourced|||Nightly testing of REX-Ray with capable 
 ===
 Title|Status|Week|Owner
 ---|---|---|---
-RackHD machine driver release & update|Proposed|Oct-11|@codenrhoden
+RackHD machine driver release & update|Complete|Oct-11|@codenrhoden
 ContainerCon Berlin|Complete|Oct-14|
-RackHD CLI release & update|Proposed|Aug-29|@codenrhoden
-Docker Plugin updates|Proposed||
+RackHD CLI release & update|Complete|Oct-20|@codenrhoden
+REX and cloud native|Active|Nov-9|@kenny
+libStorage and K8|Active|Nov-14|
+REX-Ray Ceph update|Proposed||@kenny
+ScaleIO Framework 0.2|Proposed||@davidvonthenen
+Cassandra with macVLAN|Proposed||@cduchesne
+Docker 1.13 Plugin updates|Proposed||
+REX-Ray AWS EBS and EFS|Proposed|Sep-4|@kenny
 REX-Ray is easiest way to build a plugin|Proposed||
-Mesos manages ScaleIO|Proposed||
-Redis and Cassandra with persistence|Proposed||
-Getting native with libStorage and Mesos|Proposed||
-Docker for Mac and external volumes|Proposed||
-Volumes work across application platforms|Proposed||
+REX and Digital Ocean|Proposed||
 Joining lifecycle of app+container+hardware|Proposed||
-OSS at EMC|Proposed||
-An Example of CI with {code} projects|Proposed||
-REX-Ray AWS EBS and EFS|Proposed|Sep-4|EBS enhanced, EFS community contributed
-Storage strategy|Proposed||@clintonskitson
-K8 and libStorage|Proposed||@vladimirvivien
-Polly 0.1.1|Proposed||@cduchesne
-RR 0.4 and libStorage 0.1|Active||@akutz
 
 
 3Q16 OSS Project Roadmap
