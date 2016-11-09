@@ -60,9 +60,19 @@ Critical dates to consider for exposing features and functionality of projects.
 Name|Status|Link|Who|Description
 ---|---|---|---|---
 K8 and libStorage|Active|[Issue](https://github.com/emccode/roadmap/issues/133)|@cantbewong|Integrate libStorage to K8
+Cloud Native and libStorage|Proposed|||Integrate libStorage to eco-system
 REX-Ray release|Active|[0.7](https://github.com/codedellemc/rexray/milestone/16)|@cduchesne|Ceph, Digital Ocean, OpenStack, architecture updates
+ScaleIO Mesos Framework 0.2|Active||@dvonthenen|Lifecycle of ScaleIO platform
 ScaleIO and container platforms|Active||@clintonskitson|Influence formal SIO supported solutions
 Monitor ScaleIO with Prometheus|Active|[Issue](https://github.com/emccode/roadmap/issues/164)|@mux|Build drivers for monitoring SIO with open source tools
+Integrate persistence into apps|Proposed||@dvonthenen|Redis, Cassandra
+Mesos module libStorage|Unresourced|[Issue](https://github.com/emccode/roadmap/issues/137)|@cantbewong|Integrate libStorage to Mesos through module
+Polly 0.2|Unresourced|[Issues](https://github.com/emccode/polly/milestones/0.2.0)||GUI, volume scheduler interface, mesos framework integration
+Mesos and external resources|Unresourced|||Add ability to offer volumes and physical resources
+Protection for containers|Unresourced|||Introduce protection to container platforms
+RackHD with Mesos|Unresourced|||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
+RackHD with InfraKit|Unresourced|||Create integration to allow Docker provisioning through new InfraKit framework
+REX-Ray CI with platforms|Unresourced|||Nightly testing of REX-Ray with capable platforms
 
 
 3Q16 OSS Project Roadmap
@@ -95,27 +105,6 @@ Storage strategy|Proposed||@clintonskitson
 K8 and libStorage|Proposed||@vladimirvivien
 Polly 0.1.1|Proposed||@cduchesne
 RR 0.4 and libStorage 0.1|Active||@akutz
-
-
-
-4Q16 OSS Project Roadmap
-===
-Name|Status|Issues|Who|Description
----|---|---|---|---
-libStorage and REX-Ray release|Proposed|[Issues](https://github.com/emccode/libstorage/milestones/0.2.0)|@cduchesne @akutz @vlad @codenrhoden|Drivers, Containerization, Docker plugin updates, driver decentralization
-ScaleIO Mesos Framework|Proposed||@dvonthenen|Lifecycle of ScaleIO platform
-Integrate persistence into apps|Proposed||@dvonthenen|Redis, Cassandra
-Monitoring|Proposed||@mux|monitoring something
-Mesos module libStorage|Proposed|[Issue](https://github.com/emccode/roadmap/issues/137)|@cantbewong|Integrate libStorage to Mesos through module
-Polly 0.2|Unresourced|[Issues](https://github.com/emccode/polly/milestones/0.2.0)||GUI, volume scheduler interface, mesos framework integration
-Mesos and external resources|Unresourced|||Add ability to offer volumes and physical resources
-Docker and libStorage|Unresourced|||Storage native to platforms
-Mesos and libStorage|Unresourced|||Storage native to platforms
-Rkt and libStorage|Unresourced|||Storage native to platforms
-Protection for containers|Unresourced|||Introduce protection to container platforms
-RackHD with Mesos|Unresourced|||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
-Rancher to Polly|Unresourced|||Integrate volumes as 1st class
-REX-Ray CI with platforms|Unresourced|||Nightly testing of REX-Ray with capable platforms
 
 4Q16 Blog Posts
 ===
