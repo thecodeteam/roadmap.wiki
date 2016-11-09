@@ -78,6 +78,8 @@ REX-Ray CI with platforms|Unresourced|||Nightly testing of REX-Ray with capable 
 ===
 Title|Status|Week|Owner
 ---|---|---|---
+RackHD machine driver release & update|Proposed|Oct-11|@codenrhoden
+ContainerCon Berlin|Complete|Oct-14|
 RackHD CLI release & update|Proposed|Aug-29|@codenrhoden
 Docker Plugin updates|Proposed||
 REX-Ray is easiest way to build a plugin|Proposed||
@@ -109,17 +111,15 @@ Monitor ScaleIO and Snap|Complete|[Here](https://blog.emccode.com/2016/07/26/mon
 
 3Q16 Blog Posts
 ===
-
 Title|Status|Week|Owner
 ---|---|---|---
-ContainerCon Tokyo|Complete|Jul-18|@contbewong
+ContainerCon Tokyo|Complete|Jul-18|@cantbewong
 Snap and ScaleIO|Complete|Jul-25|@mux
 Mesos 1.0|Complete|Aug-1|@kcoleman
 Drone Nationals|Complete|Aug-8|@mux
 RackHD home lab|Complete|Aug-22|@codenrhoden
-RackHD machine driver release & update|Proposed|Aug-22|@codenrhoden
-ScaleIO mesos framework|Proposed|Aug-29|@dvonthenen
-Minecraft and persistence|Proposed|Sep-4
+ScaleIO mesos framework|Complete|Sep-29|@dvonthenen
+Minecraft and persistence|Complete|Sep-8|@akirawong @pheng
 
 2Q16 Blog Posts
 ===
