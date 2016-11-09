@@ -65,7 +65,7 @@ REX-Ray release|Active|[0.7](https://github.com/codedellemc/rexray/milestone/16)
 ScaleIO Mesos Framework 0.2|Active|[0.2](https://github.com/codedellemc/scaleio-framework/milestone/1)|@dvonthenen|Lifecycle of ScaleIO platform
 ScaleIO and container platforms|Active||@clintonskitson|Influence formal SIO supported solutions
 Monitor ScaleIO with Prometheus|Active|[Issue](https://github.com/emccode/roadmap/issues/164)|@mux|Build drivers for monitoring SIO with open source tools
-Integrate persistence into apps|Proposed||@dvonthenen|Redis, Cassandra
+Integrate persistence into apps|Unresourced|||Redis, Cassandra
 Mesos module libStorage|Unresourced|[Issue](https://github.com/emccode/roadmap/issues/137)|@cantbewong|Integrate libStorage to Mesos through module
 Polly 0.2|Unresourced|[Issues](https://github.com/emccode/polly/milestones/0.2.0)||GUI, volume scheduler interface, mesos framework integration
 Mesos and external resources|Unresourced|||Add ability to offer volumes and physical resources
