@@ -61,7 +61,7 @@ Name|Status|Link|Who|Description
 ---|---|---|---|---
 K8 and libStorage|Active|[Issue](https://github.com/emccode/roadmap/issues/133)|@cantbewong @vladimirvivien|Integrate libStorage to K8
 Cloud Native and libStorage|Proposed|||Integrate libStorage to eco-system
-REX-Ray release|Active|[0.7](https://github.com/codedellemc/rexray/milestone/16) [0.8](https://github.com/codedellemc/rexray/milestone/17)|@cduchesne @akutz @codenrhoden|Ceph, Digital Ocean, OpenStack, architecture updates
+REX-Ray release|Active|[0.7](https://github.com/codedellemc/rexray/milestone/13) [0.8](https://github.com/codedellemc/rexray/milestone/17)|@cduchesne @akutz @codenrhoden|Ceph, Digital Ocean, OpenStack, architecture updates
 ScaleIO Mesos Framework|Active|[0.2](https://github.com/codedellemc/scaleio-framework/milestone/1) [0.3](https://github.com/codedellemc/scaleio-framework/milestone/2)|@dvonthenen|Phase 2 with MVP of SDS management
 ScaleIO and container platforms|Active||@clintonskitson|Influence formal SIO supported solutions
 Monitor ScaleIO with Prometheus|Active|[Issue](https://github.com/emccode/roadmap/issues/164)|@mux|Build drivers for monitoring SIO with open source tools
