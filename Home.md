@@ -81,9 +81,9 @@ Title|Status|Week|Owner
 RackHD machine driver release & update|Complete|Oct-11|@codenrhoden
 ContainerCon Berlin|Complete|Oct-14|
 RackHD CLI release & update|Complete|Oct-20|@codenrhoden
-REX and cloud native|Active|Nov-9|@kenny
-libStorage and K8|Active|Nov-14|
-Openshift and libStorage|Proposed|Nov-18|
+REX and cloud native|Complete|Nov-9|@kenny
+libStorage and K8|Active|Nov-16|@kenny
+Openshift and libStorage|Proposed|Nov-21|
 REX-Ray Ceph update|Proposed||@kenny
 ScaleIO Framework 0.3|Proposed||@davidvonthenen
 Cassandra with macVLAN|Proposed||@cduchesne
