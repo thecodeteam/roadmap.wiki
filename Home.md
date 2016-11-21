@@ -92,6 +92,7 @@ REX-Ray AWS EBS and EFS|Proposed||
 REX-Ray is easiest way to build a plugin|Proposed||
 REX and Digital Ocean|Proposed||
 Joining lifecycle of app+container+hardware|Proposed||
+What's new in Kubernetes storage 1.5|Proposed||
 
 
 3Q16 OSS Project Roadmap
