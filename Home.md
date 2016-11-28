@@ -83,8 +83,9 @@ ContainerCon Berlin|Complete|Oct-14|
 RackHD CLI release & update|Complete|Oct-20|@codenrhoden
 REX and cloud native|Complete|Nov-9|@kenny
 libStorage and K8|Active|Nov-16|@kenny
-Openshift and libStorage|Proposed|Nov-21|
-REX-Ray Ceph update|Proposed||@kenny
+REX-Ray Ceph update|Proposed|No-28|@kenny
+Openshift and libStorage|Proposed|Dec-5|
+K8 and storage integration|Proposed|Dec-5|
 ScaleIO Framework 0.3|Proposed||@davidvonthenen
 Cassandra with macVLAN|Proposed||@cduchesne
 Docker 1.13 Plugin updates|Proposed||
