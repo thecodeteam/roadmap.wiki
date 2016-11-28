@@ -82,8 +82,8 @@ RackHD machine driver release & update|Complete|Oct-11|@codenrhoden
 ContainerCon Berlin|Complete|Oct-14|
 RackHD CLI release & update|Complete|Oct-20|@codenrhoden
 REX and cloud native|Complete|Nov-9|@kenny
-libStorage and K8|Active|Nov-16|@kenny
-REX-Ray Ceph update|Proposed|No-28|@kenny
+libStorage and K8|Complete|Nov-16|@kenny
+REX-Ray Ceph update|Active|No-28|@kenny
 Openshift and libStorage|Proposed|Dec-5|
 K8 and storage integration|Proposed|Dec-5|
 ScaleIO Framework 0.3|Proposed||@davidvonthenen
