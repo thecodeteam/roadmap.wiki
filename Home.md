@@ -83,13 +83,15 @@ ContainerCon Berlin|Complete|Oct-14|
 RackHD CLI release & update|Complete|Oct-20|@codenrhoden
 REX and cloud native|Complete|Nov-9|@kenny
 libStorage and K8|Complete|Nov-16|@kenny
-REX-Ray Ceph update|Active|No-28|@kenny
-Openshift and libStorage|Proposed|Dec-5|
-K8 and storage integration|Proposed|Dec-5|
-ScaleIO Framework 0.3|Proposed||@davidvonthenen
+Catalyst Launch|Active|Dec-5|@jonasrosland
+REX-Ray Ceph update|Active|Dec-5|@kenny
+2017 Predictions|Active|Dec-12|@josh
+Docker 1.13 Plugin updates|Proposed|Dec-12|@kenny
+ScaleIO Framework 0.3|Proposed|Dec-19|@davidvonthenen
+Docker for AWS (EBS/EFS)|Proposed|Dec-19|@kenny
+Openshift and libStorage|Proposed||
+K8 and storage integration|Proposed||
 Cassandra with macVLAN|Proposed||@cduchesne
-Docker 1.13 Plugin updates|Proposed||
-REX-Ray AWS EBS and EFS|Proposed||
 REX-Ray is easiest way to build a plugin|Proposed||
 REX and Digital Ocean|Proposed||
 Joining lifecycle of app+container+hardware|Proposed||
