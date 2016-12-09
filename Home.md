@@ -87,10 +87,10 @@ Catalyst Launch|Active|Dec-5|@jonasrosland
 REX-Ray Ceph update|Active|Dec-5|@kenny
 2017 Predictions|Active|Dec-12|@josh
 Docker 1.13 Plugin updates|Proposed|Dec-12|@kenny
+Kubernetes and storage today|Active|Dec-12|@steve
 ScaleIO Framework 0.3|Proposed|Dec-19|@davidvonthenen
 Docker for AWS (EBS/EFS)|Proposed|Dec-19|@kenny
 REX whitepaper|Proposed||
-Kubernetes and storage today|Proposed||
 Openshift and libStorage|Proposed||
 K8 and storage integration|Proposed||
 Cassandra with macVLAN|Proposed||@cduchesne
