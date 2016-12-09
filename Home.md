@@ -89,6 +89,8 @@ REX-Ray Ceph update|Active|Dec-5|@kenny
 Docker 1.13 Plugin updates|Proposed|Dec-12|@kenny
 ScaleIO Framework 0.3|Proposed|Dec-19|@davidvonthenen
 Docker for AWS (EBS/EFS)|Proposed|Dec-19|@kenny
+REX whitepaper|Proposed||
+Kubernetes and storage today|Proposed||
 Openshift and libStorage|Proposed||
 K8 and storage integration|Proposed||
 Cassandra with macVLAN|Proposed||@cduchesne
