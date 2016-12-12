@@ -83,8 +83,8 @@ ContainerCon Berlin|Complete|Oct-14|
 RackHD CLI release & update|Complete|Oct-20|@codenrhoden
 REX and cloud native|Complete|Nov-9|@kenny
 libStorage and K8|Complete|Nov-16|@kenny
-Catalyst Launch|Active|Dec-5|@jonasrosland
-REX-Ray Ceph update|Active|Dec-5|@kenny
+Catalyst Launch|Complete|Dec-5|@jonasrosland
+REX-Ray Ceph update|Complete|Dec-5|@kenny
 2017 Predictions|Active|Dec-12|@josh
 Docker 1.13 Plugin updates|Proposed|Dec-12|@kenny
 Kubernetes and storage today|Active|Dec-12|@steve
