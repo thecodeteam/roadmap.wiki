@@ -98,6 +98,7 @@ REX-Ray is easiest way to build a plugin|Proposed||
 REX and Digital Ocean|Proposed||
 Joining lifecycle of app+container+hardware|Proposed||
 What's new in Kubernetes storage 1.5|Proposed||
+REX with multiple storage configurations|Proposed||
 
 
 3Q16 OSS Project Roadmap
