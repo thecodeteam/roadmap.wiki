@@ -56,16 +56,49 @@ Critical dates to consider for exposing features and functionality of projects.
 - 3Q17 EU - OSCON, MesosCon
 - 4Q17 US - KubeCon
 
+1Q17 OSS Project Roadmap
+===
+Name|Status|Link|Who|Description
+---|---|---|---|---
+REX-Ray release|Active|[0.8](https://github.com/codedellemc/rexray/milestone/13)|@akutz|Containerization, Azure, GCE, Fuse, OpenStack, Digital Ocean
+K8 and libStorage|Active|[Issue](https://github.com/emccode/roadmap/issues/133)|@cantbewong @vladimirvivien|Integrate libStorage to K8
+K8 and ScaleIO|Active|[Issue](https://github.com/codedellemc/roadmap/issues/166)|@vladimirvivien|Integrate ScaleIO to K8
+REX-Ray CI with platforms|Unresourced|||Nightly testing of REX-Ray with capable platforms
+REX-Ray Mesos Framework|Unresourced|||Running RR as long-running controller
+REX-Ray Kubernetes Daemon Set|Unresourced|||Running RR as long-running controller
+Integrate persistence into apps|Unresourced|||Redis, Cassandra
+Roadie gear|Unresourced|||Show demo with hardware
+
+1Q17 Blog Posts
+===
+Title|Status|Week|Owner
+---|---|---|---
+2017 Predictions|Complete|Jan-2|@josh
+Docker 1.13 Plugin updates|Active|Jan-9|@kenny
+ScaleIO Framework 0.3|Proposed|Jan-9|@davidvonthenen
+REX 0.7|Proposed|Jan-16|@kenny
+CHQ and REX|Proposed|Jan-16|@steve
+Docker for AWS (EBS/EFS)|Proposed||@kenny
+Docker for Azure|Proposed||
+Kubernetes 1.6 storage updates|Proposed||
+CVI proposal||
+REX whitepaper|Proposed||
+Openshift and libStorage|Proposed||
+K8 and storage integration|Proposed||
+Cassandra with macVLAN|Proposed||@cduchesne
+REX-Ray is easiest way to build a plugin|Proposed||
+REX and Digital Ocean|Proposed||
+Joining lifecycle of app+container+hardware|Proposed||
+REX with multiple storage configurations|Proposed||
+
+
 4Q16 OSS Project Roadmap
 ===
 Name|Status|Link|Who|Description
 ---|---|---|---|---
-K8 and libStorage|Active|[Issue](https://github.com/emccode/roadmap/issues/133)|@cantbewong @vladimirvivien|Integrate libStorage to K8
-Cloud Native and libStorage|Proposed|||Integrate libStorage to eco-system
-REX-Ray release|Active|[0.7](https://github.com/codedellemc/rexray/milestone/16) [0.8](https://github.com/codedellemc/rexray/milestone/13)|@cduchesne @akutz @codenrhoden|Ceph, Digital Ocean, OpenStack, architecture updates
-ScaleIO Mesos Framework|Active|[0.2](https://github.com/codedellemc/scaleio-framework/milestone/1) [0.3](https://github.com/codedellemc/scaleio-framework/milestone/2)|@dvonthenen|Phase 2 with MVP of SDS management
-ScaleIO and container platforms|Active||@clintonskitson|Influence formal SIO supported solutions
-Monitor ScaleIO with Prometheus|Active|[Issue](https://github.com/emccode/roadmap/issues/164)|@mux|Build drivers for monitoring SIO with open source tools
+REX-Ray release|Complete|[0.7](https://github.com/codedellemc/rexray/milestone/16)|@cduchesne @akutz @codenrhoden|Ceph, client/agent/controller updates
+ScaleIO Mesos Framework|Complete|[0.2](https://github.com/codedellemc/scaleio-framework/milestone/1) [0.3](https://github.com/codedellemc/scaleio-framework/milestone/2)|@dvonthenen|Phase 2 with MVP of SDS management
+Monitor ScaleIO with Prometheus|Complete|[Issue](https://github.com/emccode/roadmap/issues/164)|@mux|Build drivers for monitoring SIO with open source tools
 Integrate persistence into apps|Unresourced|||Redis, Cassandra
 Mesos module libStorage|Unresourced|[Issue](https://github.com/emccode/roadmap/issues/137)|@cantbewong|Integrate libStorage to Mesos through module
 Polly 0.2|Unresourced|[Issues](https://github.com/emccode/polly/milestones/0.2.0)||GUI, volume scheduler interface, mesos framework integration
@@ -73,7 +106,7 @@ Mesos and external resources|Unresourced|||Add ability to offer volumes and phys
 Protection for containers|Unresourced|||Introduce protection to container platforms
 RackHD with Mesos|Unresourced|||Create a framework that provides external hardware resources and manages lifecycle of the hardware resources
 RackHD with InfraKit|Unresourced|||Create integration to allow Docker provisioning through new InfraKit framework
-REX-Ray CI with platforms|Unresourced|||Nightly testing of REX-Ray with capable platforms
+
 
 4Q16 Blog Posts
 ===
@@ -86,21 +119,7 @@ REX and cloud native|Complete|Nov-9|@kenny
 libStorage and K8|Complete|Nov-16|@kenny
 Catalyst Launch|Complete|Dec-5|@jonasrosland
 REX-Ray Ceph update|Complete|Dec-5|@kenny
-2017 Predictions|Active|Dec-12|@josh
-Docker 1.13 Plugin updates|Proposed|Dec-12|@kenny
-Kubernetes and storage today|Active|Dec-12|@steve
-ScaleIO Framework 0.3|Proposed|Dec-19|@davidvonthenen
-Docker for AWS (EBS/EFS)|Proposed|Dec-19|@kenny
-REX whitepaper|Proposed||
-Openshift and libStorage|Proposed||
-K8 and storage integration|Proposed||
-Cassandra with macVLAN|Proposed||@cduchesne
-REX-Ray is easiest way to build a plugin|Proposed||
-REX and Digital Ocean|Proposed||
-Joining lifecycle of app+container+hardware|Proposed||
-What's new in Kubernetes storage 1.5|Proposed||
-REX with multiple storage configurations|Proposed||
-
+Kubernetes and storage today|Complete|Dec-20|@steve
 
 3Q16 OSS Project Roadmap
 ===
