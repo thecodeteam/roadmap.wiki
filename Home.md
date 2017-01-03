@@ -44,6 +44,7 @@ Messaging
 2. Infrastructure in a modern data center is operated as applications
   1. All workloads- stateful and stateless
   2. Satisfies the hierarchy of needs
+4. Applications get closer to infrastructure
 3. EMC software helps you get there quicker
 
 Tracked Marketing Events
