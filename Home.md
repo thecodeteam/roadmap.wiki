@@ -60,7 +60,7 @@ Critical dates to consider for exposing features and functionality of projects.
 ===
 Name|Status|Link|Who|Description
 ---|---|---|---|---
-REX-Ray release|Active|[0.8](https://github.com/codedellemc/rexray/milestone/13)|@akutz|Containerization, Azure, GCE, Fuse, OpenStack, Digital Ocean
+REX-Ray release|Active|[0.8](https://github.com/codedellemc/rexray/milestone/13)|@akutz @cduchesne @codenrhoden|Containerization, Azure, GCE, Fuse, OpenStack, Digital Ocean
 K8 and libStorage|Active|[Issue](https://github.com/emccode/roadmap/issues/133)|@cantbewong @vladimirvivien|Integrate libStorage to K8
 K8 and ScaleIO|Active|[Issue](https://github.com/codedellemc/roadmap/issues/166)|@vladimirvivien|Integrate ScaleIO to K8
 REX-Ray CI with platforms|Unresourced|||Nightly testing of REX-Ray with capable platforms
