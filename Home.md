@@ -74,10 +74,10 @@ Roadie gear|Unresourced|||Show demo with hardware
 Title|Status|Week|Owner
 ---|---|---|---
 2017 Predictions|Complete|Jan-2|@josh
-Docker 1.13 Plugin updates|Testing|Jan-9|@kenny
+CHQ migration|Complete|Jan-2|@cantbewong
 ScaleIO Framework 0.3|Active|Jan-9|@davidvonthenen
 REX 0.7|Proposed|Jan-16|@kenny
-CHQ and REX|Complete|Jan-2|@steve
+Docker 1.13 Plugin updates|Testing|Jan-16|@kenny
 Docker for AWS (EBS/EFS)|Testing||@kenny
 Docker for Azure|Proposed||
 Kubernetes 1.6 storage updates|Proposed|Jan-30|@vlad
