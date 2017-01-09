@@ -80,6 +80,7 @@ REX 0.7|Proposed|Jan-16|@kenny
 Docker 1.13 Plugin updates|Testing|Jan-16|@kenny
 Docker for AWS (EBS/EFS)|Testing||@kenny
 Docker for Azure|Proposed||
+Hello FlexRex |Proposed|Jan-16|@cduchesne
 Kubernetes 1.6 storage updates|Proposed|Jan-30|@vlad
 CVI proposal||@clint
 REX whitepaper|Proposed||
