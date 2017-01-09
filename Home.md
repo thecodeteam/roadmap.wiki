@@ -81,9 +81,8 @@ Hello FlexRex |Proposed|Jan-16|@cduchesne
 Docker 1.13 Plugin updates|Testing|Jan-16|@kenny
 Docker for AWS (EBS/EFS)|Testing||@kenny
 Docker for Azure|Proposed||
-
 Kubernetes 1.6 storage updates|Proposed|Jan-30|@vlad
-CVI proposal||@clint
+CVI proposal|Proposed||@clint
 REX whitepaper|Proposed||
 Openshift and libStorage|Proposed||
 K8 and storage integration|Proposed||@steve
