@@ -74,22 +74,22 @@ Roadie gear|Unresourced|||Show demo with hardware
 Title|Status|Week|Owner
 ---|---|---|---
 2017 Predictions|Complete|Jan-2|@josh
-Docker 1.13 Plugin updates|Active|Jan-9|@kenny
-ScaleIO Framework 0.3|Proposed|Jan-9|@davidvonthenen
+Docker 1.13 Plugin updates|Testing|Jan-9|@kenny
+ScaleIO Framework 0.3|Active|Jan-9|@davidvonthenen
 REX 0.7|Proposed|Jan-16|@kenny
-CHQ and REX|Proposed|Jan-16|@steve
-Docker for AWS (EBS/EFS)|Proposed||@kenny
+CHQ and REX|Complete|Jan-2|@steve
+Docker for AWS (EBS/EFS)|Testing||@kenny
 Docker for Azure|Proposed||
-Kubernetes 1.6 storage updates|Proposed||
-CVI proposal||
+Kubernetes 1.6 storage updates|Proposed|Jan-30|@vlad
+CVI proposal||@clint
 REX whitepaper|Proposed||
 Openshift and libStorage|Proposed||
-K8 and storage integration|Proposed||
+K8 and storage integration|Proposed||@steve
 Cassandra with macVLAN|Proposed||@cduchesne
 REX-Ray is easiest way to build a plugin|Proposed||
 REX and Digital Ocean|Proposed||
 Joining lifecycle of app+container+hardware|Proposed||
-REX with multiple storage configurations|Proposed||
+REX with multiple storage configurations|Proposed|Jan-23|@kenny
 
 
 4Q16 OSS Project Roadmap
