@@ -75,7 +75,7 @@ Title|Status|Week|Owner
 ---|---|---|---
 2017 Predictions|Complete|Jan-2|@josh
 CHQ migration|Complete|Jan-2|@cantbewong
-ScaleIO Framework 0.3|Active|Jan-9|@davidvonthenen
+ScaleIO Framework 0.3|Complete|Jan-9|@davidvonthenen
 REX 0.7|Proposed|Jan-16|@kenny
 Hello FlexRex |Proposed|Jan-16|@cduchesne
 Docker 1.13 Plugin updates|Testing|Jan-16|@kenny
