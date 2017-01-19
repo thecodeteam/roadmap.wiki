@@ -78,8 +78,8 @@ CHQ migration|Complete|Jan-2|@cantbewong
 ScaleIO Framework 0.3|Complete|Jan-9|@davidvonthenen
 REX 0.7|Proposed|Jan-16|@kenny
 Hello FlexRex |Proposed|Jan-16|@cduchesne
-Docker 1.13 Plugin updates|Testing|Jan-16|@kenny
-Docker for AWS (EBS/EFS)|Testing||@kenny
+Docker 1.13 Plugin updates|Testing Failing. Engineering needs to lead.|Jan-16|@kenny
+Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to signoff||@kenny
 Docker for Azure|Proposed||
 Kubernetes 1.6 storage updates|Proposed|Jan-30|@vlad
 CVI proposal|Proposed||@clint
