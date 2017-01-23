@@ -76,10 +76,10 @@ Title|Status|Week|Owner
 2017 Predictions|Complete|Jan-2|@josh
 CHQ migration|Complete|Jan-2|@cantbewong
 ScaleIO Framework 0.3|Complete|Jan-9|@davidvonthenen
-REX 0.7|Proposed|Jan-16|@kenny
-Hello FlexRex |Proposed|Jan-16|@cduchesne
-Docker 1.13 Plugin updates|Testing Failing. Engineering needs to lead.|Jan-16|@kenny
-Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to signoff||@kenny
+Hello FlexRex |Active|Jan-23|@cantbewong
+REX 0.7|Active|Jan-23|@cduchesne
+Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to signoff|Jan-30|@kenny
+Docker 1.13 Plugin updates|Testing Failing. Engineering needs to lead.|Jan-30|@kenny
 Docker for Azure|Proposed||
 Kubernetes 1.6 storage updates|Proposed|Jan-30|@vlad
 CVI proposal|Proposed||@clint
