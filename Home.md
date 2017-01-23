@@ -77,7 +77,7 @@ Title|Status|Week|Owner
 CHQ migration|Complete|Jan-2|@cantbewong
 ScaleIO Framework 0.3|Complete|Jan-9|@davidvonthenen
 Hello FlexRex |Active|Jan-23|@cantbewong
-REX 0.7|Active|Jan-23|@cduchesne
+REX 0.7|Active|Jan-23|@cantbewong
 Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to signoff|Jan-30|@kenny
 Docker 1.13 Plugin updates|Testing Failing. Engineering needs to lead.|Jan-30|@kenny
 Docker for Azure|Proposed||
