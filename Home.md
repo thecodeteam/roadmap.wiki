@@ -26,7 +26,7 @@ Industry Trends
 
 Goals
 ===
-1. Make EMC relevant to the DevOps persona
+1. Make Dell EMC relevant to the DevOps persona
   1. Focus on open source tools and integration to EMCII
   2. Ensure product roadmaps inclusive of projects and open source tools
 2. Enable solutions for private cloud deployments of container and application platforms
@@ -34,7 +34,7 @@ Goals
   2. Ensure storage does not play role in decision between application platforms
   3. Enable application platforms to deploy their own physical infrastructure
 3. Simplify the management of SDS
-  1. Enable EMC storage platforms to be managed as distributed applications
+  1. Enable Dell EMC storage platforms to be managed as distributed applications
 
 Messaging
 ===
@@ -45,16 +45,16 @@ Messaging
   1. All workloads- stateful and stateless
   2. Satisfies the hierarchy of needs
 4. Applications get closer to infrastructure
-3. EMC software helps you get there quicker
+3. Dell EMC software helps you get there quicker
 
 Tracked Marketing Events
 ===
 Critical dates to consider for exposing features and functionality of projects.
-- 4Q16 US - DellWorld
-- 1Q17 EU - DockerCon
-- 2Q17 US - EMCW, OSCON, MesosCon, DockerCon
-- 3Q17 EU - OSCON, MesosCon
-- 4Q17 US - KubeCon
+- 4Q16 US - Dell World
+- 1Q17 US - Open Source Leadership Summit, Scale 15x
+- 2Q17 US - DockerCon, Dell EMC World
+- 3Q17 US - Open Source Summit, MesosCon
+- 4Q17 US - Cloud Native Con
 
 1Q17 OSS Project Roadmap
 ===
