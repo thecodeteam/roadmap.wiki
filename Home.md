@@ -80,9 +80,10 @@ Hello FlexRex |Complete|Jan-23|@cantbewong
 REX 0.7|Active|Jan-23|@cantbewong
 {code} Community|Active|Jan-30|@jonasrosland
 Docker 1.13 Plugin updates|Testing Failing. Engineering needs to lead.|Jan-30|@kenny
-DevOps|Active|Feb-6|@koensayr
-Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to signoff|Jan-30|@kenny
+DevOps & Laundry|Active|Feb-6|@josh
+Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to signoff|Feb-6|@kenny
 Modern Data Center|Active|Feb-13|@clint
+March Blog|Active|March-6|@josh
 Docker for Azure|Proposed||
 Kubernetes 1.6 storage updates|Proposed|Jan-30|@vlad
 CVI proposal|Proposed||@clint
