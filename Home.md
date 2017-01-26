@@ -83,6 +83,7 @@ Docker 1.13 Plugin updates|Testing Failing. Engineering needs to lead.|Jan-30|@k
 DevOps & Laundry|Active|Feb-6|@josh
 Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to signoff|Feb-6|@kenny
 Modern Data Center|Active|Feb-13|@clint
+Events in 2017|Active|Feb-13|@amanda
 March Blog|Active|Mar-6|@josh
 Docker for Azure|Proposed||
 Kubernetes 1.6 storage updates|Proposed|Jan-30|@vlad
