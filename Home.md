@@ -71,31 +71,35 @@ Roadie gear|Unresourced|||Show demo with hardware
 
 1Q17 Blog Posts
 ===
-Title|Status|Week|Owner
+Week|Title|Status|Owner
 ---|---|---|---
-2017 Predictions|Complete|Jan-2|@josh
-CHQ migration|Complete|Jan-2|@cantbewong
-ScaleIO Framework 0.3|Complete|Jan-9|@davidvonthenen
-Hello FlexRex |Complete|Jan-23|@cantbewong
-REX 0.7|Active|Jan-23|@cantbewong
-{code} Community|Active|Jan-30|@jonasrosland
-Docker 1.13 Plugin updates|Testing Failing. Engineering needs to lead.|Jan-30|@kenny
-DevOps & Laundry|Active|Feb-6|@josh
-Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to signoff|Feb-6|@kenny
-Modern Data Center|Active|Feb-13|@clint
-Events in 2017|Active|Feb-13|@amanda
-March Blog|Active|Mar-6|@josh
-Docker for Azure|Proposed||
-Kubernetes 1.6 storage updates|Proposed|Jan-30|@vlad
-CVI proposal|Proposed||@clint
-REX whitepaper|Proposed||
-Openshift and libStorage|Proposed||
-K8 and storage integration|Proposed||@steve
-Cassandra with macVLAN|Proposed||@cduchesne
-REX-Ray is easiest way to build a plugin|Proposed||
-REX and Digital Ocean|Proposed||
-Joining lifecycle of app+container+hardware|Proposed||
-REX with multiple storage configurations|Proposed|Jan-23|@kenny
+Jan-02|2017 Predictions|Complete|@josh
+Jan-02|CHQ migration|Complete|@cantbewong
+Jan-09|ScaleIO Framework 0.3|Complete|@davidvonthenen
+Jan-23|Hello FlexRex |Complete|@cantbewong
+Jan-23|REX 0.7|Complete|@cantbewong
+Jan-30|{code} Community|Active|@jonasrosland
+Jan-30|REX-Ray as a Docker 1.13 Plugin|Engineering needs to lead|@kenny
+Feb-06|DevOps & Laundry|Active|@josh
+Feb-06|Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to do their end to make it available on DockerHub|@kenny
+Feb-13|Modern Data Center|Active|@clint
+Feb-13|Events in 2017|Active|@amanda
+FEb-20|REX with multiple storage configurations|Proposed|@kenny
+Feb-27|Kubernetes 1.6 storage updates|Proposed|@vlad
+Mar-06|March Blog|Active|@josh
+--|Docker for Azure|Proposed|
+--|REX-Ray for Azure|Proposed|
+--|REX-Ray for Fuse|Proposed|
+--|REX-Ray for OpenStack|Proposed|
+--|REX-Ray for Digital Ocean|Proposed|
+--|CVI proposal|Proposed|@clint
+--|REX whitepaper|Proposed|
+--|Openshift and libStorage|Proposed|
+--|K8 and storage integration|Proposed|@steve
+--|Cassandra with macVLAN|Proposed||@cduchesne
+--|REX-Ray is easiest way to build a plugin|Proposed|
+--|Joining lifecycle of app+container+hardware|Proposed|
+
 
 
 4Q16 OSS Project Roadmap
