@@ -79,14 +79,15 @@ Jan-09|ScaleIO Framework 0.3|Complete|@davidvonthenen
 Jan-23|Hello FlexRex |Complete|@cantbewong
 Jan-23|REX 0.7|Complete|@cantbewong
 Jan-30|{code} Community|Active|@jonasrosland
-Jan-30|REX-Ray as a Docker 1.13 Plugin|Engineering needs to lead|@kenny
+Jan-30|Docker 1.13 Plugin's What's New|In Progress|@kenny
 Feb-06|DevOps & Laundry|Active|@josh
 Feb-06|Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to do their end to make it available on DockerHub|@kenny
 Feb-13|Modern Data Center|Active|@clint
 Feb-13|Events in 2017|Active|@amanda
-FEb-20|REX with multiple storage configurations|Proposed|@kenny
+Feb-20|REX-Ray Launch with Docker 1.13 Plugin|Engineering work in progress|@kenny
 Feb-27|Kubernetes 1.6 storage updates|Proposed|@vlad
 Mar-06|March Blog|Active|@josh
+Mar-06|REX with multiple storage configurations|Proposed|@kenny
 --|Docker for Azure|Proposed|
 --|REX-Ray for Azure|Proposed|
 --|REX-Ray for Fuse|Proposed|
