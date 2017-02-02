@@ -84,7 +84,7 @@ Feb-06|DevOps & Laundry|Active|@josh
 Feb-06|Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to do their end to make it available on DockerHub|@kenny
 Feb-13|Modern Data Center|Active|@clint
 Feb-13|Events in 2017|Active|@amanda
-Feb-20|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Engineering work in progress|@kenny
+Feb-20|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Engineering work in progress| not resourced
 Feb-27|Kubernetes 1.6 storage updates|Proposed|@vlad
 Mar-06|March Blog|Active|@josh
 Mar-06|REX with multiple storage configurations|Proposed|@kenny
