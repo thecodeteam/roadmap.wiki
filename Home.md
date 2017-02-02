@@ -85,9 +85,13 @@ Feb-06|Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to do their 
 Feb-13|Modern Data Center|Active|@clint
 Feb-13|Events in 2017|Active|@amanda
 Feb-20|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Engineering work in progress| not resourced
+Feb-20|Scale15x And Code will be there|Proposed|@kenny
+Feb-27|SXSW and And Josh on Panel|Proposed|marketing? please?
 Feb-27|Kubernetes 1.6 storage updates|Proposed|@vlad
 Mar-06|March Blog|Active|@josh
 Mar-06|REX with multiple storage configurations|Proposed|@kenny
+Apr-14|{code} at DockerCon and what to expect|Proposed|--
+Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|--
 --|Docker for Azure|Proposed|
 --|REX-Ray for Azure|Proposed|
 --|REX-Ray for Fuse|Proposed|
