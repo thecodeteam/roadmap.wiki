@@ -51,7 +51,7 @@ Tracked Marketing Events
 ===
 Critical dates to consider for exposing features and functionality of projects.
 - 4Q16 US - Dell World
-- 1Q17 US - Open Source Leadership Summit, Scale 15x
+- 1Q17 US - Open Source Leadership Summit, Scale 15x, SXSW
 - 2Q17 US - DockerCon, Dell EMC World
 - 3Q17 US - Open Source Summit, MesosCon
 - 4Q17 US - Cloud Native Con
@@ -82,15 +82,16 @@ Jan-30|{code} Community|Active|@jonasrosland
 Jan-30|Docker 1.13 Plugin's What's New|In Progress|@kenny
 Feb-06|DevOps & Laundry|Active|@josh
 Feb-06|Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to do their end to make it available on DockerHub|@kenny
-Feb-13|Modern Data Center|Active|@clint
-Feb-13|Events in 2017|Active|@amanda
+Feb-13|Modern Data Center/Reflections Post|Active|@clint
+Feb-16|Events in 2017|Active|@amanda
+Feb-22|Why a common container storage interface is technically needed|Active|@clint
+Feb-23/27|Bigger Picture CSI and what it means for storage|Active|@josh
 Feb-20|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Engineering work in progress| not resourced
 Feb-20|Scale15x And Code will be there|Proposed|@kenny
-Feb-27|SXSW and And Josh on Panel|Proposed|marketing? please?
+Feb-27|SXSW and And Josh on Panel|Proposed|@stephanie
 Feb-27|Kubernetes 1.6 storage updates|Proposed|@vlad
-Mar-06|March Blog|Active|@josh
 Mar-06|REX with multiple storage configurations|Proposed|@kenny
-Apr-14|{code} at DockerCon and what to expect|Proposed|--
+Apr-14|{code} at DockerCon and what to expect|Proposed|@stephanie and @kenny
 Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|--
 --|Docker for Azure|Proposed|
 --|REX-Ray for Azure|Proposed|
