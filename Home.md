@@ -78,8 +78,8 @@ Jan-02|CHQ migration|Complete|@cantbewong
 Jan-09|ScaleIO Framework 0.3|Complete|@davidvonthenen
 Jan-23|Hello FlexRex |Complete|@cantbewong
 Jan-23|REX 0.7|Complete|@cantbewong
-Jan-30|{code} Community|Active|@jonasrosland
-Jan-30|Docker 1.13 Plugin's What's New|In Progress|@kenny
+Jan-31|{code} Community|Complete|@jonasrosland
+Feb-2|Docker 1.13 Plugin's What's New|Complete|@kenny
 Feb-06|DevOps & Laundry|Active|@josh
 Feb-06|Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to do their end to make it available on DockerHub|@kenny
 Feb-13|Modern Data Center/Reflections Post|Active|@clint
