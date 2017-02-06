@@ -80,13 +80,14 @@ Feb-13|Modern Data Center/Reflections Post|Active|@clint
 Feb-16|Events in 2017|Active|@amanda
 Feb-22|Why a common container storage interface is technically needed|Active|@clint
 Feb-23/27|Bigger Picture CSI and what it means for storage|Active|@josh
-Feb-20|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Engineering work in progress| not resourced
+Feb-20|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Proposed|--
 Feb-20|Scale15x And Code will be there|Proposed|@kenny
 Feb-27|SXSW and And Josh on Panel|Proposed|@stephanie
 Feb-27|Kubernetes 1.6 storage updates|Proposed|@vlad
 Mar-06|REX with multiple storage configurations|Proposed|@kenny
 Apr-14|{code} at DockerCon and what to expect|Proposed|@stephanie and @kenny
 Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|--
+Apr-28|REX-Ray.next release|Proposed|--
 --|Docker for Azure|Proposed|
 --|REX-Ray for Azure|Proposed|
 --|REX-Ray for Fuse|Proposed|
