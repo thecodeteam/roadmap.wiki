@@ -56,29 +56,23 @@ Critical dates to consider for exposing features and functionality of projects.
 - 3Q17 US - Open Source Summit, MesosCon
 - 4Q17 US - Cloud Native Con
 
-1Q17 OSS Project Roadmap
+Feb-Apr 2017 OSS Project Roadmap
 ===
 Name|Status|Link|Who|Description
 ---|---|---|---|---
-REX-Ray release|Active|[0.8](https://github.com/codedellemc/rexray/milestone/13)|@akutz @cduchesne @codenrhoden|Containerization, Azure, GCE, Fuse, OpenStack, Digital Ocean
-K8 and libStorage|Active|[Issue](https://github.com/emccode/roadmap/issues/133)|@cantbewong @vladimirvivien|Integrate libStorage to K8
+REX-Ray release|Active|[0.8](https://github.com/codedellemc/rexray/milestone/13)|@akutz @cduchesne @codenrhoden|Docker plugin, Azure, GCE, S3FS, OpenStack, Digital Ocean
+REX-Ray release|Active|[0.9](https://github.com/codedellemc/rexray/milestone/14)|@akutz @cduchesne @codenrhoden|Stability, Security, Usability
 K8 and ScaleIO|Active|[Issue](https://github.com/codedellemc/roadmap/issues/166)|@vladimirvivien|Integrate ScaleIO to K8
-REX-Ray CI with platforms|Unresourced|||Nightly testing of REX-Ray with capable platforms
 REX-Ray Mesos Framework|Unresourced|||Running RR as long-running controller
 REX-Ray Kubernetes Daemon Set|Unresourced|||Running RR as long-running controller
 Integrate persistence into apps|Unresourced|||Redis, Cassandra
 Roadie gear|Unresourced|||Show demo with hardware
+InfraKit and RackHD|Unresourced|||Deploy bare metal with Docker
 
-1Q17 Blog Posts
+Feb-Apr 2017 Blog Posts
 ===
 Week|Title|Status|Owner
 ---|---|---|---
-Jan-02|2017 Predictions|Complete|@josh
-Jan-02|CHQ migration|Complete|@cantbewong
-Jan-09|ScaleIO Framework 0.3|Complete|@davidvonthenen
-Jan-23|Hello FlexRex |Complete|@cantbewong
-Jan-23|REX 0.7|Complete|@cantbewong
-Jan-31|{code} Community|Complete|@jonasrosland
 Feb-2|Docker 1.13 Plugin's What's New|Complete|@kenny
 Feb-06|DevOps & Laundry|Active|@josh
 Feb-06|Docker for AWS (EBS/EFS)|Testing Complete. Engineering needs to do their end to make it available on DockerHub|@kenny
@@ -106,7 +100,16 @@ Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|--
 --|REX-Ray is easiest way to build a plugin|Proposed|
 --|Joining lifecycle of app+container+hardware|Proposed|
 
-
+1Q17 Blog Posts
+===
+Week|Title|Status|Owner
+---|---|---|---
+Jan-02|2017 Predictions|Complete|@josh
+Jan-02|CHQ migration|Complete|@cantbewong
+Jan-09|ScaleIO Framework 0.3|Complete|@davidvonthenen
+Jan-23|Hello FlexRex |Complete|@cantbewong
+Jan-23|REX 0.7|Complete|@cantbewong
+Jan-31|{code} Community|Complete|@jonasrosland
 
 4Q16 OSS Project Roadmap
 ===
