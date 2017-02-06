@@ -60,8 +60,8 @@ Feb-Apr 2017 OSS Project Roadmap
 ===
 Name|Status|Link|Who|Description
 ---|---|---|---|---
-REX-Ray release|Active|[0.8](https://github.com/codedellemc/rexray/milestone/13)|@akutz @cduchesne @codenrhoden|Docker plugin, Azure, GCE, S3FS, OpenStack, Digital Ocean
-REX-Ray release|Active|[0.9](https://github.com/codedellemc/rexray/milestone/14)|@akutz @cduchesne @codenrhoden|Stability, Security, Usability
+REX-Ray release|Active|[0.8](https://github.com/codedellemc/rexray/milestone/13)|@team|Docker plugin, Azure, GCE, S3FS, OpenStack, Digital Ocean
+REX-Ray release|Active|[0.9](https://github.com/codedellemc/rexray/milestone/14)|@team|Stability, Security, Usability
 K8 and ScaleIO|Active|[Issue](https://github.com/codedellemc/roadmap/issues/166)|@vladimirvivien|Integrate ScaleIO to K8
 REX-Ray Mesos Framework|Unresourced|||Running RR as long-running controller
 REX-Ray Kubernetes Daemon Set|Unresourced|||Running RR as long-running controller
