@@ -41,11 +41,10 @@ Messaging
 1. A modern data center uses resources efficiently
   1. DevOps and Open Source
   2. Software-based and Software-defined
-2. Infrastructure in a modern data center is operated as applications
-  1. All workloads- stateful and stateless
-  2. Satisfies the hierarchy of needs
-4. Applications get closer to infrastructure
-3. Dell EMC software helps you get there quicker
+2. Integration and standard interfaces win over abstraction
+3. Applications get closer to infrastructure
+4. Persistent applications thrive in cloud native
+
 
 Tracked Marketing Events
 ===
