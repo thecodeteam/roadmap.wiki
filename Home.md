@@ -84,7 +84,7 @@ Feb-20|Scale15x And Code will be there|Proposed|@kenny
 Feb-27|SXSW and And Josh on Panel|Proposed|@stephanie
 Feb-27|Kubernetes 1.6 storage updates|Proposed|@vlad
 Mar-06|REX with multiple storage configurations|Proposed|@kenny
-Apr-14|{code} at DockerCon and what to expect|Proposed|@stephanie and @kenny
+Apr-14|{code} at DockerCon and what to expect|Proposed|@stephanie
 Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|--
 Apr-28|REX-Ray.next release|Proposed|--
 --|Docker for Azure|Proposed|
