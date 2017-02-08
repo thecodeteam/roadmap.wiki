@@ -94,6 +94,9 @@ Apr-03|CNCF KubeCon Berlin Main Message and Weave in {code} Success|Proposed|--
 Apr-14|{code} at DockerCon and what to expect|Proposed|@stephanie
 Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|--
 Apr-28|REX-Ray.next release|Proposed|--
+Apr-28|DEW Blog 01|Proposed|--
+Apr-28|DEW Blog 02|Proposed|--
+Apr-28|DEW Blog 03|Proposed|--
 May-01|REX-Ray 0.9 Features and cool stuff|Proposed|
 --|Docker for Azure|Proposed|
 --|REX-Ray for Azure|Proposed|
