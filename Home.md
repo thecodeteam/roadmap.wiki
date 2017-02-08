@@ -88,12 +88,13 @@ Mar-06|REX with multiple storage configurations|Proposed|@kenny
 Mar-20|Kubernetes 1.6 storage updates|Proposed|@vlad and @steve
 Mar-13|--|--|--
 Mar-20|--|--|--
-Mar-27|--|--|--
-Mar-27|CNCF KubeCon Berlin Pre-Show|Proposed|@stephanie
+Mar-20|CNCF KubeCon Berlin Pre-Show|Proposed|@stephanie
+Mar-27|What is libStorage? Underpinnings of CSI (possible)|Proposed|@clint
 Apr-03|CNCF KubeCon Berlin Main Message and Weave in {code} Success|Proposed|--
 Apr-14|{code} at DockerCon and what to expect|Proposed|@stephanie
 Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|--
 Apr-28|REX-Ray.next release|Proposed|--
+May-01|REX-Ray 0.9 Features and cool stuff|Proposed|
 --|Docker for Azure|Proposed|
 --|REX-Ray for Azure|Proposed|
 --|REX-Ray for Fuse|Proposed|
@@ -107,6 +108,9 @@ Apr-28|REX-Ray.next release|Proposed|--
 --|REX-Ray is easiest way to build a plugin|Proposed|
 --|Joining lifecycle of app+container+hardware|Proposed|
 --|DC/OS 1.9 Updates if any?|Proposed|
+--|Who's who in the container zoo? Docker, Mesos, K8 differences|Proposed|
+--|Vault secrets with REX-Ray|Proposed|
+--|Best Practices for Cassandra (insert other apps) with Docker (and REX-Ray)|Proposed|
 
 1Q17 Blog Posts
 ===
