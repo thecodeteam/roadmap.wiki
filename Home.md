@@ -74,7 +74,7 @@ Week|Title|Status|Owner
 ---|---|---|---
 Feb-02|Docker 1.13 Plugin's What's New|Complete|@kenny
 Feb-06|DevOps & Laundry|Complete|@josh
-Feb-06|Docker for AWS (EBS/EFS)|ACtive|@kenny
+Feb-06|Docker for AWS (EBS/EFS)|Complete|@kenny
 Feb-13|Modern Data Center/Reflections Post|Active|@clint
 Feb-15|Launch of {code} Labs|Proposed|@stephanie
 Feb-16|Events in 2017|Active|@amanda
