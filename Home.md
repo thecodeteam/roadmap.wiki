@@ -89,9 +89,9 @@ Mar-13|Kubernetes 1.6 storage updates|Proposed|technical|@vlad and @steve
 Mar-20|--|--|--
 Mar-20|CNCF KubeCon Berlin Pre-Show|Proposed|events|@stephanie
 Mar-27|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@clint
-Apr-03|CNCF KubeCon Berlin Main Message and Weave in {code} Success|Proposed|events|@kenny
+Apr-03|CNCF KubeCon Berlin Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
 Apr-14|{code} at DockerCon and what to expect|Proposed|events|@stephanie
-Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|events|@kenny
+Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
 Apr-28|REX-Ray.next release|Proposed|--|--
 Apr-28|DEW Blog 01|Proposed|--|--
 Apr-28|DEW Blog 02|Proposed|--|--
