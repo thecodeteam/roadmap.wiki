@@ -71,7 +71,7 @@ InfraKit and RackHD|Unresourced|||Deploy bare metal with Docker
 Feb-Apr 2017 Blog Posts
 ===
 Week|Title|Status|Category|Owner
----|---|---|---
+---|---|---|---|---
 Feb-02|Docker 1.13 Plugin's What's New|Complete|technical|@kenny
 Feb-06|DevOps & Laundry|Complete|deep thoughts|@josh
 Feb-06|Docker for AWS (EBS/EFS)|Complete|technical|@kenny
