@@ -70,50 +70,49 @@ InfraKit and RackHD|Unresourced|||Deploy bare metal with Docker
 
 Feb-Apr 2017 Blog Posts
 ===
-Week|Title|Status|Owner
+Week|Title|Status|Category|Owner
 ---|---|---|---
-Feb-02|Docker 1.13 Plugin's What's New|Complete|@kenny
-Feb-06|DevOps & Laundry|Complete|@josh
-Feb-06|Docker for AWS (EBS/EFS)|Complete|@kenny
-Feb-13|Modern Data Center/Reflections Post|Active|@clint
-Feb-15|Launch of {code} Labs|Proposed|@stephanie
-Feb-16|Events in 2017|Active|@amanda
-Feb-22|Why a common container storage interface is technically needed|Active|@clint
-Feb-23/27|Bigger Picture CSI and what it means for storage|Active|@josh
-Feb-20|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Proposed|--
-Feb-20|Scale15x Pre-Show|Proposed|@stephanie
-Feb-27|REX-Ray in the Docker Store|Proposed|@jonas
-Feb-27|SXSW and And Josh on Panel Pre-Show|Proposed|@stephanie
-Mar-06|REX with multiple storage configurations|Proposed|@kenny
-Mar-20|Kubernetes 1.6 storage updates|Proposed|@vlad and @steve
-Mar-13|--|--|--
+Feb-02|Docker 1.13 Plugin's What's New|Complete|technical|@kenny
+Feb-06|DevOps & Laundry|Complete|deep thoughts|@josh
+Feb-06|Docker for AWS (EBS/EFS)|Complete|technical|@kenny
+Feb-13|Modern Data Center/Reflections Post|Active|deep thoughts|@clint
+Feb-13|Launch of {code} Labs|Proposed|deep thoughts|@stephanie
+Feb-13|Events in 2017|Active|events|@amanda
+Feb-20|Why a common container storage interface is technically needed|Active|deep thoughts|@clint
+Feb-20/27|Bigger Picture CSI and what it means for storage|Active|deep thoughts|@josh
+Feb-20|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Proposed|technical|@kenny
+Feb-20|Scale15x Pre-Show|Proposed|events|@stephanie
+Feb-27|REX-Ray in the Docker Store|Proposed|technical|@jonas
+Feb-27|SXSW and And Josh on Panel Pre-Show|Proposed|events|@stephanie
+Mar-06|REX with multiple storage configurations|Proposed|technical|@kenny
+Mar-13|Kubernetes 1.6 storage updates|Proposed|technical|@vlad and @steve
 Mar-20|--|--|--
-Mar-20|CNCF KubeCon Berlin Pre-Show|Proposed|@stephanie
-Mar-27|What is libStorage? Underpinnings of CSI (possible)|Proposed|@clint
-Apr-03|CNCF KubeCon Berlin Main Message and Weave in {code} Success|Proposed|--
-Apr-14|{code} at DockerCon and what to expect|Proposed|@stephanie
-Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|--
-Apr-28|REX-Ray.next release|Proposed|--
-Apr-28|DEW Blog 01|Proposed|--
-Apr-28|DEW Blog 02|Proposed|--
-Apr-28|DEW Blog 03|Proposed|--
-May-01|REX-Ray 0.9 Features and cool stuff|Proposed|
---|Docker for Azure|Proposed|
---|REX-Ray for Azure|Proposed|
---|REX-Ray for Fuse|Proposed|
---|REX-Ray for OpenStack|Proposed|
---|REX-Ray for Digital Ocean|Proposed|
---|CVI proposal|Proposed|@clint
---|REX whitepaper|Proposed|
---|Openshift and libStorage|Proposed|
---|K8 and storage integration|Proposed|@steve
---|Cassandra with macVLAN|Proposed||@cduchesne
---|REX-Ray is easiest way to build a plugin|Proposed|
---|Joining lifecycle of app+container+hardware|Proposed|
---|DC/OS 1.9 Updates if any?|Proposed|
---|Who's who in the container zoo? Docker, Mesos, K8 differences|Proposed|
---|Vault secrets with REX-Ray|Proposed|
---|Best Practices for Cassandra (insert other apps) with Docker (and REX-Ray)|Proposed|
+Mar-20|CNCF KubeCon Berlin Pre-Show|Proposed|events|@stephanie
+Mar-27|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@clint
+Apr-03|CNCF KubeCon Berlin Main Message and Weave in {code} Success|Proposed|events|@kenny
+Apr-14|{code} at DockerCon and what to expect|Proposed|events|@stephanie
+Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|events|@kenny
+Apr-28|REX-Ray.next release|Proposed|--|--
+Apr-28|DEW Blog 01|Proposed|--|--
+Apr-28|DEW Blog 02|Proposed|--|--
+Apr-28|DEW Blog 03|Proposed|--|--
+May-01|REX-Ray 0.9 Features and cool stuff|Proposed|--|--
+--|Docker for Azure|Proposed|--|--
+--|REX-Ray for Azure|Proposed|--|--
+--|REX-Ray for S3 Fuse|Proposed|--|--
+--|REX-Ray for OpenStack|Proposed|--|--
+--|REX-Ray for Digital Ocean|Proposed|--|--
+--|CVI proposal|Proposed|@clint|--
+--|REX whitepaper|Proposed|--|--
+--|Openshift and libStorage|Proposed|--|--
+--|K8 and storage integration|Proposed|@steve|--
+--|Cassandra with macVLAN|Proposed|@cduchesne|--
+--|REX-Ray is easiest way to build a plugin|Proposed|--|--
+--|Joining lifecycle of app+container+hardware|Proposed|--|--
+--|DC/OS 1.9 Updates if any?|Proposed|--|--
+--|Who's who in the container zoo? Docker, Mesos, K8 differences|Proposed|--|--
+--|Vault secrets with REX-Ray|Proposed|--|--
+--|Best Practices for Cassandra (insert other apps) with Docker (and REX-Ray)|Proposed|--|--
 
 1Q17 Blog Posts
 ===
