@@ -76,7 +76,7 @@ Feb-02|Docker 1.13 Plugin's What's New|Complete|technical|@kenny
 Feb-06|DevOps & Laundry|Complete|deep thoughts|@josh
 Feb-06|Docker for AWS (EBS/EFS)|Complete|technical|@kenny
 Feb-13|Modern Data Center/Reflections Post|Active|deep thoughts|@clint
-Feb-13|Launch of {code} Labs|Proposed|deep thoughts|@stephanie
+Feb-13|Launch of {code} Labs|Complete|deep thoughts|@stephanie
 Feb-20|Events in 2017|Active|events|@amanda
 Feb-20|Why a common container storage interface is technically needed|Active|deep thoughts|@clint
 Feb-20/27|Bigger Picture CSI and what it means for storage|Active|deep thoughts|@josh
