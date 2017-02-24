@@ -82,7 +82,7 @@ Feb-27|Why a common container storage interface is technically needed|Active|dee
 Feb-27|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
 Feb-27|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Active|technical|@kenny
 Feb-27|Scale15x Pre-Show|Proposed|events|@stephanie
-Mar-06|REX-Ray in the Docker Store|Proposed|technical|
+Mar-01|REX-Ray in the Docker Store|Proposed|technical|
 Mar-06|SXSW and And Josh on Panel Pre-Show|Proposed|events|@jonas
 Mar-06|REX with multiple storage configurations|Proposed|technical|@kenny
 Mar-13|Kubernetes 1.6 storage updates|Proposed|technical|@vlad and @steve
