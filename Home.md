@@ -80,8 +80,8 @@ Feb-13|Launch of {code} Labs|Complete|deep thoughts|@stephanie
 Feb-20|Events in 2017|Complete|events|@amanda
 Feb-27|Why a common container storage interface is technically needed|Active|deep thoughts|@clint
 Feb-27|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
-Feb-27|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Active|technical|@kenny
-Feb-27|Scale15x Pre-Show|Proposed|events|@stephanie
+Feb-27|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Complete|technical|@kenny
+Feb-27|Scale15x Pre-Show|Complete|events|@stephanie
 Mar-06|SXSW and And Josh on Panel Pre-Show|Proposed|events|@jonas
 Mar-06|REX with multiple storage configurations|Proposed|technical|@kenny
 Mar-08|REX-Ray in the Docker Store|Hold (approvals)|technical|
