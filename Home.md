@@ -86,6 +86,7 @@ Mar-06|Why a common container storage interface is technically needed|Active in 
 Mar-06|REX with multiple storage configurations|Proposed|technical|@kenny
 Mar-08|REX-Ray in the Docker Store|Hold (approvals)|technical|
 Mar-13|Kubernetes 1.6 storage updates|Proposed|technical|@vlad and @steve
+Mar-13|FittedCloud with REX-Ray|Proposed|technical|community|@jonas
 Mar-20|--|--|--
 Mar-20|CNCF KubeCon Berlin Pre-Show|Proposed|events|@stephanie
 Mar-27|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@clint
