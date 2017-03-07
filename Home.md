@@ -86,7 +86,7 @@ Mar-06|Why a common container storage interface is technically needed|Active in 
 Mar-08|REX-Ray in the Docker Store|Hold (approvals)|technical|
 Mar-13|ScaleIO Has Official Support in Kubernetes 1.6|Proposed|technical|@vlad
 Mar-13|FittedCloud with REX-Ray|Proposed|technical|community|@jonas
-Mar-20|Kubernetes 1.6 storage updates|Proposed|technical|@steve
+Mar-22 (1.6)|Kubernetes 1.6 storage updates|Proposed|technical|@steve
 Mar-20|CNCF KubeCon Berlin Pre-Show|Proposed|events|@jonas
 Mar-27|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@clint
 Apr-03|CNCF KubeCon Berlin Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
