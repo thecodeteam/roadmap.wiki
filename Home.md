@@ -81,7 +81,7 @@ Feb-20|Events in 2017|Complete|events|@amanda
 Feb-27|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
 Feb-27|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Complete|technical|@kenny
 Feb-27|Scale15x Pre-Show|Complete|events|@stephanie
-Mar-06|SXSW and And Josh on Panel Pre-Show|Active|events|@jonas
+Mar-06|SXSW and And Josh on Panel Pre-Show|Complete|events|@jonas
 Mar-06|Why a common container storage interface is technically needed|Active in final review|deep thoughts|@clint
 Mar-08|REX-Ray in the Docker Store|Hold (approvals)|technical|
 Mar-13|ScaleIO Has Official Support in Kubernetes 1.6|Proposed|technical|@vlad
