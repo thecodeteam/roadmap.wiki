@@ -84,11 +84,11 @@ Feb-27|Scale15x Pre-Show|Complete|events|@stephanie
 Mar-06|SXSW and And Josh on Panel Pre-Show|Complete|events|@jonas
 Mar-06|Why a common container storage interface is technically needed|Active in final review|deep thoughts|@clint
 Mar-08|REX-Ray in the Docker Store|Hold (approvals)|technical|
-Mar-13|ScaleIO Has Official Support in Kubernetes 1.6|Proposed|in-progress|@vlad
-Mar-13|FittedCloud with REX-Ray|Proposed|technical|community|@jonas
-Mar-13|My constraints aren't your constraints|Proposed|deep thoughts|@kenny
+Mar-13|ScaleIO Has Official Support in Kubernetes 1.6|technical|complete|@vlad
+Mar-13|FittedCloud with REX-Ray|community/technical|complete|@jonas
 Mar-22|Kubernetes 1.6 storage updates|Proposed|technical|@steve
-Mar-20|CNCF KubeCon Berlin Pre-Show|Proposed|events|@jonas
+Mar-27|CNCF KubeCon Berlin Pre-Show|Proposed|events|@jonas
+Mar-27|My constraints aren't your constraints|Proposed|deep thoughts|@kenny
 Mar-27|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@clint
 Apr-03|CNCF KubeCon Berlin Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
 Apr-03|REX with multiple storage configurations|Proposed|technical|@kenny
