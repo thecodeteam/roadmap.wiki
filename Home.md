@@ -50,10 +50,10 @@ Tracked Marketing Events
 ===
 Critical dates to consider for exposing features and functionality of projects.
 - 4Q16 US - Dell World
-- 1Q17 US - Open Source Leadership Summit, Scale 15x, SXSW
-- 2Q17 US - DockerCon, Dell EMC World
+- 1Q17 US - Open Source Leadership Summit, Scale 15x, SXSW, Cloud Native Con + KubeCon EMEA
+- 2Q17 US - DockerCon, Dell EMC World, Founders Forum London
 - 3Q17 US - Open Source Summit, MesosCon
-- 4Q17 US - Cloud Native Con
+- 4Q17 US - Founders Forum NYC, Cloud Native Con + KubeCon US
 
 Feb-Apr 2017 OSS Project Roadmap
 ===
@@ -82,24 +82,24 @@ Feb-27|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep
 Feb-27|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Complete|technical|@kenny
 Feb-27|Scale15x Pre-Show|Complete|events|@stephanie
 Mar-06|SXSW and And Josh on Panel Pre-Show|Complete|events|@jonas
-Mar-06|Why a common container storage interface is technically needed|Active in final review|deep thoughts|@clint
-Mar-08|REX-Ray in the Docker Store|Hold (approvals)|technical|
+Mar-06|Toward a new contract with infrastructure |Complete|deep thoughts|@clint
 Mar-13|ScaleIO Has Official Support in Kubernetes 1.6|technical|complete|@vlad
 Mar-13|FittedCloud with REX-Ray|community/technical|complete|@jonas
-Mar-22|Kubernetes 1.6 storage updates|Proposed|technical|@steve
-Mar-27|CNCF KubeCon Berlin Pre-Show|Proposed|events|@jonas
+Mar-22|Kubernetes 1.6 storage updates|Active (hold for GA)|technical|@steve
+Mar-27|CNCF KubeCon Berlin Pre-Show|Complete|events|@jonas
 Mar-27|My constraints aren't your constraints|Proposed|deep thoughts|@kenny
+Mar-27|Dell Tech CNCF Platinum Membership|Active|deep thoughts|@josh
 Mar-27|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@clint
 Apr-03|CNCF KubeCon Berlin Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
 Apr-03|REX with multiple storage configurations|Proposed|technical|@kenny
+Apr-10|What is Cloud Native?|active|deep thoughts|@clint
 Apr-14|{code} at DockerCon and what to expect|Proposed|events|@stephanie
-Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny\
-------|Who's who in the container zoo? Docker, Mesos, K8 differences|Proposed|--|@clint
-Apr-28|REX-Ray.next release|Proposed|--|--
-Apr-28|DEW Blog 01|Proposed|--|--
-Apr-28|DEW Blog 02|Proposed|--|--
+Apr-17|REX-Ray 0.9 features and cool stuff, and in the Docker Store (released at DockerCon)|Proposed|technical|
+Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
+Apr-28|DEW Blog 01: Who's who in the container zoo? Docker, Mesos, K8 differences|Proposed|--|@clint
+Apr-28|DEW Blog 02: Where to find {code}, session info|Proposed|--|@amanda
 Apr-28|DEW Blog 03|Proposed|--|--
-May-01|REX-Ray 0.9 Features and cool stuff|Proposed|--|--
+Jun-xx |DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
 --|Docker for Azure|Proposed|--|--
 --|REX-Ray for Azure|Proposed|--|--
 --|REX-Ray for S3 Fuse|Proposed|--|--
@@ -112,7 +112,6 @@ May-01|REX-Ray 0.9 Features and cool stuff|Proposed|--|--
 --|Cassandra with macVLAN|Proposed|@cduchesne|--
 --|REX-Ray is easiest way to build a plugin|Proposed|--|--
 --|Joining lifecycle of app+container+hardware|Proposed|--|--
---|DC/OS 1.9 Updates if any?|Proposed|--|--
 --|Vault secrets with REX-Ray|Proposed|--|--
 --|Best Practices for Cassandra (insert other apps) with Docker (and REX-Ray)|Proposed|--|--
 
