@@ -93,7 +93,7 @@ Mar-27|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@c
 Apr-03|CNCF KubeCon Berlin Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
 Apr-03|REX with multiple storage configurations|Proposed|technical|@kenny
 Apr-10|What is Cloud Native?|active|deep thoughts|@clint
-Apr-14|{code} at DockerCon and what to expect|Proposed|events|@stephanie
+Apr-14|{code} at DockerCon and what to expect|Proposed|events|@jonas
 Apr-17|REX-Ray 0.9 features and cool stuff, and in the Docker Store (released at DockerCon)|Proposed|technical|
 Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
 Apr-28|DEW Blog 01: Who's who in the container zoo? Docker, Mesos, K8 differences|Proposed|--|@clint
