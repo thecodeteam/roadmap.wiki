@@ -78,20 +78,20 @@ Feb-06|Docker for AWS (EBS/EFS)|Complete|technical|@kenny
 Feb-13|Modern Data Center/Reflections Post|Complete|deep thoughts|@clint
 Feb-13|Launch of {code} Labs|Complete|deep thoughts|@stephanie
 Feb-20|Events in 2017|Complete|events|@amanda
-Feb-27|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
 Feb-27|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Complete|technical|@kenny
 Feb-27|Scale15x Pre-Show|Complete|events|@stephanie
 Mar-06|SXSW and And Josh on Panel Pre-Show|Complete|events|@jonas
-Mar-06|Toward a new contract with infrastructure |Complete|deep thoughts|@clint
-Mar-13|ScaleIO Has Official Support in Kubernetes 1.6|technical|complete|@vlad
-Mar-13|FittedCloud with REX-Ray|community/technical|complete|@jonas
-Mar-22|Kubernetes 1.6 storage updates|Active (hold for GA)|technical|@steve
+Mar-06|Toward a new contract with infrastructure|Complete|deep thoughts|@clint
+Mar-13|ScaleIO Has Official Support in Kubernetes 1.6|complete|technical|@vlad
+Mar-13|FittedCloud with REX-Ray|complete|community/technical|@jonas
+Mar-27|Kubernetes 1.6 storage updates|Complete|technical|@steve
 Mar-27|CNCF KubeCon Berlin Pre-Show|Complete|events|@jonas
 Mar-27|My constraints aren't your constraints|Proposed|deep thoughts|@kenny
 Mar-27|Dell Tech CNCF Platinum Membership|Active|deep thoughts|@josh
 Mar-27|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@clint
 Apr-03|CNCF KubeCon Berlin Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
 Apr-03|REX with multiple storage configurations|Proposed|technical|@kenny
+Apr-03|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
 Apr-10|What is Cloud Native?|active|deep thoughts|@clint
 Apr-14|{code} at DockerCon and what to expect|Proposed|events|@jonas
 Apr-17|REX-Ray 0.9 features and cool stuff, and in the Docker Store (released at DockerCon)|Proposed|technical|
