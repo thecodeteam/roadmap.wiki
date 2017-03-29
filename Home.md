@@ -86,9 +86,9 @@ Mar-13|ScaleIO Has Official Support in Kubernetes 1.6|complete|technical|@vlad
 Mar-13|FittedCloud with REX-Ray|complete|community/technical|@jonas
 Mar-27|Kubernetes 1.6 storage updates|Complete|technical|@steve
 Mar-27|CNCF KubeCon Berlin Pre-Show|Complete|events|@jonas
-Mar-27|My constraints aren't your constraints|Proposed|deep thoughts|@kenny
 Mar-27|Dell Tech CNCF Platinum Membership|Active|deep thoughts|@josh
 Mar-27|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@clint
+Mar-27|My constraints aren't your constraints|Proposed|deep thoughts|@kenny
 Apr-03|CNCF KubeCon Berlin Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
 Apr-03|REX with multiple storage configurations|Proposed|technical|@kenny
 Apr-03|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
