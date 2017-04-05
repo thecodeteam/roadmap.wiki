@@ -68,7 +68,7 @@ Integrate persistence into apps|Unresourced|||Redis, Cassandra
 Roadie gear|Unresourced|||Show demo with hardware
 InfraKit and RackHD|Unresourced|||Deploy bare metal with Docker
 
-Feb-Apr 2017 Blog Posts
+18Q1 Feb-Apr 2017 Blog Posts
 ===
 Week|Title|Status|Category|Owner
 ---|---|---|---|---
@@ -88,17 +88,23 @@ Mar-27|Kubernetes 1.6 storage updates|Complete|technical|@steve
 Mar-27|CNCF KubeCon Berlin Pre-Show|Complete|events|@jonas
 Mar-27|Dell Tech CNCF Platinum Membership|Complete|deep thoughts|@josh
 Apr-03|CNCF KubeCon Berlin Wrap Up and Weave in {code} Success|Active|deep thoughts|@steve
-Apr-03|REX with multiple storage configurations|Proposed|technical|@kenny
-Apr-03|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
-Apr-03|My constraints aren't your constraints|Active|deep thoughts|@kenny
+Apr-10|One Vagrant that rules them all|Active|technical|@kenny
 Apr-10|What is Cloud Native?|active|deep thoughts|@clint
-Apr-14|{code} at DockerCon and what to expect|Proposed|events|@jonas
-Apr-17|REX-Ray 0.9 features and cool stuff, and in the Docker Store (released at DockerCon)|Proposed|technical|
-Apr-21|DockerCon Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
-Apr-14|What is Cloud Native Storage?|proposed|deep thoughts|@clint
-Apr-28|DEW Blog 01: Who's who in the container zoo? Docker, Mesos, K8 differences|Proposed|--|@clint
-Apr-28|DEW Blog 02: Where to find {code}, session info|Proposed|--|@amanda
-Apr-28|DEW Blog 03|Proposed|--|--
+Apr-10|{code} at DockerCon and what to expect (include InfraKit)|Proposed|events|@jonas
+Apr-17|REX-Ray 0.9 features and cool stuff, and in the Docker Store (released at DockerCon)|Proposed|technical|@kenny
+Apr-17|My constraints aren't your constraints|Active|deep thoughts|@kenny
+Apr-24|DockerCon Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
+Apr-24|What is Cloud Native Storage?|proposed|deep thoughts|@clint
+Apr-24|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
+
+18Q2 May-July 2017 Blog Posts
+===
+Week|Title|Status|Category|Owner
+---|---|---|---|---
+May-01|DEW Blog 01: Who's who in the container zoo? Difference in CO storage mechanisms|Proposed|deep thoughts|@clint
+May-01|DEW Blog 02: Where to find {code}, session info|Proposed|deep thoughts|@amanda
+May-01|DEW Blog 03: Docker for Private Clouds using InfraKit with RackHD|Proposed|technical|@kenny
+May-01|Cassanda in Containers at Large Scale|proposed|technical|@chrisd
 May-xx|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@clint
 Jun-xx |DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
 --|Docker for Azure|Proposed|--|--
@@ -106,6 +112,7 @@ Jun-xx |DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
 --|REX-Ray for S3 Fuse|Proposed|--|--
 --|REX-Ray for OpenStack|Proposed|--|--
 --|REX-Ray for Digital Ocean|Proposed|--|--
+--|REX with multiple storage configurations|--|--|
 --|CVI proposal|Proposed|@clint|--
 --|REX whitepaper|Proposed|--|--
 --|Openshift and libStorage|Proposed|--|--
