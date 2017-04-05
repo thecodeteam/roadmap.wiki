@@ -103,10 +103,11 @@ Week|Title|Status|Category|Owner
 ---|---|---|---|---
 May-01|DEW Blog 01: Who's who in the container zoo? Difference in CO storage mechanisms|Proposed|deep thoughts|@clint
 May-01|DEW Blog 02: Where to find {code}, session info|Proposed|deep thoughts|@amanda
-May-01|DEW Blog 03: Docker for Private Clouds using InfraKit with RackHD|Proposed|technical|@kenny
+May-01|DEW Blog 03: Docker for Private Clouds using InfraKit with RackHD|Proposed|technical|@Aaron Spiegel
 May-01|Cassanda in Containers at Large Scale|proposed|technical|@chrisd
 May-xx|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@clint
 Jun-xx |DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
+--|Data Analytics Using Container Persistence Through SMACK|--|@Manny RodP
 --|Docker for Azure|Proposed|--|--
 --|REX-Ray for Azure|Proposed|--|--
 --|REX-Ray for S3 Fuse|Proposed|--|--
