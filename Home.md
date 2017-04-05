@@ -111,16 +111,15 @@ Jun-xx |DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
 --|Data Analytics Using Container Persistence Through SMACK|--|@Manny RodP
 --|FlexREX 1.6 Update Support|Proposed|--|--
 --|Docker for Azure|Proposed|--|--
+--|What's the difference between REX-Ray and libStorage|--|--
 --|REX-Ray for Azure|Proposed|--|--
 --|REX-Ray for S3 Fuse|Proposed|--|--
 --|REX-Ray for OpenStack|Proposed|--|--
 --|REX-Ray for Digital Ocean|Proposed|--|--
 --|REX-Ray for OpenStack|Proposed|--|--
 --|REX with multiple storage configurations|--|--|
---|CVI proposal|Proposed|@clint|--
 --|REX whitepaper|Proposed|--|--
 --|Openshift and libStorage|Proposed|--|--
---|K8 and storage integration|Proposed|@steve|--
 --|Cassandra with macVLAN|Proposed|@cduchesne|--
 --|REX-Ray is easiest way to build a plugin|Proposed|--|--
 --|Joining lifecycle of app+container+hardware|Proposed|--|--
