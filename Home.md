@@ -93,6 +93,7 @@ Apr-10|What is Cloud Native?|active|deep thoughts|@clint
 Apr-10|{code} at DockerCon and what to expect (include InfraKit)|Proposed|events|@jonas
 Apr-17|REX-Ray 0.9 features and cool stuff, and in the Docker Store (released at DockerCon)|Proposed|technical|@kenny
 Apr-17|My constraints aren't your constraints|Active|deep thoughts|@kenny
+Apr-17|Deep Dive into Security with REX-Ray|Proposed|technical|@Travis or @ChrisD
 Apr-24|DockerCon Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
 Apr-24|What is Cloud Native Storage?|proposed|deep thoughts|@clint
 Apr-24|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
@@ -108,11 +109,13 @@ May-01|Cassanda in Containers at Large Scale|proposed|technical|@chrisd
 May-xx|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@clint
 Jun-xx |DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
 --|Data Analytics Using Container Persistence Through SMACK|--|@Manny RodP
+--|FlexREX 1.6 Update Support|Proposed|--|--
 --|Docker for Azure|Proposed|--|--
 --|REX-Ray for Azure|Proposed|--|--
 --|REX-Ray for S3 Fuse|Proposed|--|--
 --|REX-Ray for OpenStack|Proposed|--|--
 --|REX-Ray for Digital Ocean|Proposed|--|--
+--|REX-Ray for OpenStack|Proposed|--|--
 --|REX with multiple storage configurations|--|--|
 --|CVI proposal|Proposed|@clint|--
 --|REX whitepaper|Proposed|--|--
