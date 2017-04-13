@@ -88,7 +88,7 @@ Mar-27|Kubernetes 1.6 storage updates|Complete|technical|@steve
 Mar-27|CNCF KubeCon Berlin Pre-Show|Complete|events|@jonas
 Mar-27|Dell Tech CNCF Platinum Membership|Complete|deep thoughts|@josh
 Apr-03|CNCF KubeCon Berlin Wrap Up and Weave in {code} Success|Complete|deep thoughts|@steve
-Apr-10|One Vagrant that rules them all|Active|technical|@kenny
+Apr-10|One Vagrant that rules them all|done|technical|@kenny
 Apr-10|What is Cloud Native?|active|deep thoughts|@clint
 Apr-10|{code} at DockerCon and what to expect (include InfraKit)|Proposed|events|@jonas
 Apr-17|REX-Ray 0.9 features and cool stuff, and in the Docker Store (released at DockerCon)|Proposed|technical|@kenny
