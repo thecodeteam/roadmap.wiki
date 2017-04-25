@@ -66,7 +66,7 @@ REX-Ray Mesos Framework|Unresourced|||Running RR as long-running controller
 REX-Ray Kubernetes Daemon Set|Unresourced|||Running RR as long-running controller
 Integrate persistence into apps|Unresourced|||Redis, Cassandra
 Roadie gear|Unresourced|||Show demo with hardware
-InfraKit and RackHD|Unresourced|||Deploy bare metal with Docker
+InfraKit and RackHD|Unresourced by @team|[in-flight](https://github.com/codedellemc/infrakit.rackhd)|Aaron Spiegel|Deploy bare metal with Docker
 
 18Q1 Feb-Apr 2017 Blog Posts
 ===
