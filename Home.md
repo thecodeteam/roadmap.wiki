@@ -91,9 +91,7 @@ Apr-03|CNCF KubeCon Berlin Wrap Up and Weave in {code} Success|Complete|deep tho
 Apr-10|One Vagrant that rules them all|done|technical|@kenny
 Apr-10|What is Cloud Native?|active|deep thoughts|@clint
 Apr-10|{code} at DockerCon and what to expect (include InfraKit)|Proposed|events|@jonas
-Apr-17|My constraints aren't your constraints|Active|deep thoughts|@kenny
-Apr-24|REX-Ray 0.9 features and cool stuff, and in the Docker Store (released at DockerCon)|Proposed|technical|@kenny
-Apr-24|DockerCon Main Message and Weave in {code} Success|Proposed|deep thoughts|@kenny
+Apr-24|REX-Ray 0.9 features and cool stuff, and in the Docker Store|active|technical|@kenny
 Apr-24|What is Cloud Native Storage?|proposed|deep thoughts|@clint
 Apr-24|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
 
@@ -101,13 +99,15 @@ Apr-24|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep
 ===
 Week|Title|Status|Category|Owner
 ---|---|---|---|---
-May-01|Deep Dive into Security with REX-Ray|Proposed|technical|@Travis or @ChrisD
-May-01|DEW Blog 01: Who's who in the container zoo? Difference in CO storage mechanisms|Proposed|deep thoughts|@clint
-May-01|DEW Blog 02: Where to find {code}, session info|Proposed|deep thoughts|@amanda
-May-01|DEW Blog 03: Docker for Private Clouds using InfraKit with RackHD|Proposed|technical|@Aaron Spiegel
+May-01|DEW Blog 00: Deep Dive into Security with REX-Ray|Proposed|technical|@Travis or @ChrisD
+May-01|DEW Blog 01: What’s the story for with Docker and Enterprise Storage|Proposed|deep thoughts|@kenny
+May-01|DEW Blog 02: Who's who in the container zoo? Difference in CO storage mechanisms|Proposed|deep thoughts|@clint
+May-01|DEW Blog 03: Where to find {code}, session info|Proposed|deep thoughts|@amanda
+May-01|DEW Blog 04: Docker for Private Clouds using InfraKit with RackHD|Proposed|technical|@Aaron Spiegel
 May-01|Cassanda in Containers at Large Scale|proposed|technical|@chrisd
 May-xx|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@clint
 Jun-xx |DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
+--|My constraints aren't your constraints|Active|deep thoughts|@kenny
 --|Data Analytics Using Container Persistence Through SMACK|--|@Manny RodP
 --|FlexREX 1.6 Update Support|Proposed|--|--
 --|Docker for Azure|Proposed|--|--
