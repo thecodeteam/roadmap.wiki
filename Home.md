@@ -98,18 +98,19 @@ Apr-24|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep
 ===
 Week|Title|Status|Category|Owner
 ---|---|---|---|---
-May-01|REX-Ray 0.9 features and cool stuff, and in the Docker Store|active|technical|@kenny
-May-01|DEW Blog 00: Where to find {code}, session info|Active|deep thoughts|@amanda
-May-08|DEW Blog 00: DevHighFive Project Pravega|Active|technical|@Matt & @amanda
-May-08|DEW Blog 00: Deep Dive into Security with REX-Ray|Proposed|technical|@Travis or @ChrisD
-May-08|DEW Blog 01: What’s the story for with Docker and Enterprise Storage|Proposed|deep thoughts|@kenny
-May-08|DEW Blog 02: Who's who in the container zoo? Difference in CO storage mechanisms|Proposed|deep thoughts|@clint
-May-15|DEW Blog 04: Docker for Private Clouds using InfraKit with RackHD|Proposed|technical|@Aaron Spiegel
+May-01|REX-Ray 0.9 features and cool stuff, and in the Docker Store|Active|technical|@kenny
+May-01|Where to find {code}, session info|Active|deep thoughts|@amanda
+May-08|DEW Blog 01: DevHighFive Project Pravega|Active|technical|@Matt & @amanda
+May-08|DEW Blog 02: Deep Dive into Security with REX-Ray|Active|technical|@Travis or @ChrisD
+May-08|DEW Blog 03: What’s the story for with Docker and Enterprise Storage|Active|deep thoughts|@kenny
+May-15|Virtual Shutdown week|||
+May-22|Docker for Private Clouds using InfraKit with RackHD|Proposed|technical|@Aaron Spiegel
+May-22|Who's who in the container zoo? Difference in CO storage mechanisms|Proposed|technical|@clint
 May-29|Cassanda in Containers at Large Scale|proposed|technical|@chrisd
-May-xx|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@clint
-Jun-xx |DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
---|My constraints aren't your constraints|Active|deep thoughts|@kenny
---|Data Analytics Using Container Persistence Through SMACK|--|@Manny RodP
+Jun-01|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@kenny
+Jun-xx|My constraints aren't your constraints|Active|deep thoughts|@kenny
+Jun-xx|DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
+Jun-xx|Data Analytics Using Container Persistence Through SMACK|Proposed|technical|@Manny RodP
 --|FlexREX 1.6 Update Support|Proposed|--|--
 --|Docker for Azure|Proposed|--|--
 --|What's the difference between REX-Ray and libStorage|--|--
