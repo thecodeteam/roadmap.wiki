@@ -92,7 +92,6 @@ Apr-10|One Vagrant that rules them all|Complete|technical|@kenny
 Apr-10|What is Cloud Native?|Complete|deep thoughts|@clint
 Apr-10|{code} at DockerCon and what to expect (include InfraKit)|Complete|events|@jonas
 Apr-24|What is Cloud Native Storage?|proposed|deep thoughts|@clint
-Apr-24|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
 
 18Q2 May-July 2017 Blog Posts
 ===
@@ -104,11 +103,12 @@ May-08|DEW Blog 01: DevHighFive Project Pravega|Active|technical|@Matt & @amanda
 May-08|DEW Blog 02: Deep Dive into Security with REX-Ray|Active|technical|@Travis or @ChrisD
 May-08|DEW Blog 03: What’s the story for with Docker and Enterprise Storage|Active|deep thoughts|@kenny
 May-15|Virtual Shutdown week|||
+May-15|My constraints aren't your constraints|Active|deep thoughts|@kenny
 May-22|Docker for Private Clouds using InfraKit with RackHD|Proposed|technical|@Aaron Spiegel
 May-22|Who's who in the container zoo? Difference in CO storage mechanisms|Proposed|technical|@clint
 May-29|Cassanda in Containers at Large Scale|proposed|technical|@chrisd
+May-29|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
 Jun-01|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@kenny
-Jun-xx|My constraints aren't your constraints|Active|deep thoughts|@kenny
 Jun-xx|DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
 Jun-xx|Data Analytics Using Container Persistence Through SMACK|Proposed|technical|@Manny RodP
 --|FlexREX 1.6 Update Support|Proposed|--|--
