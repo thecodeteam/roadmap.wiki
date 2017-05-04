@@ -108,7 +108,7 @@ May-15|Cloud Native Storage|active|deep thoughts|@clint
 May-22|Docker for Private Clouds using InfraKit with RackHD|Proposed|technical|@Aaron Spiegel
 May-29|Cassanda in Containers at Large Scale|proposed|technical|@chrisd
 May-29|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
---|Who's Who in the Container Zoo|active|deep thoughts|@clint
+Jun-05|Who's Who in the Container Zoo|active|deep thoughts|@clint
 --|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@kenny
 --|DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
 --|Data Analytics Using Container Persistence Through SMACK|Proposed|technical|@Manny RodP
