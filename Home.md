@@ -101,11 +101,14 @@ May-01|REX-Ray 0.9 features and cool stuff, and in the Docker Store|Complete|tec
 May-01|Pre-DEW: Where to find {code}, session info|Complete|deep thoughts|@amanda
 May-08|DEW Blog 01: DevHighFive Project Pravega|Active|technical|@Matt & @amanda
 May-08|DEW Blog 02: Deep Dive into Security with REX-Ray|Active|technical|@Travis
+May-08|DEW Blog 03: Enterprise Container Adoption Puts Pressure on Storage|technical|@kenny
 May-08|DEW Blog 04: NEW Reference Architecture|Active|technical|@mesosphere & @amanda
 May-15|Virtual Shutdown week|||
+May-15|Cloud Native Storage|active|deep thoughts|@clint
 May-22|Docker for Private Clouds using InfraKit with RackHD|Proposed|technical|@Aaron Spiegel
 May-29|Cassanda in Containers at Large Scale|proposed|technical|@chrisd
 May-29|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
+--|Who's Who in the Container Zoo|active|deep thoughts|@clint
 --|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@kenny
 --|DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
 --|Data Analytics Using Container Persistence Through SMACK|Proposed|technical|@Manny RodP
