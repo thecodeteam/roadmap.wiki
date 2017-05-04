@@ -101,10 +101,8 @@ May-01|REX-Ray 0.9 features and cool stuff, and in the Docker Store|Active|techn
 May-01|Pre-DEW: Where to find {code}, session info|Active|deep thoughts|@amanda
 May-08|DEW Blog 01: DevHighFive Project Pravega|Active|technical|@Matt & @amanda
 May-08|DEW Blog 02: Deep Dive into Security with REX-Ray|Active|technical|@Travis
-May-08|DEW Blog 03: What’s the story for with Docker and Enterprise Storage|Active|deep thoughts|@kenny
 May-08|DEW Blog 04: NEW Reference Architecture|Active|technical|@mesosphere & @amanda
 May-15|Virtual Shutdown week|||
-May-15|My constraints aren't your constraints|Active|deep thoughts|@kenny
 May-22|Docker for Private Clouds using InfraKit with RackHD|Proposed|technical|@Aaron Spiegel
 May-29|Cassanda in Containers at Large Scale|proposed|technical|@chrisd
 May-29|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
