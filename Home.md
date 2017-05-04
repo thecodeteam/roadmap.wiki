@@ -106,9 +106,9 @@ May-15|Virtual Shutdown week|||
 May-22|Docker for Private Clouds using InfraKit with RackHD|Proposed|technical|@Aaron Spiegel
 May-29|Cassanda in Containers at Large Scale|proposed|technical|@chrisd
 May-29|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
-Jun-01|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@kenny
-Jun-xx|DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
-Jun-xx|Data Analytics Using Container Persistence Through SMACK|Proposed|technical|@Manny RodP
+--|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@kenny
+--|DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
+--|Data Analytics Using Container Persistence Through SMACK|Proposed|technical|@Manny RodP
 --|Who's who in the container zoo? Difference in CO storage mechanisms|Proposed|technical|@clint
 --|FlexREX 1.6 Update Support|Proposed|--|--
 --|Docker for Azure|Proposed|--|--
