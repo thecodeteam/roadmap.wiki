@@ -111,7 +111,7 @@ Jun-01|Open Organizations Book Launch|proposed|deep thoughts|@jonasrosland
 Jun-05|Docker for Private Clouds using InfraKit with RackHD|Committed|technical|@Aaron Spiegel
 Jun-12|Data Analytics Using Container Persistence Through SMACK|Committed|technical|@mannyrodp
 Jun-19|Deep-Dive on Container Storage Architectures|proposed|technical|@kenny
-Jun-xx|DC/OS 1.10, incl RR 0.10 upgrades|Proposed|--|@steve
+Jun-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
 Jun-26|Cassandra in Containers at Large Scale|proposed|technical|@chrisd
 Jul-03|Stateful Sets and Persistent Volumes in Kubernetes|Proposed|technical|@steve
 Jul-10|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
