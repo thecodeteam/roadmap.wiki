@@ -110,6 +110,7 @@ May-29|How to use Dynamic Volume Provisioning with Kubernetes|Committed|technica
 Jun-01|Open Organizations Book Launch|proposed|deep thoughts|@jonasrosland
 Jun-05|Docker for Private Clouds using InfraKit with RackHD|Committed|technical|@Aaron Spiegel
 Jun-12|Data Analytics Using Container Persistence Through SMACK|Committed|technical|@mannyrodp
+Jun-xx|Who's Who in the Container Zoo|active|technical|@clint
 Jun-19|Deep-Dive on Container Storage Architectures|proposed|technical|@kenny
 Jun-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
 Jun-26|Cassandra in Containers at Large Scale|proposed|technical|@chrisd
