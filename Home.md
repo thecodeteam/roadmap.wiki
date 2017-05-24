@@ -111,6 +111,7 @@ Jun-01|Open Organizations Book Launch|proposed|deep thoughts|@jonasrosland
 Jun-05|Docker for Private Clouds using InfraKit with RackHD|Committed|technical|@Aaron Spiegel
 Jun-12|Data Analytics Using Container Persistence Through SMACK|Committed|technical|@mannyrodp
 Jun-19|Deep-Dive on Container Storage Architectures|proposed|technical|@kenny
+Jun-xx|DC/OS 1.10, incl RR 0.10 upgrades|Proposed|--|@steve
 Jun-26|Cassandra in Containers at Large Scale|proposed|technical|@chrisd
 Jul-03|Stateful Sets and Persistent Volumes in Kubernetes|Proposed|technical|@steve
 Jul-10|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
@@ -120,7 +121,6 @@ Jul-24|
 --|Who's Who in the Container Zoo|active|deep thoughts|@clint
 --|Finally! An Open Solution to Solve for Persistent Storage|proposed|--|--
 --|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@kenny
---|DC/OS 1.9, incl RR 0.8 upgrades|Proposed|--|--
 --|Who's who in the container zoo? Difference in CO storage mechanisms|Proposed|technical|@clint
 --|FlexREX 1.6 Update Support|Proposed|--|--
 --|Docker for Azure|Proposed|--|--
