@@ -105,16 +105,16 @@ May-08|DEW Blog 03: Enterprise Container Adoption Puts Pressure on Storage|Compl
 May-08|DEW Blog 04: NEW Reference Architecture|Active|Complete|@mesosphere & @amanda
 May-15|Virtual Shutdown week|||
 May-15|Cloud Native Storage|Complete|deep thoughts|@clint
-May-22|DEW Decks Are Ready|Committed|technical|@kenny
-May-29|How to use Dynamic Volume Provisioning with Kubernetes|Committed|technical|@Vlad
+May-22|DEW Decks Are Ready|Complete|technical|@kenny
+May-29|How to use Dynamic Volume Provisioning with Kubernetes|Active|technical|@Vlad
 Jun-01|Open Organizations Book Launch|proposed|deep thoughts|@jonasrosland
 Jun-05|Docker for Private Clouds using InfraKit with RackHD|Committed|technical|@Aaron Spiegel
 Jun-12|Data Analytics Using Container Persistence Through SMACK|Committed|technical|@mannyrodp
 Jun-xx|Who's Who in the Container Zoo|active|technical|@clint
 Jun-19|Deep-Dive on Container Storage Architectures|proposed|technical|@kenny
 Jun-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
-Jun-26|Cassandra in Containers at Large Scale|proposed|technical|@chrisd
-Jul-03|Stateful Sets and Persistent Volumes in Kubernetes|Proposed|technical|@steve
+Jun-26|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
+Jul-03|Stateful Sets and Persistent Volumes in Kubernetes|Committed|technical|@steve
 Jul-10|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
 Jul-17|REX-Ray is easiest way to build a Docker Managed Plugin|Proposed|technical|--
 Jul-24|
