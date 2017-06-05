@@ -116,6 +116,7 @@ Jun-19|Deep-Dive on Container Storage Architectures|proposed|technical|@kenny
 Jun-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
 Jun-26|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
 Jul-03|Stateful Sets and Persistent Volumes in Kubernetes|Committed|technical|@steve
+Jul-10|We'll be at GopherCon, And We're Hiring!|proposed|events|@jonas
 Jul-10|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
 Jul-17|REX-Ray is easiest way to build a Docker Managed Plugin|Proposed|technical|--
 Jul-24|
