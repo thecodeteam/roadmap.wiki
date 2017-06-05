@@ -106,10 +106,11 @@ May-08|DEW Blog 04: NEW Reference Architecture|Active|Complete|@mesosphere & @am
 May-15|Virtual Shutdown week|||
 May-15|Cloud Native Storage|Complete|deep thoughts|@clint
 May-22|DEW Decks Are Ready|Complete|technical|@kenny
-May-29|How to use Dynamic Volume Provisioning with Kubernetes|Active|technical|@Vlad
+May-29|How to use Dynamic Volume Provisioning with Kubernetes|Complete|technical|@Vlad
 Jun-01|Open Organizations Book Launch|proposed|deep thoughts|@jonasrosland
-Jun-05|Docker for Private Clouds using InfraKit with RackHD|Committed|technical|@Aaron Spiegel
-Jun-12|Data Analytics Using Container Persistence Through SMACK|Committed|technical|@mannyrodp
+Jun-05|-- | -- |-- | --
+Jun-12|Docker for Private Clouds using InfraKit with RackHD|Committed|technical|@Aaron Spiegel
+Jun-19|Data Analytics Using Container Persistence Through SMACK|Committed|technical|@mannyrodp
 Jun-xx|Who's Who in the Container Zoo|active|technical|@clint
 Jun-19|Deep-Dive on Container Storage Architectures|proposed|technical|@kenny
 Jun-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
