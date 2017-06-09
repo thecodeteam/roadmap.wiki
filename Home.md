@@ -126,6 +126,7 @@ Jul-24|
 --|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@kenny
 --|Who's who in the container zoo? Difference in CO storage mechanisms|Proposed|technical|@clint
 --|FlexREX 1.6 Update Support|Proposed|--|--
+--|Digital Ocean Docker Plugin|--|--
 --|Docker for Azure|Proposed|--|--
 --|What's the difference between REX-Ray and libStorage|--|--
 --|REX-Ray for Azure|Proposed|--|--
