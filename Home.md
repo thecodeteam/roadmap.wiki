@@ -107,9 +107,10 @@ May-15|Virtual Shutdown week|||
 May-15|Cloud Native Storage|Complete|deep thoughts|@clint
 May-22|DEW Decks Are Ready|Complete|technical|@kenny
 May-29|How to use Dynamic Volume Provisioning with Kubernetes|Complete|technical|@Vlad
-Jun-01|Open Organizations Book Launch|proposed|deep thoughts|@jonasrosland
+Jun-01|Open Organizations Book Launch|Complete|deep thoughts|@jonasrosland
 Jun-05|-- | -- |-- | --
 Jun-12|Docker for Private Clouds using InfraKit with RackHD|Committed|technical|@Aaron Spiegel
+Jun-19|The {code} Community turns 2!|Committed|deep thoughts|@jonasrosland
 Jun-xx|Who's Who in the Container Zoo|active|technical|@clint
 Jun-19|Data Analytics Using Container Persistence Through SMACK|Committed|technical|@mannyrodp
 Jun-19|Deep-Dive on Container Storage Architectures|proposed|technical|@kenny
