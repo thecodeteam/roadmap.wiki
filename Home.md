@@ -109,10 +109,10 @@ May-22|DEW Decks Are Ready|Complete|technical|@kenny
 May-29|How to use Dynamic Volume Provisioning with Kubernetes|Complete|technical|@Vlad
 Jun-01|Open Organizations Book Launch|Complete|deep thoughts|@jonasrosland
 Jun-05|-- | -- |-- | --
-Jun-12|Docker for Private Clouds using InfraKit with RackHD|Committed|technical|@Aaron Spiegel
+Jun-12|Docker for Private Clouds using InfraKit with RackHD|Active|technical|@Aaron Spiegel
 Jun-19|The {code} Community turns 2!|Committed|deep thoughts|@jonasrosland
 Jun-xx|Who's Who in the Container Zoo|active|technical|@clint
-Jun-19|Data Analytics Using Container Persistence Through SMACK|Committed|technical|@mannyrodp
+Jun-19|Data Analytics Using Container Persistence Through SMACK|Active|technical|@mannyrodp
 Jun-19|Container Storage Architectures: How does Kubernetes, Docker, and Mesos Compare?|proposed|technical|@kenny
 Jun-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
 Jun-26|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
