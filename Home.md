@@ -113,10 +113,10 @@ Jun-12|Docker for Private Clouds using InfraKit with RackHD|Committed|technical|
 Jun-19|The {code} Community turns 2!|Committed|deep thoughts|@jonasrosland
 Jun-xx|Who's Who in the Container Zoo|active|technical|@clint
 Jun-19|Data Analytics Using Container Persistence Through SMACK|Committed|technical|@mannyrodp
-Jun-19|Deep-Dive on Container Storage Architectures|proposed|technical|@kenny
+Jun-19|Container Storage Architectures: How does Kubernetes, Docker, and Mesos Compare?|proposed|technical|@kenny
 Jun-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
 Jun-26|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
-Jul-03|Stateful Sets and Persistent Volumes in Kubernetes|Committed|technical|@steve
+Jul-03|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@steve
 Jul-10|We'll be at GopherCon, And We're Hiring!|proposed|events|@jonas and @vlad
 Jul-10|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
 Jul-17|REX-Ray is easiest way to build a Docker Managed Plugin|Proposed|technical|--
@@ -127,6 +127,9 @@ Jul-24|
 --|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@kenny
 --|Who's who in the container zoo? Difference in CO storage mechanisms|Proposed|technical|@clint
 --|FlexREX 1.6 Update Support|Proposed|--|--
+--|Minecraft server (new C++ version) running on k8s, using external volume|--|--
+--|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--
+--|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|--|--
 --|Digital Ocean Docker Plugin|--|--
 --|Docker for Azure|Proposed|--|--
 --|What's the difference between REX-Ray and libStorage|--|--
