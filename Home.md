@@ -120,6 +120,7 @@ Jun-26|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
 Jul-03|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@steve
 Jul-10|We'll be at GopherCon, And We're Hiring!|proposed|events|@jonas and @vlad
 Jul-10|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
+JUl-17|K8s 1.7 - What's New with Storage-|--|--
 Jul-17|REX-Ray is easiest way to build a Docker Managed Plugin|Proposed|technical|--
 Jul-24|
 --|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
