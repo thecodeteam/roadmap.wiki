@@ -113,8 +113,8 @@ Jun-12|Docker for Private Clouds using InfraKit with RackHD|Complete|technical|@
 Jun-19|The {code} Community turns 2!|Committed|deep thoughts|@jonasrosland
 Jun-xx|Who's Who in the Container Zoo|active|technical|@clint
 Jun-19|Data Analytics Using Container Persistence Through SMACK|Active|technical|@mannyrodp
-Jun-19|Container Storage Architectures: How does Kubernetes, Docker, and Mesos Compare?|proposed|technical|@kenny
-Jun-26|REX-Ray Filesystem Types and How to Map them|Proposed|--|@travis
+Jun-19|Container Storage Architectures: How does Kubernetes, Docker, and Mesos Compare?|Active|technical|@kenny
+Jun-26|REX-Ray Filesystem Types and How to Map them|Active|--|@travis
 Jun-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
 Jun-26|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
 Jul-03|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@steve
@@ -146,6 +146,7 @@ Jul-24|
 --|REX-Ray is easiest way to build a plugin|Proposed|--|--
 --|Joining lifecycle of app+container+hardware|Proposed|--|--
 --|Vault secrets with REX-Ray|Proposed|--|--
+--|How to Contribute|--|--
 --|Best Practices for Cassandra (insert other apps) with Docker (and REX-Ray)|Proposed|--|--
 
 1Q17 Blog Posts
