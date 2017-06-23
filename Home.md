@@ -110,7 +110,7 @@ May-29|How to use Dynamic Volume Provisioning with Kubernetes|Complete|technical
 Jun-01|Open Organizations Book Launch|Complete|deep thoughts|@jonasrosland
 Jun-05|-- | -- |-- | --
 Jun-12|Docker for Private Clouds using InfraKit with RackHD|Complete|technical|@Aaron Spiegel
-Jun-19|The {code} Community turns 2!|Committed|deep thoughts|@jonasrosland
+Jun-19|The {code} Community turns 2!|Complete|deep thoughts|@jonasrosland
 Jun-19|REX-Ray Filesystem Types and How to Map them|Complete|technical|@travis
 Jun-26|Container Storage Architectures: How does Kubernetes, Docker, and Mesos Compare?|Active|technical|@kenny
 Jul-03|Data Analytics Using Container Persistence Through SMACK|Active|technical|@mannyrodp
