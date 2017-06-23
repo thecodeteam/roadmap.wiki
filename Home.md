@@ -102,7 +102,7 @@ May-01|Pre-DEW: Where to find {code}, session info|Complete|deep thoughts|@amand
 May-08|DEW Blog 01: DevHighFive Project Pravega|Active|Complete|@Matt & @amanda
 May-08|DEW Blog 02: Deep Dive into Security with REX-Ray|Complete|technical|@Travis
 May-08|DEW Blog 03: Enterprise Container Adoption Puts Pressure on Storage|Complete|@kenny
-May-08|DEW Blog 04: NEW Reference Architecture|Active|Complete|@mesosphere & @amanda
+May-08|DEW Blog 04: NEW Reference Architecture|Complete|Technical|@mesosphere & @amanda
 May-15|Virtual Shutdown week|||
 May-15|Cloud Native Storage|Complete|deep thoughts|@clint
 May-22|DEW Decks Are Ready|Complete|technical|@kenny
