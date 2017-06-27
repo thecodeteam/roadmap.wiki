@@ -112,7 +112,8 @@ Jun-05|-- | -- |-- | --
 Jun-12|Docker for Private Clouds using InfraKit with RackHD|Complete|technical|@Aaron Spiegel
 Jun-19|The {code} Community turns 2!|Complete|deep thoughts|@jonasrosland
 Jun-19|REX-Ray Filesystem Types and How to Map them|Complete|technical|@travis
-Jun-26|Container Storage Architectures: How does Kubernetes, Docker, and Mesos Compare?|Active|technical|@kenny
+Jun-26|Container Storage Architectures: How does Kubernetes, Docker, and Mesos Compare?|Complete|technical|@kenny
+Jun-26|REX-Ray 0.9.2 Release and What's New|Active|technical|@kenny
 Jul-03|Data Analytics Using Container Persistence Through SMACK|Active|technical|@mannyrodp
 Jul-10|We'll be at GopherCon, And We're Hiring!|proposed|events|@jonas and @vlad
 Jul-10|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@steve
