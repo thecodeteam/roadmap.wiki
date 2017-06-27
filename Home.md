@@ -117,8 +117,7 @@ Jul-03|Data Analytics Using Container Persistence Through SMACK|Active|technical
 Jul-10|We'll be at GopherCon, And We're Hiring!|proposed|events|@jonas and @vlad
 Jul-10|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@steve
 Jul-17|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
-Jul-24|???|--|--|--
-Jul-xx|K8s [1.7](https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen+milestone%3Av1.7&utf8=%E2%9C%93) - What's New with Storage (when info is available)|--|--
+Jul-24|K8s [1.7](https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen+milestone%3Av1.7&utf8=%E2%9C%93) - What's New with Storage (when info is available)|--|--
 Jul-xx|Who's Who in the Container Zoo|active|technical|@clint
 Jul-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
 --|REX-Ray is easiest way to build a Docker Managed Plugin|Proposed|technical|--
@@ -126,15 +125,11 @@ Jul-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
 --|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
 --|Who's Who in the Container Zoo|active|deep thoughts|@clint
 --|Finally! An Open Solution to Solve for Persistent Storage|proposed|--|--
---|What is libStorage? Underpinnings of CSI (possible)|Proposed|technical|@kenny
---|Who's who in the container zoo? Difference in CO storage mechanisms|Proposed|technical|@clint
---|FlexREX 1.6 Update Support|Proposed|--|--
 --|Minecraft server (new C++ version) running on k8s, using external volume|--|--
 --|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--
 --|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|--|--
 --|Digital Ocean Docker Plugin|--|--
 --|Docker for Azure|Proposed|--|--
---|What's the difference between REX-Ray and libStorage|--|--
 --|REX-Ray for Azure|Proposed|--|--
 --|REX-Ray for S3 Fuse|Proposed|--|--
 --|REX-Ray for OpenStack|Proposed|--|--
@@ -142,12 +137,9 @@ Jul-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
 --|REX-Ray for OpenStack|Proposed|--|--
 --|REX with multiple storage configurations|--|--|
 --|Openshift and libStorage|Proposed|--|--
---|Cassandra with macVLAN|Proposed|@cduchesne|--
---|REX-Ray is easiest way to build a plugin|Proposed|--|--
 --|Joining lifecycle of app+container+hardware|Proposed|--|--
 --|Vault secrets with REX-Ray|Proposed|--|--
 --|How to Contribute|--|--
---|Best Practices for Cassandra (insert other apps) with Docker (and REX-Ray)|Proposed|--|--
 
 1Q17 Blog Posts
 ===
