@@ -68,30 +68,43 @@ Integrate persistence into apps|Unresourced|||Redis, Cassandra
 Roadie gear|Unresourced|||Show demo with hardware
 InfraKit and RackHD|Unresourced by @team|[in-flight](https://github.com/codedellemc/infrakit.rackhd)|Aaron Spiegel|Deploy bare metal with Docker
 
-18Q1 Feb-Apr 2017 Blog Posts
+18Q3 Aug-Oct 2017 Blog Posts
 ===
 Week|Title|Status|Category|Owner
 ---|---|---|---|---
-Feb-02|Docker 1.13 Plugin's What's New|Complete|technical|@kenny
-Feb-06|DevOps & Laundry|Complete|deep thoughts|@josh
-Feb-06|Docker for AWS (EBS/EFS)|Complete|technical|@kenny
-Feb-13|Modern Data Center/Reflections Post|Complete|deep thoughts|@clint
-Feb-13|Launch of {code} Labs|Complete|deep thoughts|@stephanie
-Feb-20|Events in 2017|Complete|events|@amanda
-Feb-27|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Complete|technical|@kenny
-Feb-27|Scale15x Pre-Show|Complete|events|@stephanie
-Mar-06|SXSW and And Josh on Panel Pre-Show|Complete|events|@jonas
-Mar-06|Toward a new contract with infrastructure|Complete|deep thoughts|@clint
-Mar-13|ScaleIO Has Official Support in Kubernetes 1.6|complete|technical|@vlad
-Mar-13|FittedCloud with REX-Ray|complete|community/technical|@jonas
-Mar-27|Kubernetes 1.6 storage updates|Complete|technical|@steve
-Mar-27|CNCF KubeCon Berlin Pre-Show|Complete|events|@jonas
-Mar-27|Dell Tech CNCF Platinum Membership|Complete|deep thoughts|@josh
-Apr-03|CNCF KubeCon Berlin Wrap Up and Weave in {code} Success|Complete|deep thoughts|@steve
-Apr-10|One Vagrant that rules them all|Complete|technical|@kenny
-Apr-10|What is Cloud Native?|Complete|deep thoughts|@clint
-Apr-10|{code} at DockerCon and what to expect (include InfraKit)|Complete|events|@jonas
-Apr-24|What is Cloud Native Storage?|proposed|deep thoughts|@clint
+Jul-31|--|--|--|--
+Aug-07|--|--|--|--
+Aug-14|--|--|--|--
+Aug-21|--|--|--|--
+Aug-28|--|--|--|--
+Sept-04|--|--|--|--
+Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
+Sept-18|--|--|--|--
+Sept-25|--|--|--|--
+Oct-02|--|--|--|--
+Oct-09|--|--|--|--
+Oct-16|--|--|--|--
+Oct-23|--|--|--|--
+--|REX-Ray is easiest way to build a Docker Managed Plugin|Proposed|technical|--
+--|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
+--|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
+--|Who's Who in the Container Zoo|active|deep thoughts|@clint
+--|Finally! An Open Solution to Solve for Persistent Storage|proposed|--|--
+--|Minecraft server (new C++ version) running on k8s, using external volume|--|--
+--|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--
+--|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|--|--
+--|Digital Ocean Docker Plugin|--|--
+--|Docker for Azure|Proposed|--|--
+--|REX-Ray for Azure|Proposed|--|--
+--|REX-Ray for S3 Fuse|Proposed|--|--
+--|REX-Ray for OpenStack|Proposed|--|--
+--|REX-Ray for Digital Ocean|Proposed|--|--
+--|REX-Ray for OpenStack|Proposed|--|--
+--|REX with multiple storage configurations|--|--|
+--|Openshift and libStorage|Proposed|--|--
+--|Joining lifecycle of app+container+hardware|Proposed|--|--
+--|Vault secrets with REX-Ray|Proposed|--|--
+--|How to Contribute|--|--
 
 18Q2 May-July 2017 Blog Posts
 ===
@@ -121,26 +134,31 @@ Jul-17|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
 Jul-24|K8s [1.7](https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen+milestone%3Av1.7&utf8=%E2%9C%93) - What's New with Storage (when info is available)|--|--
 Jul-xx|Who's Who in the Container Zoo|active|technical|@clint
 Jul-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
---|REX-Ray is easiest way to build a Docker Managed Plugin|Proposed|technical|--
---|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
---|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
---|Who's Who in the Container Zoo|active|deep thoughts|@clint
---|Finally! An Open Solution to Solve for Persistent Storage|proposed|--|--
---|Minecraft server (new C++ version) running on k8s, using external volume|--|--
---|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--
---|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|--|--
---|Digital Ocean Docker Plugin|--|--
---|Docker for Azure|Proposed|--|--
---|REX-Ray for Azure|Proposed|--|--
---|REX-Ray for S3 Fuse|Proposed|--|--
---|REX-Ray for OpenStack|Proposed|--|--
---|REX-Ray for Digital Ocean|Proposed|--|--
---|REX-Ray for OpenStack|Proposed|--|--
---|REX with multiple storage configurations|--|--|
---|Openshift and libStorage|Proposed|--|--
---|Joining lifecycle of app+container+hardware|Proposed|--|--
---|Vault secrets with REX-Ray|Proposed|--|--
---|How to Contribute|--|--
+
+18Q1 Feb-Apr 2017 Blog Posts
+===
+Week|Title|Status|Category|Owner
+---|---|---|---|---
+Feb-02|Docker 1.13 Plugin's What's New|Complete|technical|@kenny
+Feb-06|DevOps & Laundry|Complete|deep thoughts|@josh
+Feb-06|Docker for AWS (EBS/EFS)|Complete|technical|@kenny
+Feb-13|Modern Data Center/Reflections Post|Complete|deep thoughts|@clint
+Feb-13|Launch of {code} Labs|Complete|deep thoughts|@stephanie
+Feb-20|Events in 2017|Complete|events|@amanda
+Feb-27|REX-Ray Launch with Docker 1.13 Plugin - 0.8 Release|Complete|technical|@kenny
+Feb-27|Scale15x Pre-Show|Complete|events|@stephanie
+Mar-06|SXSW and And Josh on Panel Pre-Show|Complete|events|@jonas
+Mar-06|Toward a new contract with infrastructure|Complete|deep thoughts|@clint
+Mar-13|ScaleIO Has Official Support in Kubernetes 1.6|complete|technical|@vlad
+Mar-13|FittedCloud with REX-Ray|complete|community/technical|@jonas
+Mar-27|Kubernetes 1.6 storage updates|Complete|technical|@steve
+Mar-27|CNCF KubeCon Berlin Pre-Show|Complete|events|@jonas
+Mar-27|Dell Tech CNCF Platinum Membership|Complete|deep thoughts|@josh
+Apr-03|CNCF KubeCon Berlin Wrap Up and Weave in {code} Success|Complete|deep thoughts|@steve
+Apr-10|One Vagrant that rules them all|Complete|technical|@kenny
+Apr-10|What is Cloud Native?|Complete|deep thoughts|@clint
+Apr-10|{code} at DockerCon and what to expect (include InfraKit)|Complete|events|@jonas
+Apr-24|What is Cloud Native Storage?|proposed|deep thoughts|@clint
 
 1Q17 Blog Posts
 ===
