@@ -88,6 +88,7 @@ Oct-23|--|--|--|--
 
 Top Tier Ideas
 
+Week|Title|Status|Category|Owner
 ---|---|---|---|---
 --|Instrumentation of Kubernetes|proposed|technical|@david
 --|REX-Ray is easiest way to build a Docker Managed Plugin|Proposed|technical|--
@@ -95,6 +96,8 @@ Top Tier Ideas
 --|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36) Date TBD|technical|proposed|@steve
 
 Supplemental Ideas
+
+Week|Title|Status|Category|Owner
 ---|---|---|---|---
 --|Minecraft server (new C++ version) running on k8s, using external volume|--|--
 --|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--
