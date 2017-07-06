@@ -75,11 +75,11 @@ Week|Title|Status|Category|Owner
 Jul-31|--|--|--|--
 Aug-07|--|--|--|--
 Aug-14|--|--|--|--
-Aug-21|--|--|--|--
+Aug-21|REX-Ray with VMware Driver Preview|proposed|--|--
 Aug-28|--|--|--|--
 Sept-04|--|--|--|--
 Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
-Sept-18|--|--|--|--
+Sept-18|REX-Ray's New Internal Architecture as libStorage is absorbed and storage drivers become plugins|proposed|technical|!help...
 Sept-25|--|--|--|--
 Oct-02|--|--|--|--
 Oct-09|--|--|--|--
