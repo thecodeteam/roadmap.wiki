@@ -94,6 +94,7 @@ Week|Title|Status|Category|Owner
 --|REX-Ray is easiest way to build a Docker Managed Plugin|proposed|technical|--
 --|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
 --|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36) Date TBD|proposed|technical|@steve
+--|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
 
 Supplemental Ideas
 
@@ -141,7 +142,6 @@ Jul-10|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set sh
 Jul-17|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
 Jul-24|Data Analytics Using Container Persistence Through SMACK|Active|technical|@mannyrodp
 Jul-xx|Who's Who in the Container Zoo|active|technical|@clint
-Jul-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
 
 18Q1 Feb-Apr 2017 Blog Posts
 ===
