@@ -91,28 +91,28 @@ Top Tier Ideas
 Week|Title|Status|Category|Owner
 ---|---|---|---|---
 --|Instrumentation of Kubernetes|proposed|technical|@david
---|REX-Ray is easiest way to build a Docker Managed Plugin|Proposed|technical|--
+--|REX-Ray is easiest way to build a Docker Managed Plugin|proposed|technical|--
 --|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
---|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36) Date TBD|technical|proposed|@steve
+--|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36) Date TBD|proposed|technical|@steve
 
 Supplemental Ideas
 
 Week|Title|Status|Category|Owner
 ---|---|---|---|---
---|Minecraft server (new C++ version) running on k8s, using external volume|--|--
---|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--
+--|Minecraft server (new C++ version) running on k8s, using external volume|--|--|--
+--|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--|--
 --|Digital Ocean Docker Plugin|--|--
---|Docker for Azure|Proposed|--|--
---|REX-Ray for Azure|Proposed|--|--
---|REX-Ray for S3 Fuse|Proposed|--|--
---|REX-Ray for OpenStack|Proposed|--|--
---|REX-Ray for Digital Ocean|Proposed|--|--
---|REX-Ray for OpenStack|Proposed|--|--
+--|Docker for Azure|--|--|--
+--|REX-Ray for Azure|--|--|--
+--|REX-Ray for S3 Fuse|--|--|--
+--|REX-Ray for OpenStack|--|--|--
+--|REX-Ray for Digital Ocean|--|--|--
+--|REX-Ray for OpenStack|--|--|--
 --|REX with multiple storage configurations|--|--|
---|Openshift and libStorage|Proposed|--|--
---|Joining lifecycle of app+container+hardware|Proposed|--|--
---|Vault secrets with REX-Ray|Proposed|--|--
---|How to Contribute|--|--
+--|Openshift and libStorage|--|--|--
+--|Joining lifecycle of app+container+hardware|--|--|--
+--|Vault secrets with REX-Ray|--|--|--
+--|How to Contribute|--|--|--
 
 18Q2 May-July 2017 Blog Posts
 ===
