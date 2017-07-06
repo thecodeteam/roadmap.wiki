@@ -72,10 +72,10 @@ InfraKit and RackHD|Unresourced by @team|[in-flight](https://github.com/codedell
 ===
 Week|Title|Status|Category|Owner
 ---|---|---|---|---
-Jul-31|--|--|--|--
-Aug-07|--|--|--|--
+Jul-31|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|proposed|technical|@vlad
+Aug-07|ScaleIO Updates in Kubernetes 1.8|technical|proposed|@kenny
 Aug-14|--|--|--|--
-Aug-21|REX-Ray with VMware Driver Preview|proposed|--|--
+Aug-21|REX-Ray with VMware Driver Preview [TBD]|proposed|--|--
 Aug-28|--|--|--|--
 Sept-04|--|--|--|--
 Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
@@ -85,14 +85,19 @@ Oct-02|--|--|--|--
 Oct-09|--|--|--|--
 Oct-16|--|--|--|--
 Oct-23|--|--|--|--
+
+Top Tier Ideas
+
+---|---|---|---|---
+--|Instrumentation of Kubernetes|proposed|technical|@david
 --|REX-Ray is easiest way to build a Docker Managed Plugin|Proposed|technical|--
 --|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
---|Bigger Picture CSI and what it means for storage/Reflections?|Active|deep thoughts|@josh
---|Who's Who in the Container Zoo|active|deep thoughts|@clint
---|Finally! An Open Solution to Solve for Persistent Storage|proposed|--|--
+--|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36) Date TBD|technical|proposed|@steve
+
+Supplemental Ideas
+---|---|---|---|---
 --|Minecraft server (new C++ version) running on k8s, using external volume|--|--
 --|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--
---|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|--|--
 --|Digital Ocean Docker Plugin|--|--
 --|Docker for Azure|Proposed|--|--
 --|REX-Ray for Azure|Proposed|--|--
