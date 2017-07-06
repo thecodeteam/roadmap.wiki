@@ -126,12 +126,12 @@ Jun-12|Docker for Private Clouds using InfraKit with RackHD|Complete|technical|@
 Jun-19|The {code} Community turns 2!|Complete|deep thoughts|@jonasrosland
 Jun-19|REX-Ray Filesystem Types and How to Map them|Complete|technical|@travis
 Jun-26|Container Storage Architectures: How does Kubernetes, Docker, and Mesos Compare?|Complete|technical|@kenny
-Jun-26|REX-Ray 0.9.2 Release and What's New|Active|technical|@kenny
-Jul-03|Data Analytics Using Container Persistence Through SMACK|Active|technical|@mannyrodp
+Jun-26|REX-Ray 0.9.2 Release and What's New|complete|technical|@kenny
+Jul-03|What's new with storage in K8s [1.7](https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen+milestone%3Av1.7&utf8=%E2%9C%93)?|complete|technical|@kenny
 Jul-10|We'll be at GopherCon, And We're Hiring!|proposed|events|@jonas and @vlad
 Jul-10|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@steve
 Jul-17|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
-Jul-24|K8s [1.7](https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen+milestone%3Av1.7&utf8=%E2%9C%93) - What's New with Storage (when info is available)|--|--
+Jul-24|Data Analytics Using Container Persistence Through SMACK|Active|technical|@mannyrodp
 Jul-xx|Who's Who in the Container Zoo|active|technical|@clint
 Jul-xx|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
 
