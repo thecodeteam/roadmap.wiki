@@ -73,6 +73,7 @@ InfraKit and RackHD|Unresourced by @team|[in-flight](https://github.com/codedell
 Week|Title|Status|Category|Owner
 ---|---|---|---|---
 Jul-31|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|proposed|technical|@vlad
+Jul-31|ZenHub|proposed|technical|@travis
 Aug-07|ScaleIO Updates in Kubernetes 1.8|technical|proposed|@kenny
 Aug-14|--|--|--|--
 Aug-21|REX-Ray with VMware Driver Preview [TBD]|proposed|--|--
