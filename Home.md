@@ -121,7 +121,7 @@ Week|Title|Status|Category|Owner
 ---|---|---|---|---
 May-01|REX-Ray 0.9 features and cool stuff, and in the Docker Store|Complete|technical|@kenny
 May-01|Pre-DEW: Where to find {code}, session info|Complete|deep thoughts|@amanda
-May-08|DEW Blog 01: DevHighFive Project Pravega|Active|Complete|@Matt & @amanda
+May-08|DEW Blog 01: DevHighFive Project Pravega|Complete|Technical|@Matt & @amanda
 May-08|DEW Blog 02: Deep Dive into Security with REX-Ray|Complete|technical|@Travis
 May-08|DEW Blog 03: Enterprise Container Adoption Puts Pressure on Storage|Complete|@kenny
 May-08|DEW Blog 04: NEW Reference Architecture|Complete|Technical|@mesosphere & @amanda
@@ -136,8 +136,8 @@ Jun-19|The {code} Community turns 2!|Complete|deep thoughts|@jonasrosland
 Jun-19|REX-Ray Filesystem Types and How to Map them|Complete|technical|@travis
 Jun-26|Container Storage Architectures: How does Kubernetes, Docker, and Mesos Compare?|Complete|technical|@kenny
 Jun-26|REX-Ray 0.9.2 Release and What's New|complete|technical|@kenny
-Jul-03|What's new with storage in K8s [1.7](https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen+milestone%3Av1.7&utf8=%E2%9C%93)?|complete|technical|@kenny
 Jul-03|We'll be at GopherCon, And We're Hiring!|complete|events|@jonas and @vlad
+Jul-10|What's new with storage in K8s [1.7](https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen+milestone%3Av1.7&utf8=%E2%9C%93)?|complete|technical|@kenny
 Jul-10|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@steve
 Jul-17|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
 Jul-24|Data Analytics Using Container Persistence Through SMACK|Active|technical|@mannyrodp
