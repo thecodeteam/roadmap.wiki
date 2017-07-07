@@ -141,7 +141,7 @@ Jul-03|We'll be at GopherCon, And We're Hiring!|complete|events|@jonas and @vlad
 Jul-10|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@steve
 Jul-17|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
 Jul-24|Data Analytics Using Container Persistence Through SMACK|Active|technical|@mannyrodp
-Jul-xx|Who's Who in the Container Zoo|active|technical|@clint
+Jul-24|Who's Who in the Container Zoo|active|technical|@clint
 
 18Q1 Feb-Apr 2017 Blog Posts
 ===
