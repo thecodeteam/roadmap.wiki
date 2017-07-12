@@ -74,11 +74,11 @@ Week|Title|Status|Category|Owner
 ---|---|---|---|---
 Jul-31|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|proposed|technical|@vlad
 Jul-31|ZenHub|proposed|technical|@travis
-Aug-07|ScaleIO Updates in Kubernetes 1.8|technical|proposed|@kenny
+Aug-07|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@kenny
 Aug-14|--|--|--|--
 Aug-21|REX-Ray with VMware Driver Preview [TBD]|proposed|--|--
 Aug-28|--|--|--|--
-Sept-04|--|--|--|--
+Sept-04||CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
 Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
 Sept-18|REX-Ray's New Internal Architecture as libStorage is absorbed and storage drivers become plugins|proposed|technical|!help...
 Sept-25|--|--|--|--
@@ -91,11 +91,14 @@ Top Tier Ideas
 
 Week|Title|Status|Category|Owner
 ---|---|---|---|---
+--|CSI? What are the fundamental technologies in CSI
+--|ScaleIO Updates in Kubernetes 1.8 (not till December)|technical|proposed|@kenny
 --|Instrumentation of Kubernetes|proposed|technical|@david
 --|REX-Ray is easiest way to build a Docker Managed Plugin|proposed|technical|--
 --|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
 --|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36) Date TBD|proposed|technical|@steve
 --|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
+
 
 Supplemental Ideas
 
@@ -138,10 +141,9 @@ Jun-19|REX-Ray Filesystem Types and How to Map them|Complete|technical|@travis
 Jun-26|Container Storage Architectures: How does Kubernetes, Docker, and Mesos Compare?|Complete|technical|@kenny
 Jun-26|REX-Ray 0.9.2 Release and What's New|complete|technical|@kenny
 Jul-03|We'll be at GopherCon, And We're Hiring!|complete|events|@jonas and @vlad
-Jul-10|What's new with storage in K8s [1.7](https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen+milestone%3Av1.7&utf8=%E2%9C%93)?|active|technical|@kenny
-Jul-10|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@steve
-Jul-17|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
-Jul-24|Data Analytics Using Container Persistence Through SMACK|Active|technical|@mannyrodp
+Jul-10|What's new with storage in K8s [1.7](https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen+milestone%3Av1.7&utf8=%E2%9C%93)?|active|technical|@kenny and @steve
+Jul-17|Data Analytics Using Container Persistence Through SMACK|Active|technical|@mannyrodp
+Jul-24|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
 Jul-24|Who's Who in the Container Zoo|active|technical|@clint
 
 18Q1 Feb-Apr 2017 Blog Posts
