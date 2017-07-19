@@ -77,7 +77,7 @@ Jul-31|ZenHub|proposed|technical|@travis
 Aug-07|--|--|--|--
 Aug-14|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@kenny
 Aug-21|REX-Ray with VMware Driver Preview [TBD for VMworld]|proposed|--|--
-Aug-28||CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
+Aug-28|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
 Sept-04|--|--|--|--
 Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
 Sept-18|REX-Ray's New Internal Architecture as libStorage is absorbed and storage drivers become plugins|proposed|technical|!help...
