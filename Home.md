@@ -77,6 +77,7 @@ Jul-10|What's new with storage in K8s [1.7](https://github.com/kubernetes/kubern
 Jul-17|Data Analytics Using Container Persistence Through SMACK|Complete|technical|@mannyrodp
 Jul-24|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
 Jul-24|Who's Who in the Container Zoo|active|deep thoughts|@clint
+Jul-24|Going (cloud) Native|active|Direct2Dell|@josh
 Jul-31|An Introduction to the ZOP Stack and Kubernetes Instrumentation|proposed|technical|@david
 Aug-07|Adding Persistent Storage to Prometheus and the ZOP Stack|proposed|technical|@david
 Aug-14|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@kenny
@@ -88,6 +89,7 @@ Sept-04|Kubernetes and ScaleIO Updates in 1.7 and 1.8|proposed|technical|@vlad
 Sept-04|Where to find us at Software Circus|committed|event|@april
 Sept-04|Where to find us at OS Summit and MesosCon NA|committed|event|@april
 Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
+Sept-11|Open Source & Virtual Reality|active|Direct2Dell|@josh
 Sept-18|What we learned OS Community Leaders |committed|deep thoughts|@jonas
 Sept-25|OpenTracing for Storage Operations in Kubernetes|proposed|technical|@david
 
