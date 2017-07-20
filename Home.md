@@ -68,10 +68,15 @@ Integrate persistence into apps|Unresourced|||Redis, Cassandra
 Roadie gear|Unresourced|||Show demo with hardware
 InfraKit and RackHD|Unresourced by @team|[in-flight](https://github.com/codedellemc/infrakit.rackhd)|Aaron Spiegel|Deploy bare metal with Docker
 
-18Q3 Aug-Oct 2017 Blog Posts
+CY17Q3 Blog Posts
 ===
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
+Jul-03|We'll be at GopherCon, And We're Hiring!|complete|events|@jonas and @vlad
+Jul-10|What's new with storage in K8s [1.7](https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen+milestone%3Av1.7&utf8=%E2%9C%93)?|Complete|technical|@kenny and @steve
+Jul-17|Data Analytics Using Container Persistence Through SMACK|Complete|technical|@mannyrodp
+Jul-24|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
+Jul-24|Who's Who in the Container Zoo|active|deep thoughts|@clint
 Jul-31|An Introduction to the ZOP Stack and Kubernetes Instrumentation|proposed|technical|@david
 Aug-07|Adding Persistent Storage to Prometheus and the ZOP Stack|proposed|technical|@david
 Aug-14|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@kenny
@@ -82,10 +87,6 @@ Sept-04|Kubernetes and ScaleIO Updates in 1.7 and 1.8|proposed|technical|@vlad
 Sept-11|REX-Ray 0.10 Release. |committed|technical|@kenny
 Sept-18|--|--|--|--
 Sept-25|OpenTracing for Storage Operations in Kubernetes|proposed|technical|@david
-Oct-02|--|--|--|--
-Oct-09|CSI Instrumentation using OpenTracing|proposed|technical|@david
-Oct-16|--|--|--|--
-Oct-23|--|--|--|--
 
 Top Tier Ideas
 
@@ -121,7 +122,16 @@ Release Week|Title|Status|Category|Owner
 --|Vault secrets with REX-Ray|--|--|--
 --|How to Contribute|--|--|--
 
-18Q2 May-July 2017 Blog Posts
+CY17Q3 Blog Posts
+===
+Release Week|Title|Status|Category|Owner
+---|---|---|---|---
+Oct-02|--|--|--|--
+Oct-09|CSI Instrumentation using OpenTracing|proposed|technical|@david
+Oct-16|--|--|--|--
+Oct-23|--|--|--|--
+
+FY18Q2 May-July 2017 Blog Posts
 ===
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
@@ -148,7 +158,7 @@ Jul-17|Data Analytics Using Container Persistence Through SMACK|Complete|technic
 Jul-24|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
 Jul-24|Who's Who in the Container Zoo|active|deep thoughts|@clint
 
-18Q1 Feb-Apr 2017 Blog Posts
+FY18Q1 Feb-Apr 2017 Blog Posts
 ===
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
