@@ -82,12 +82,13 @@ Aug-07|Adding Persistent Storage to Prometheus and the ZOP Stack|proposed|techni
 Aug-14|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@kenny
 Aug-21|REX-Ray with VMware Driver Preview [TBD for VMworld if we have it]|proposed|This or ZenHub for the week|--
 Aug-21|How ZenHub Got Us Out of GitHub Issue Hell|proposed|technical|@travis
+Aug-21|Do you have what it takes to be a {code} Catalyst?|committed|technical|@jonas
 Aug-28|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
 Sept-04|Kubernetes and ScaleIO Updates in 1.7 and 1.8|proposed|technical|@vlad
 Sept-04|Where to find us at Software Circus|committed|event|@april
 Sept-04|Where to find us at OS Summit and MesosCon NA|committed|event|@april
-Sept-11|REX-Ray 0.10 Release. |committed|technical|@kenny
-Sept-18|--|--|--|--
+Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
+Sept-18|What we learned OS Community Leaders |committed|deep thoughts|@jonas
 Sept-25|OpenTracing for Storage Operations in Kubernetes|proposed|technical|@david
 
 Top Tier Ideas
