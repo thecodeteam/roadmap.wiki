@@ -70,26 +70,26 @@ InfraKit and RackHD|Unresourced by @team|[in-flight](https://github.com/codedell
 
 18Q3 Aug-Oct 2017 Blog Posts
 ===
-Week|Title|Status|Category|Owner
+Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
-Jul-31|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|proposed|technical|@vlad
-Jul-31|ZenHub|proposed|technical|@travis
-Aug-07|--|--|--|--
+Jul-31|An Introduction to the ZOP Stack and Kubernetes Instrumentation|proposed|technical|@david
+Aug-07|Adding Persistent Storage to Prometheus and the ZOP Stack|proposed|technical|@david
 Aug-14|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@kenny
-Aug-21|REX-Ray with VMware Driver Preview [TBD for VMworld]|proposed|--|--
+Aug-21|REX-Ray with VMware Driver Preview [TBD for VMworld if we have it]|proposed|This or ZenHub for the week|--
+Aug-21|How ZenHub Got Us Out of GitHub Issue Hell|proposed|technical|@travis
 Aug-28|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
-Sept-04|--|--|--|--
+Sept-04|Kuberentes and ScaleIO Updates in 1.7 and 1.8|proposed|technical|@vlad or @kenny
 Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
 Sept-18|REX-Ray's New Internal Architecture as libStorage is absorbed and storage drivers become plugins|proposed|technical|!help...
-Sept-25|--|--|--|--
+Sept-25|OpenTracing for Storage Operations in Kubernetes|proposed|technical|@david
 Oct-02|--|--|--|--
-Oct-09|--|--|--|--
+Oct-09|CSI Instrumentation using OpenTracing|proposed|technical|@david
 Oct-16|--|--|--|--
 Oct-23|--|--|--|--
 
 Top Tier Ideas
 
-Week|Title|Status|Category|Owner
+Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
 --|CSI? What are the fundamental technologies in CSI
 --|ScaleIO Updates in Kubernetes 1.8 (not till December)|technical|proposed|@kenny
@@ -98,11 +98,13 @@ Week|Title|Status|Category|Owner
 --|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
 --|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36) Date TBD|proposed|technical|@steve
 --|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
+--|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|proposed|technical|@vlad
+--|ZenHub|proposed|technical|@travis
 
 
 Supplemental Ideas
 
-Week|Title|Status|Category|Owner
+Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
 --|Minecraft server (new C++ version) running on k8s, using external volume|--|--|--
 --|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--|--
@@ -121,7 +123,7 @@ Week|Title|Status|Category|Owner
 
 18Q2 May-July 2017 Blog Posts
 ===
-Week|Title|Status|Category|Owner
+Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
 May-01|REX-Ray 0.9 features and cool stuff, and in the Docker Store|Complete|technical|@kenny
 May-01|Pre-DEW: Where to find {code}, session info|Complete|deep thoughts|@amanda
@@ -148,7 +150,7 @@ Jul-24|Who's Who in the Container Zoo|active|technical|@clint
 
 18Q1 Feb-Apr 2017 Blog Posts
 ===
-Week|Title|Status|Category|Owner
+Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
 Feb-02|Docker 1.13 Plugin's What's New|Complete|technical|@kenny
 Feb-06|DevOps & Laundry|Complete|deep thoughts|@josh
@@ -173,7 +175,7 @@ Apr-24|What is Cloud Native Storage?|proposed|deep thoughts|@clint
 
 1Q17 Blog Posts
 ===
-Week|Title|Status|Owner
+Release Week|Title|Status|Owner
 ---|---|---|---
 Jan-02|2017 Predictions|Complete|@josh
 Jan-02|CHQ migration|Complete|@cantbewong
