@@ -122,7 +122,7 @@ Release Week|Title|Status|Category|Owner
 --|Vault secrets with REX-Ray|--|--|--
 --|How to Contribute|--|--|--
 
-CY17Q3 Blog Posts
+CY17Q4 Blog Posts
 ===
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
