@@ -78,7 +78,7 @@ Aug-14|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set sh
 Aug-21|REX-Ray with VMware Driver Preview [TBD for VMworld if we have it]|proposed|This or ZenHub for the week|--
 Aug-21|How ZenHub Got Us Out of GitHub Issue Hell|proposed|technical|@travis
 Aug-28|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
-Sept-04|Kubernetes and ScaleIO Updates in 1.7 and 1.8|proposed|technical|@vlad or @kenny
+Sept-04|Kubernetes and ScaleIO Updates in 1.7 and 1.8|proposed|technical|@vlad
 Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
 Sept-18|REX-Ray's New Internal Architecture as libStorage is absorbed and storage drivers become plugins|proposed|technical|!help...
 Sept-25|OpenTracing for Storage Operations in Kubernetes|proposed|technical|@david
