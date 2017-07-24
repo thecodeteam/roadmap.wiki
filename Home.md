@@ -92,6 +92,7 @@ Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
 Sept-11|Open Source & Virtual Reality|active|Direct2Dell|@josh
 Sept-18|What we learned OS Community Leaders |committed|deep thoughts|@jonas
 Sept-25|OpenTracing for Storage Operations in Kubernetes|proposed|technical|@david
+Sept-25|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|technical|@steve
 
 Top Tier Ideas
 
@@ -103,7 +104,6 @@ Release Week|Title|Status|Category|Owner
 --|REX-Ray is easiest way to build a Docker Managed Plugin|proposed|technical|--
 --|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
 --|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36) Date TBD|proposed|technical|@steve
---|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|--|@steve
 --|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|proposed|technical|@vlad
 --|ZenHub|proposed|technical|@travis
 
