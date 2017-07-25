@@ -75,10 +75,10 @@ Release Week|Title|Status|Category|Owner
 Jul-03|We'll be at GopherCon, And We're Hiring!|complete|events|@jonas and @vlad
 Jul-10|What's new with storage in K8s [1.7](https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen+milestone%3Av1.7&utf8=%E2%9C%93)?|Complete|technical|@kenny and @steve
 Jul-17|Data Analytics Using Container Persistence Through SMACK|Complete|technical|@mannyrodp
-Jul-24|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
+Jul-24|An Introduction to the ZOP Stack and Kubernetes Instrumentation|proposed|technical|@david
 Jul-24|Who's Who in the Container Zoo|active|deep thoughts|@clint
-Jul-24|Going (cloud) Native|active|Direct2Dell|@josh
-Jul-31|An Introduction to the ZOP Stack and Kubernetes Instrumentation|proposed|technical|@david
+Jul-31|Going (cloud) Native|active|Direct2Dell|@josh
+Jul-31|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
 Aug-07|Adding Persistent Storage to Prometheus and the ZOP Stack|proposed|technical|@david
 Aug-14|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@kenny
 Aug-21|REX-Ray with VMware Driver Preview [TBD for VMworld if we have it]|proposed|This or ZenHub for the week|--
