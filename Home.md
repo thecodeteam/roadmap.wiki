@@ -75,7 +75,7 @@ Release Week|Title|Status|Category|Owner
 Jul-03|We'll be at GopherCon, And We're Hiring!|complete|events|@jonas and @vlad
 Jul-10|What's new with storage in K8s [1.7](https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen+milestone%3Av1.7&utf8=%E2%9C%93)?|Complete|technical|@kenny and @steve
 Jul-17|Data Analytics Using Container Persistence Through SMACK|Complete|technical|@mannyrodp
-Jul-24|An Introduction to the ZOP Stack and Kubernetes Instrumentation|proposed|technical|@david
+Jul-24|An Introduction to the ZOP Stack and Kubernetes Instrumentation|Complete|technical|@david
 Jul-24|Who's Who in the Container Zoo|active|deep thoughts|@clint
 Jul-31|Going (cloud) Native|active|Direct2Dell|@josh
 Jul-31|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
