@@ -133,7 +133,7 @@ Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
 Oct-02|--|--|--|--
 Oct-09|CSI Instrumentation using OpenTracing|proposed|technical|@david
-Oct-16|--|--|--|--
+Oct-16|Kubernetes + ScaleIO + Cassandra Speeds and Feeds Post|proposed|technical|@chrisd
 Oct-23|--|--|--|--
 
 FY18Q2 May-July 2017 Blog Posts
