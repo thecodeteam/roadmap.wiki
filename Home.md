@@ -76,7 +76,7 @@ Jul-03|We'll be at GopherCon, And We're Hiring!|complete|events|@jonas and @vlad
 Jul-10|What's new with storage in K8s [1.7](https://github.com/kubernetes/kubernetes/issues?page=1&q=is%3Aissue+is%3Aopen+milestone%3Av1.7&utf8=%E2%9C%93)?|Complete|technical|@kenny and @steve
 Jul-17|Data Analytics Using Container Persistence Through SMACK|Complete|technical|@mannyrodp
 Jul-24|An Introduction to the ZOP Stack and Kubernetes Instrumentation|Complete|technical|@david
-Jul-24|Who's Who in the Container Zoo|active|deep thoughts|@clint
+Jul-31|Boxing Up Containers: Where They Fit in Your Cloud Native Strategy|Complete|deep thoughts|@clint
 Jul-31|Going (cloud) Native|active|Direct2Dell|@josh
 Jul-31|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
 Aug-07|Adding Persistent Storage to Prometheus and the ZOP Stack|proposed|technical|@david
@@ -86,24 +86,21 @@ Aug-21|How ZenHub Got Us Out of GitHub Issue Hell|proposed|technical|@travis
 Aug-28|Do you have what it takes to be a {code} Catalyst?|committed|technical|@jonas
 Aug-28|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
 Aug-28|Where to find us at Software Circus|committed|event|@april
-Sept-04|Kubernetes and ScaleIO Updates in 1.7 and 1.8|proposed|technical|@vlad
 Sept-04|Where to find us at OS Summit and MesosCon NA|committed|event|@april
+Sept-04|--|--|technical|--
 Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
 Sept-11|Open Source & Virtual Reality|active|Direct2Dell|@josh
 Sept-18|What we learned OS Community Leaders |committed|deep thoughts|@jonas
-Sept-25|OpenTracing for Storage Operations in Kubernetes|proposed|technical|@david
-Sept-25|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|technical|@steve
+Sept-25|What's new with Kubernetes and ScaleIO in 1.7.X and 1.8|proposed|technical|@vlad
+Sept-25|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36)|proposed|technical|@kenny
+Sept-25|DC/OS 1.10, incl RR 0.9 upgrades [TBD on Date]|Proposed|technical|@steve
 
 Top Tier Ideas
 
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
---|CSI? What are the fundamental technologies in CSI
---|ScaleIO Updates in Kubernetes 1.8 (not till December)|technical|proposed|@kenny
---|Instrumentation of Kubernetes|proposed|technical|@david
 --|REX-Ray is easiest way to build a Docker Managed Plugin|proposed|technical|--
 --|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
---|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36) Date TBD|proposed|technical|@steve
 --|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|proposed|technical|@vlad
 --|ZenHub|proposed|technical|@travis
 
@@ -131,7 +128,7 @@ CY17Q4 Blog Posts
 ===
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
-Oct-02|--|--|--|--
+Oct-02|OpenTracing for Storage Operations in Kubernetes|proposed|technical|@david
 Oct-09|CSI Instrumentation using OpenTracing|proposed|technical|@david
 Oct-16|Kubernetes + ScaleIO + Cassandra Speeds and Feeds Post|proposed|technical|@chrisd
 Oct-23|--|--|--|--
