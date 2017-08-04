@@ -77,10 +77,11 @@ Jul-10|What's new with storage in K8s [1.7](https://github.com/kubernetes/kubern
 Jul-17|Data Analytics Using Container Persistence Through SMACK|Complete|technical|@mannyrodp
 Jul-24|An Introduction to the ZOP Stack and Kubernetes Instrumentation|Complete|technical|@david
 Jul-31|Boxing Up Containers: Where They Fit in Your Cloud Native Strategy|Complete|deep thoughts|@clint
-Jul-31|Going (cloud) Native|active|Direct2Dell|@josh
-Jul-31|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
+Jul-31|Cassandra in Containers at Large Scale|Complete|technical|@chrisd
 Aug-07|Adding Persistent Storage to Prometheus and the ZOP Stack|proposed|technical|@david
 Aug-14|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@kenny
+Aug-14|Going (cloud) Native|active|Direct2Dell|@josh
+Aug-14|What is CSI? Why should I care?|active|deep thoughts|@josh
 Aug-21|REX-Ray with VMware Driver Preview [TBD for VMworld if we have it]|proposed|This or ZenHub for the week|--
 Aug-21|How ZenHub Got Us Out of GitHub Issue Hell|proposed|technical|@travis
 Aug-28|Do you have what it takes to be a {code} Catalyst?|committed|technical|@jonas
