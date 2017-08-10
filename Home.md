@@ -1,59 +1,6 @@
-Industry Trends
+2017+ Engineering Roadmap
 ===
-1. Container to Application Platform progression
-  1. Runtime opportunities expand beyond containers
-  2. Applications have the value
-  3. Enterprise concerns for all workloads, scale, scheduling, HA, clustering, security, protection, and monitoring
-  4. Pure-play application platforms
-  5. Postponing of standardization
-  6. Application stores
-2. Persistent storage for applications and containers
-  1. Additional use cases are possible with containers
-  2. Applications can be storage-aware
-  3. Storage as 1st class resource
-  4. Storage sprawl for application platforms
-  5. Native storage platform support
-3. Simplify operating micro-services, applications, and containers as a service
-  1. Two layer application scheduling from all
-  2. Multiple micro-services managed as a service or application
-  3. Distributed persistent applications managed like micro-services
-  4. Storage platforms as scale-out persistent applications
-4. Platform self-actualization of resources
-  1. Bare metal provisioning for application platforms
-  2. Container images replace configuration management importance
-5. DevOps and Open Source
-  1. Enterprises embrace developer oriented approaches to operations unlocking containers, open source software, and automation benefits
-
-Goals
-===
-1. Make Dell EMC relevant to the DevOps persona
-  1. Focus on open source tools and integration to EMCII
-  2. Ensure product roadmaps inclusive of projects and open source tools
-2. Enable solutions for private cloud deployments of container and application platforms
-  1. Embed persistence features with application management
-  2. Ensure storage does not play role in decision between application platforms
-  3. Enable application platforms to deploy their own physical infrastructure
-3. Simplify the management of SDS
-  1. Enable Dell EMC storage platforms to be managed as distributed applications
-
-Messaging
-===
-1. A modern data center uses resources efficiently
-  1. DevOps and Open Source
-  2. Software-based and Software-defined
-2. Integration and standard interfaces win over abstraction
-3. Applications get closer to infrastructure
-4. Persistent applications thrive in cloud native
-
-
-Tracked Marketing Events
-===
-Critical dates to consider for exposing features and functionality of projects.
-- 4Q16 US - Dell World
-- 1Q17 US - Open Source Leadership Summit, Scale 15x, SXSW, Cloud Native Con + KubeCon EMEA
-- 2Q17 US - DockerCon, Dell EMC World, Founders Forum London
-- 3Q17 US - Open Source Summit, MesosCon
-- 4Q17 US - Founders Forum NYC, Cloud Native Con + KubeCon US
+Review the [ZenHub](https://zenhub.io) roadmap repo [here](https://github.com/codedellemc/roadmap#boards?repos=41171115). Make sure you have ZenHub plugin installed.
 
 Feb-Apr 2017 OSS Project Roadmap
 ===
