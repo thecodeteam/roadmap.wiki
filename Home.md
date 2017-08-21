@@ -29,7 +29,6 @@ Aug-07|Adding Persistent Storage to Prometheus and the ZOP Stack|proposed|techni
 Aug-14|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@kenny
 Aug-14|Going (cloud) Native|active|Direct2Dell|@josh
 Aug-14|What is CSI? Why should I care?|active|deep thoughts|@josh
-Aug-21|REX-Ray with VMware Driver Preview [TBD for VMworld if we have it]|proposed|This or ZenHub for the week|--
 Aug-21|How ZenHub Got Us Out of GitHub Issue Hell|proposed|technical|@travis
 Aug-28|Do you have what it takes to be a {code} Catalyst?|committed|technical|@jonas
 Aug-28|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
