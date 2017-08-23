@@ -34,7 +34,7 @@ Aug-28|Do you have what it takes to be a {code} Catalyst?|committed|technical|@j
 Aug-28|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
 Aug-28|Where to find us at Software Circus|committed|event|@april
 Sept-04|Where to find us at OS Summit and MesosCon NA|committed|event|@april
-Sept-04|--|--|technical|--
+Sept-04|gRPC something cool|proposed|technical|@vlad
 Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
 Sept-11|Open Source & Virtual Reality|active|Direct2Dell|@josh
 Sept-11|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|technical|@steve
