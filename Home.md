@@ -26,10 +26,10 @@ Jul-24|An Introduction to the ZOP Stack and Kubernetes Instrumentation|Complete|
 Jul-31|Boxing Up Containers: Where They Fit in Your Cloud Native Strategy|Complete|deep thoughts|@clint
 Jul-31|Cassandra in Containers at Large Scale|Complete|technical|@chrisd
 Aug-07|Adding Persistent Storage to Prometheus and the ZOP Stack|proposed|technical|@david
-Aug-14|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|Committed|technical|@kenny
-Aug-14|Going (cloud) Native|active|Direct2Dell|@josh
-Aug-14|What is CSI? Why should I care?|active|deep thoughts|@josh
-Aug-21|How ZenHub Got Us Out of GitHub Issue Hell|proposed|technical|@travis
+Aug-14|Stateful Sets and Persistent Volumes in Kubernetes(101 on Stateful Set showing a Postgres DB using external storage)|complete|technical|@kenny
+Aug-14|Going (cloud) Native|complete|Direct2Dell|@josh
+Aug-14|What is CSI? Why should I care?|complete|deep thoughts|@josh
+Aug-21|How ZenHub Got Us Out of GitHub Issue Hell|complete|technical|@travis
 Aug-28|Do you have what it takes to be a {code} Catalyst?|committed|technical|@jonas
 Aug-28|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
 Aug-28|Where to find us at Software Circus|committed|event|@april
