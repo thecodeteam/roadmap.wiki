@@ -34,11 +34,11 @@ Aug-28|Do you have what it takes to be a {code} Catalyst?|complete|community|@jo
 Aug-28|A Kubernetes Focused Approach for ScaleIO Metrics|complete|technical|@david
 Sept-04|Where to find us at OS Summit and MesosCon NA|committed|event|@april
 Sept-04|gRPC something cool|proposed|technical|@vlad
-Sept-04|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
 Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
 Sept-11|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|technical|@steve
 Sept-18|What we learned OS Community Leaders |committed|deep thoughts|@jonas
 Sept-18|Open Source & Virtual Reality|active|Direct2Dell|@josh
+Sept-18|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
 Sept-25|What's new with Kubernetes and ScaleIO in 1.7.X and 1.8|proposed|technical|@vlad
 Sept-25|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36)|proposed|technical|@kenny
 
