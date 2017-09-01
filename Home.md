@@ -32,7 +32,6 @@ Aug-14|What is CSI? Why should I care?|complete|deep thoughts|@josh
 Aug-21|How ZenHub Got Us Out of GitHub Issue Hell|complete|technical|@travis
 Aug-28|Do you have what it takes to be a {code} Catalyst?|complete|community|@jonas
 Aug-28|A Kubernetes Focused Approach for ScaleIO Metrics|complete|technical|@david
-Aug-28|Where to find us at Software Circus|committed|event|@april
 Sept-04|Where to find us at OS Summit and MesosCon NA|committed|event|@april
 Sept-04|gRPC something cool|proposed|technical|@vlad
 Sept-04|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
