@@ -33,8 +33,8 @@ Aug-21|How ZenHub Got Us Out of GitHub Issue Hell|complete|technical|@travis
 Aug-28|Do you have what it takes to be a {code} Catalyst?|complete|community|@jonas
 Aug-28|A Kubernetes Focused Approach for ScaleIO Metrics|complete|technical|@david
 Sept-04|Where to find us at OS Summit and MesosCon NA|committed|event|@april
-Sept-04|gRPC something cool|proposed|technical|@vlad
-Sept-11|REX-Ray 0.10 Release|committed|technical|@kenny
+Sept-04|gRPC something cool|in-progress|technical|@vlad
+Sept-11|REX-Ray 0.10 Release|in-progress|technical|@kenny
 Sept-11|DC/OS 1.10, incl RR 0.9 upgrades|Proposed|technical|@steve
 Sept-18|What we learned OS Community Leaders |committed|deep thoughts|@jonas
 Sept-18|Open Source & Virtual Reality|active|Direct2Dell|@josh
