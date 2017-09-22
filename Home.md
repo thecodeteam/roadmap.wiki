@@ -40,7 +40,6 @@ Sept-18|What we learned OS Community Leaders |committed|deep thoughts|@jonas
 Sept-18|What is CSI? Why should I care?|complete|deep thoughts|@josh
 Sept-25|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36) and ScaleIO|active|technical|@kenny
 
-Oct-9|Open Source & Virtual Reality|active|Direct2Dell|@josh
 
 Top Tier Ideas
 
@@ -78,6 +77,7 @@ Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
 Oct-02|OpenTracing for Storage Operations in Kubernetes|proposed|technical|@david
 Oct-09|CSI Instrumentation using OpenTracing|proposed|technical|@david
+Oct-09|Open Source & Virtual Reality|active|Direct2Dell|@josh
 Oct-16|Kubernetes + ScaleIO + Cassandra Speeds and Feeds Post|proposed|technical|@chrisd
 Oct-23|--|--|--|--
 
