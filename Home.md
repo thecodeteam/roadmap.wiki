@@ -36,13 +36,14 @@ Dec-25|--|--|--|--
 
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
---|REX-Ray is easiest way to build a Docker Managed Plugin|proposed|technical|--
---|Using CSI Drivers with Kubernetes (through RR)|proposed|technical|@kenny
---|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|proposed|technical|@vlad
---|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
+--|OpenShift with ScaleIO|--|--|--
+--|Using CSI Drivers with Kubernetes (through RR)|--|technical|--
+--|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|--|technical|--
+--|CSI? What are the fundamental technologies in CSI|--|technical|@kenny
 --|Minecraft server (new C++ version) running on k8s, using external volume|--|--|--
 --|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--|--
 --|Digital Ocean Docker Plugin|--|--
+--|REX-Ray is easiest way to build a Docker Managed Plugin|proposed|technical|--
 --|Docker for Azure|--|--|--
 --|REX-Ray for Azure|--|--|--
 --|REX-Ray for S3 Fuse|--|--|--
