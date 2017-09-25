@@ -15,6 +15,46 @@ Integrate persistence into apps|Unresourced|||Redis, Cassandra
 Roadie gear|Unresourced|||Show demo with hardware
 InfraKit and RackHD|Unresourced by @team|[in-flight](https://github.com/codedellemc/infrakit.rackhd)|Aaron Spiegel|Deploy bare metal with Docker
 
+CY17Q4 Blog Posts
+===
+Release Week|Title|Status|Category|Owner
+---|---|---|---|---
+Oct-02|OpenTracing for Storage Operations in Kubernetes|proposed|technical|@david
+Oct-09|CSI Instrumentation using OpenTracing|proposed|technical|@david
+Oct-09|Open Source & Virtual Reality|active|Direct2Dell|@josh
+Oct-16|Kubernetes + ScaleIO + Cassandra Speeds and Feeds Post|proposed|technical|@chrisd
+Oct-23|--|--|--|--
+Oct-30|--|--|--|--
+Nov-06|--|--|--|--
+Nov-13|--|--|--|--
+Nov-20|--|--|--|--
+Nov-27|--|--|--|--
+Dec-04|--|--|--|--
+Dec-11|--|--|--|--
+Dec-18|--|--|--|--
+Dec-25|--|--|--|--
+
+Release Week|Title|Status|Category|Owner
+---|---|---|---|---
+--|REX-Ray is easiest way to build a Docker Managed Plugin|proposed|technical|--
+--|Using CSI Drivers with Kubernetes (through RR)|proposed|technical|@kenny
+--|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|proposed|technical|@vlad
+--|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
+--|Minecraft server (new C++ version) running on k8s, using external volume|--|--|--
+--|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--|--
+--|Digital Ocean Docker Plugin|--|--
+--|Docker for Azure|--|--|--
+--|REX-Ray for Azure|--|--|--
+--|REX-Ray for S3 Fuse|--|--|--
+--|REX-Ray for OpenStack|--|--|--
+--|REX-Ray for Digital Ocean|--|--|--
+--|REX-Ray for OpenStack|--|--|--
+--|REX with multiple storage configurations|--|--|
+--|Openshift and libStorage|--|--|--
+--|Joining lifecycle of app+container+hardware|--|--|--
+--|Vault secrets with REX-Ray|--|--|--
+--|How to Contribute|--|--|--
+
 CY17Q3 Blog Posts
 ===
 Release Week|Title|Status|Category|Owner
@@ -39,47 +79,6 @@ Sept-11|DC/OS 1.10, incl RR 0.9 upgrades|complete|technical|@steve
 Sept-18|What we learned OS Community Leaders |committed|deep thoughts|@jonas
 Sept-18|What is CSI? Why should I care?|complete|deep thoughts|@josh
 Sept-25|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36) and ScaleIO|active|technical|@kenny
-
-
-Top Tier Ideas
-
-Release Week|Title|Status|Category|Owner
----|---|---|---|---
---|REX-Ray is easiest way to build a Docker Managed Plugin|proposed|technical|--
---|Using the REX-Ray VMware Driver with Kubernetes|proposed|technical|@kenny
---|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|proposed|technical|@vlad
---|ZenHub|proposed|technical|@travis
---|CSI? What are the fundamental technologies in CSI|proposed|technical|@kenny
-
-
-Supplemental Ideas
-
-Release Week|Title|Status|Category|Owner
----|---|---|---|---
---|Minecraft server (new C++ version) running on k8s, using external volume|--|--|--
---|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--|--
---|Digital Ocean Docker Plugin|--|--
---|Docker for Azure|--|--|--
---|REX-Ray for Azure|--|--|--
---|REX-Ray for S3 Fuse|--|--|--
---|REX-Ray for OpenStack|--|--|--
---|REX-Ray for Digital Ocean|--|--|--
---|REX-Ray for OpenStack|--|--|--
---|REX with multiple storage configurations|--|--|
---|Openshift and libStorage|--|--|--
---|Joining lifecycle of app+container+hardware|--|--|--
---|Vault secrets with REX-Ray|--|--|--
---|How to Contribute|--|--|--
-
-CY17Q4 Blog Posts
-===
-Release Week|Title|Status|Category|Owner
----|---|---|---|---
-Oct-02|OpenTracing for Storage Operations in Kubernetes|proposed|technical|@david
-Oct-09|CSI Instrumentation using OpenTracing|proposed|technical|@david
-Oct-09|Open Source & Virtual Reality|active|Direct2Dell|@josh
-Oct-16|Kubernetes + ScaleIO + Cassandra Speeds and Feeds Post|proposed|technical|@chrisd
-Oct-23|--|--|--|--
 
 FY18Q2 May-July 2017 Blog Posts
 ===
