@@ -17,23 +17,23 @@ InfraKit and RackHD|Unresourced by @team|[in-flight](https://github.com/codedell
 
 CY17Q4 Blog Posts
 ===
-Release Week|Title|Status|Category|Owner
+Complete|Release Week|Title|Category|Owner
 ---|---|---|---|---
-- [ ] | Oct-02|OpenTracing for Storage Operations in Kubernetes|--|technical|@david
-Oct-09|CSI Instrumentation using OpenTracing|--|technical|@david
-Oct-09|Open Source & Virtual Reality|active|Direct2Dell|@josh
-Oct-16|REX-Ray introduces more Docker managed plugins with advanced configuration options|proposed|technical|@kenny
-Oct-23|Kubernetes + ScaleIO + Cassandra Speeds and Feeds Post|proposed|technical|@chrisd
-Oct-30|--|--|--|--
-Nov-06|--|--|--|--
-Nov-13|--|--|--|--
-Nov-20|--|--|--|--
-Nov-27|--|--|--|--
-Dec-04|REX-Ray v0.11 Brings API Throttling with etcd and new installation/packaging|--|--|--
-Dec-04|CSI Plugins for ScaleIO and vSphere|--|--|--
-Dec-11|skip|--|--|--
-Dec-18|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|--|--|@clint/@andrew
-Dec-25|EOY reflections and 2018 predictions|--|--|--
+- [ ] |Oct-02|OpenTracing for Storage Operations in Kubernetes|technical|@david
+- [ ] |Oct-09|CSI Instrumentation using OpenTracing|technical|@david
+- [ ] |Oct-09|Open Source & Virtual Reality|active|Direct2Dell|@josh
+- [ ] |Oct-16|REX-Ray introduces more Docker managed plugins with advanced configuration options|technical|@kenny
+- [ ] |Oct-23|Kubernetes + ScaleIO + Cassandra Speeds and Feeds Post|technical|@chrisd
+- [ ] |Oct-30|--|--|--
+- [ ] |Nov-06|--|--|--
+- [ ] |Nov-13|--|--|--
+- [ ] |Nov-20|--|--|--
+- [ ] |Nov-27|--|--|--
+- [ ] |Dec-04|REX-Ray v0.11 Brings API Throttling with etcd and new installation/packaging|--|--
+- [ ] |Dec-04|CSI Plugins for ScaleIO and vSphere|--|--
+- [ ] |Dec-11|skip|--|--
+- [ ] |Dec-18|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|--|@clint/@andrew
+- [ ] |Dec-25|EOY reflections and 2018 predictions|--|--
 
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
