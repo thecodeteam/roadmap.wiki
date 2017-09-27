@@ -36,6 +36,7 @@ Dec-25|--|--|--|--
 
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
+--|Big Data with Kafka, Spark, Cassandra (@steve mentioned Big Data LA. Where's the opportunity? what can we create)|--|--|--
 --|OpenShift with ScaleIO|--|--|--
 --|Using CSI Drivers with Kubernetes (through RR)|--|technical|--
 --|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|--|technical|--
