@@ -32,7 +32,7 @@ Nov-27|--|--|--|--
 Dec-04|REX-Ray v0.11 Brings API Throttling with etcd and new installation/packaging|--|--|--
 Dec-04|CSI Plugins for ScaleIO and vSphere|--|--|--
 Dec-11|skip|--|--|--
-Dec-18|--|--|--|--
+Dec-18|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|--|--|@clint/@andrew
 Dec-25|EOY reflections and 2018 predictions|--|--|--
 
 Release Week|Title|Status|Category|Owner
