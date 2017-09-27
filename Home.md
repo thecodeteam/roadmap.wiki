@@ -32,6 +32,7 @@ Nov-27|--|--|--|--
 Dec-04|REX-Ray v0.11 Brings API Throttling with etcd and new installation/packaging|--|--|--
 Dec-04|CSI Plugins for ScaleIO and vSphere|--|--|--
 Dec-11|What's new with storage in k8s 1.9 and ScaleIO Updates|--|--|--
+Dec-11|CSI on Direct2Dell|active|Direct2Dell|--|@josh
 Dec-18|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|--|--|@clint/@andrew
 Dec-25|EOY reflections and 2018 predictions|--|--|--
 
