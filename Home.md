@@ -22,20 +22,22 @@ Release Week|Title|Status|Category|Owner
 Oct-02|OpenTracing for Storage Operations in Kubernetes|proposed|technical|@david
 Oct-09|CSI Instrumentation using OpenTracing|proposed|technical|@david
 Oct-09|Open Source & Virtual Reality|active|Direct2Dell|@josh
-Oct-16|Kubernetes + ScaleIO + Cassandra Speeds and Feeds Post|proposed|technical|@chrisd
-Oct-23|--|--|--|--
+Oct-16|REX-Ray introduces more Docker managed plugins with advanced configuration options|proposed|technical|@kenny
+Oct-23|Kubernetes + ScaleIO + Cassandra Speeds and Feeds Post|proposed|technical|@chrisd
 Oct-30|--|--|--|--
 Nov-06|--|--|--|--
 Nov-13|--|--|--|--
 Nov-20|--|--|--|--
 Nov-27|--|--|--|--
-Dec-04|--|--|--|--
-Dec-11|--|--|--|--
+Dec-04|REX-Ray v0.11 Brings API Throttling with etcd and new installation/packaging|--|--|--
+Dec-04|CSI Plugins for ScaleIO and vSphere|--|--|--
+Dec-11|skip|--|--|--
 Dec-18|--|--|--|--
-Dec-25|--|--|--|--
+Dec-25|EOY reflections and 2018 predictions|--|--|--
 
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
+--|
 --|Big Data with Kafka, Spark, Cassandra (@steve mentioned Big Data LA. Where's the opportunity? what can we create)|--|--|--
 --|OpenShift with ScaleIO|--|--|--
 --|Using CSI Drivers with Kubernetes (through RR)|--|technical|--
