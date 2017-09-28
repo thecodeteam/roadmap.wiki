@@ -22,28 +22,26 @@ Release Week|Title|Category|Status|Owner
 Oct-02|Golang stuff|technical|--|@kutz
 Oct-09|Jeager Kubernetes Helm Chart. How-to, demo, etc|technical|--|@david
 Oct-09|Open Source & Virtual Reality|active|Direct2Dell|--|@josh
-Oct-16|REX-Ray introduces more Docker managed plugins with advanced configuration options|technical|--|@kenny
-Oct-23|Kubernetes + ScaleIO + Cassandra Speeds and Feeds Post (vs Ceph?)|technical|--|@chrisd
-Oct-30|--|--|--|--
-Nov-06|--|--|--|--
-Nov-13|--|--|--|--
-Nov-20|--|--|--|--
-Nov-27|--|--|--|--
-Dec-04|REX-Ray v0.11 Brings API Throttling with etcd and new installation/packaging|--|--|--
-Dec-04|CSI Plugins for ScaleIO and vSphere|--|--|--
-Dec-11|What's new with storage in k8s 1.9 and ScaleIO Updates|--|--|--
+Oct-16|REX-Ray introduces more Docker managed plugins with advanced configuration options - 0.10.x|technical|--|@kenny
+Oct-23|event blog|--|
+Oct-30|CSI? What are the fundamental technologies in CSI - 0.1 Spec finalized estimate|--|technical|@kenny
+Nov-06|OpenShift with ScaleIO|--|--|@chrisd
+Nov-13|What we learned OS Community Leaders |committed|deep thoughts|@jonas
+Nov-20|bye week|--|--|--
+Nov-27|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--|@steve
+Dec-04|REX-Ray v0.11 Brings API Throttling with etcd and new installation/packaging|--|--|@kenny
+Dec-04|CSI Plugins for ScaleIO and vSphere|--|--|@travis
+Dec-11|What's new with storage in k8s 1.9 and ScaleIO Updates|--|--|@vlad
 Dec-11|CSI on Direct2Dell|active|Direct2Dell|--|@josh
 Dec-18|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|--|--|@clint/@andrew
-Dec-25|EOY reflections and 2018 predictions|--|--|--
+Dec-25|EOY reflections and 2018 predictions|--|--|@josh
 
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
---|
---|Big Data with Kafka, Spark, Cassandra (@steve mentioned Big Data LA. Where's the opportunity? what can we create)|--|--|--
---|OpenShift with ScaleIO|--|--|--
+--|Broad survey of Big Data/FastData with Kafka, Spark, Cassandra (@steve mentioned Big Data LA. Where's the opportunity? what can we create)|--|--|@steve
+--|Kafka + Scaleio|--|--|@speigla
 --|Using CSI Drivers with Kubernetes (through RR)|--|technical|--
 --|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|--|technical|--
---|CSI? What are the fundamental technologies in CSI|--|technical|@kenny
 --|Minecraft server (new C++ version) running on k8s, using external volume|--|--|--
 --|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--|--
 --|Digital Ocean Docker Plugin|--|--
@@ -81,7 +79,7 @@ Sept-04|gRPC something cool|complete|technical|@vlad
 Sept-04|Things to do in LA|complete|event|@steve
 Sept-11|REX-Ray 0.10 Release|complete|technical|@kenny
 Sept-11|DC/OS 1.10, incl RR 0.9 upgrades|complete|technical|@steve
-Sept-18|What we learned OS Community Leaders |committed|deep thoughts|@jonas
+Sept-18|What we learned OS Community Leaders |--|deep thoughts|@jonas
 Sept-18|What is CSI? Why should I care?|complete|deep thoughts|@josh
 Sept-25|What's New with Storage in Kubernetes [1.8](https://github.com/kubernetes/kubernetes/milestone/36) and ScaleIO|active|technical|@kenny
 
