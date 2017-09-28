@@ -19,8 +19,9 @@ CY17Q4 Blog Posts
 ===
 Release Week|Title|Category|Status|Owner
 ---|---|---|---|---
-Oct-02|OpenTracing for Storage Operations in Kubernetes|technical|--|@david
-Oct-09|CSI Instrumentation using OpenTracing|technical|--|@david
+Oct-02|OpenTracing for Storage Operations in Kubernetes--?|technical|--|@david
+Oct-09|CSI Instrumentation using OpenTracing--?|technical|--|@david
+Oct-09|Jeager Kubernetes Helm Chart|technical|--|@david
 Oct-09|Open Source & Virtual Reality|active|Direct2Dell|--|@josh
 Oct-16|REX-Ray introduces more Docker managed plugins with advanced configuration options|technical|--|@kenny
 Oct-23|Kubernetes + ScaleIO + Cassandra Speeds and Feeds Post (vs Ceph?)|technical|--|@chrisd
