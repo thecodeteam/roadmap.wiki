@@ -23,6 +23,7 @@ Dec-11|CSI on Direct2Dell|active|Direct2Dell|--|@josh
 Dec-18|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|--|--|@clint/@andrew
 Dec-25|EOY reflections and 2018 predictions|--|--|@josh
 
+Ideas
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
 --|Broad survey of Big Data/FastData with Kafka, Spark, Cassandra (@steve mentioned Big Data LA. Where's the opportunity? what can we create)|--|--|@steve
@@ -30,7 +31,6 @@ Release Week|Title|Status|Category|Owner
 --|Using CSI Drivers with Kubernetes (through RR)|--|technical|--
 --|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|--|technical|--
 --|Minecraft server (new C++ version) running on k8s, using external volume|--|--|--
---|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--|--
 --|Digital Ocean Docker Plugin|--|--
 --|REX-Ray is easiest way to build a Docker Managed Plugin|proposed|technical|--
 --|Docker for Azure|--|--|--
@@ -40,7 +40,6 @@ Release Week|Title|Status|Category|Owner
 --|REX-Ray for Digital Ocean|--|--|--
 --|REX-Ray for OpenStack|--|--|--
 --|REX with multiple storage configurations|--|--|
---|Openshift and libStorage|--|--|--
 --|Joining lifecycle of app+container+hardware|--|--|--
 --|Vault secrets with REX-Ray|--|--|--
 --|How to Contribute|--|--|--
