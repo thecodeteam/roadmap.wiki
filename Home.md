@@ -23,7 +23,6 @@ Dec-11|CSI on Direct2Dell|active|Direct2Dell|--|@josh
 Dec-18|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|--|--|@clint/@andrew
 Dec-25|EOY reflections and 2018 predictions|--|--|@josh
 
-Ideas
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
 --|Broad survey of Big Data/FastData with Kafka, Spark, Cassandra (@steve mentioned Big Data LA. Where's the opportunity? what can we create)|--|--|@steve
