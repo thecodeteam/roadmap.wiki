@@ -2,19 +2,6 @@
 ===
 Review the [ZenHub](https://zenhub.io) roadmap repo [here](https://github.com/codedellemc/roadmap#boards?repos=41171115). Make sure you have ZenHub plugin installed.
 
-Feb-Apr 2017 OSS Project Roadmap
-===
-Name|Status|Link|Who|Description
----|---|---|---|---
-REX-Ray release|Complete|[0.8](https://github.com/codedellemc/rexray/milestone/13)|@team|Docker plugin, Azure, GCE, S3FS, OpenStack, Digital Ocean
-REX-Ray release|Active|[0.9](https://github.com/codedellemc/rexray/milestone/14)|@team|Stability, Security, Usability
-K8 and ScaleIO|Complete|[Issue](https://github.com/codedellemc/roadmap/issues/166)|@vladimirvivien|Integrate ScaleIO to K8
-REX-Ray Mesos Framework|Unresourced|||Running RR as long-running controller
-REX-Ray Kubernetes Daemon Set|Unresourced|||Running RR as long-running controller
-Integrate persistence into apps|Unresourced|||Redis, Cassandra
-Roadie gear|Unresourced|||Show demo with hardware
-InfraKit and RackHD|Unresourced by @team|[in-flight](https://github.com/codedellemc/infrakit.rackhd)|Aaron Spiegel|Deploy bare metal with Docker
-
 CY17Q4 Blog Posts
 ===
 Release Week|Title|Category|Status|Owner
@@ -109,6 +96,19 @@ Jul-10|What's new with storage in K8s [1.7](https://github.com/kubernetes/kubern
 Jul-17|Data Analytics Using Container Persistence Through SMACK|Complete|technical|@mannyrodp
 Jul-24|Cassandra in Containers at Large Scale|Committed|technical|@chrisd
 Jul-24|Who's Who in the Container Zoo|active|deep thoughts|@clint
+
+Feb-Apr 2017 OSS Project Roadmap
+===
+Name|Status|Link|Who|Description
+---|---|---|---|---
+REX-Ray release|Complete|[0.8](https://github.com/codedellemc/rexray/milestone/13)|@team|Docker plugin, Azure, GCE, S3FS, OpenStack, Digital Ocean
+REX-Ray release|Active|[0.9](https://github.com/codedellemc/rexray/milestone/14)|@team|Stability, Security, Usability
+K8 and ScaleIO|Complete|[Issue](https://github.com/codedellemc/roadmap/issues/166)|@vladimirvivien|Integrate ScaleIO to K8
+REX-Ray Mesos Framework|Unresourced|||Running RR as long-running controller
+REX-Ray Kubernetes Daemon Set|Unresourced|||Running RR as long-running controller
+Integrate persistence into apps|Unresourced|||Redis, Cassandra
+Roadie gear|Unresourced|||Show demo with hardware
+InfraKit and RackHD|Unresourced by @team|[in-flight](https://github.com/codedellemc/infrakit.rackhd)|Aaron Spiegel|Deploy bare metal with Docker
 
 FY18Q1 Feb-Apr 2017 Blog Posts
 ===
