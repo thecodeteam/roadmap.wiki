@@ -8,7 +8,7 @@ Release Week|Title|Category|Status|Owner
 ---|---|---|---|---
 Oct-02|Golang stuff|technical|--|@kutz
 Oct-09|Jeager Kubernetes Helm Chart. How-to, demo, etc|technical|--|@david
-Oct-09|Open Source & Virtual Reality|active|Direct2Dell|--|@josh
+Oct-09|Open Source & Virtual Reality|active|Direct2Dell|@josh
 Oct-16|REX-Ray introduces more Docker managed plugins with advanced configuration options - 0.10.x|technical|--|@kenny
 Oct-16or23ish|Events for DockerCon and OSSummit EU|--|@kim/@amanda
 Oct-30|CSI? What are the fundamental technologies in CSI - 0.1 Spec finalized estimate|--|technical|@kenny
