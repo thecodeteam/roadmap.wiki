@@ -9,9 +9,9 @@ Release Week|Title|Category|Status|Owner
 Oct-02|Say Hello to Goodbye|technical|complete|@kutz
 Oct-09|Jeager Kubernetes Helm Chart. How-to, demo, etc|technical|complete|@david
 Oct-09|Golang Dependency Tool and Line Endings|technical|complete|@kutz
-Oct-16|Open Source & Virtual Reality|active|Direct2Dell|@josh
+Oct-16|Open Source & Virtual Reality|Direct2Dell|active|@josh
 Oct-16|REX-Ray introduces more Docker managed plugins with advanced configuration options - 0.11|technical|complete|@kenny
-Oct-16|Events for DockerCon and OSSummit EU|complete|@april
+Oct-16|Events for DockerCon and OSSummit EU|events|complete|@april
 Oct-30|CSI? What are the fundamental technologies in CSI - 0.1 Spec finalized estimate|--|technical|@kenny
 Nov-06|OpenShift with ScaleIO|--|--|@chrisd
 Nov-13|What we learned OS Community Leaders |committed|deep thoughts|@jonas
