@@ -12,7 +12,7 @@ Oct-09|Golang Dependency Tool and Line Endings|technical|complete|@kutz
 Oct-16|Open Source & Virtual Reality|Direct2Dell|active|@josh
 Oct-16|REX-Ray introduces more Docker managed plugins with advanced configuration options - 0.11|technical|complete|@kenny
 Oct-16|Events for DockerCon and OSSummit EU|events|complete|@april
-Oct-30|CSI? What are the fundamental technologies in CSI - 0.1 Spec finalized estimate|--|technical|@kenny
+Oct-30|CSI? What are the fundamental technologies in CSI - 0.1 Spec finalized estimate|complete|technical|@kenny
 Nov-06|OpenShift with ScaleIO|--|--|@chrisd
 Nov-13|What we learned OS Community Leaders |committed|deep thoughts|@jonas
 Nov-20|bye week|--|--|--
