@@ -18,11 +18,12 @@ Nov-20|bye week|--|--|--
 Nov-27|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--|@steve
 --|[Possibly not releasing] REX-Ray v0.X Brings API Throttling with etcd and new installation/packaging|--|--|@kenny
 Dec-04|CSI Plugins for ScaleIO and vSphere|--|--|@travis
+Dec-04|OpenShift with ScaleIO|--|--|@chrisd
 Dec-11|What's new with storage in k8s 1.9 and ScaleIO Updates|--|--|@vlad
 Dec-11|CSI on Direct2Dell|active|Direct2Dell|--|@josh
 Dec-18|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|--|--|@clint/@andrew
 Dec-25|EOY reflections and 2018 predictions|--|--|@josh
---|OpenShift with ScaleIO|--|--|@chrisd
+
 
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
