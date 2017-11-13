@@ -13,16 +13,16 @@ Oct-16|Open Source & Virtual Reality|Direct2Dell|active|@josh
 Oct-16|REX-Ray introduces more Docker managed plugins with advanced configuration options - 0.11|technical|complete|@kenny
 Oct-16|Events for DockerCon and OSSummit EU|events|complete|@april
 Oct-30|CSI? What are the fundamental technologies in CSI - 0.1 Spec finalized estimate|complete|technical|@kenny
-Nov-06|OpenShift with ScaleIO|--|--|@chrisd
 Nov-13|What we learned OS Community Leaders |committed|deep thoughts|@jonas
 Nov-20|bye week|--|--|--
 Nov-27|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|--|--|@steve
-Dec-04|REX-Ray v0.X Brings API Throttling with etcd and new installation/packaging|--|--|@kenny
+--|[Possibly not releasing] REX-Ray v0.X Brings API Throttling with etcd and new installation/packaging|--|--|@kenny
 Dec-04|CSI Plugins for ScaleIO and vSphere|--|--|@travis
 Dec-11|What's new with storage in k8s 1.9 and ScaleIO Updates|--|--|@vlad
 Dec-11|CSI on Direct2Dell|active|Direct2Dell|--|@josh
 Dec-18|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|--|--|@clint/@andrew
 Dec-25|EOY reflections and 2018 predictions|--|--|@josh
+--|OpenShift with ScaleIO|--|--|@chrisd
 
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
