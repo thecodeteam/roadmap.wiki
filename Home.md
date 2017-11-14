@@ -24,6 +24,12 @@ Dec-11|CSI on Direct2Dell|active|Direct2Dell|--|@josh
 Dec-18|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|--|--|@clint/@andrew
 Dec-25|EOY reflections and 2018 predictions|--|--|@josh
 
+CY18Q1 Blog Posts
+===
+Release Week|Title|Category|Status|Owner
+---|---|---|---|---
+Jan-08Intro to EdgeX plus how it relates back to Kubernetes, OCI, CNCF, etc.|technical|proposed|Jason A Shepherd
+
 
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
