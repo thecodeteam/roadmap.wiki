@@ -28,7 +28,7 @@ CY18Q1 Blog Posts
 ===
 Release Week|Title|Category|Status|Owner
 ---|---|---|---|---
-Jan-08Intro to EdgeX plus how it relates back to Kubernetes, OCI, CNCF, etc.|technical|proposed|Jason A Shepherd
+Jan-08|Intro to EdgeX plus how it relates back to Kubernetes, OCI, CNCF, etc.|technical|proposed|Jason A Shepherd
 
 
 Release Week|Title|Status|Category|Owner
