@@ -29,6 +29,7 @@ CY18Q1 Blog Posts
 Release Week|Title|Category|Status|Owner
 ---|---|---|---|---
 Jan-08|Intro to EdgeX plus how it relates back to Kubernetes, OCI, CNCF, etc.|technical|proposed|Jason A Shepherd
+--|The Future of REX-Ray (roadmap) now that CSI is Alpha. what's it mean?|technical|--|--
 
 
 Release Week|Title|Status|Category|Owner
