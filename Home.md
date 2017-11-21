@@ -16,7 +16,7 @@ Oct-30|CSI? What are the fundamental technologies in CSI - 0.1 Spec finalized es
 Nov-13|What we learned OS Community Leaders |committed|deep thoughts|@jonas
 Nov-20|bye week|--|--|--
 Nov-27|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|active|technical|@steve
-Nov-27|Containers and the Battle of the Three Kings|active|Direct2Dell|deep thoughts|@josh
+Nov-27|Containers and the Battle of the Three Kings|active|deep thoughts|@josh
 --|[Possibly not releasing] REX-Ray v0.X Brings API Throttling with etcd and new installation/packaging|--|--|@kenny
 Dec-04|CSI Plugins for ScaleIO and vSphere|--|--|@travis
 Dec-04|OpenShift with ScaleIO|--|--|@chrisd
