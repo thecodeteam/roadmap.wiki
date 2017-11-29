@@ -12,8 +12,10 @@ Oct-09|Golang Dependency Tool and Line Endings|technical|complete|@kutz
 Oct-16|Open Source & Virtual Reality|Direct2Dell|---???|@josh
 Oct-16|REX-Ray introduces more Docker managed plugins with advanced configuration options - 0.11|technical|complete|@kenny
 Oct-16|Events for DockerCon and OSSummit EU|events|complete|@april
+Oct-23|Go: A Highly Performant, Case-Insensitive String Sort|technical|complete|@akutz
 Oct-30|CSI? What are the fundamental technologies in CSI - 0.1 Spec finalized estimate|technical|complete|@kenny
-Nov-13|What we learned OS Community Leaders|deep thoughts|complete|@jonas
+Nov-13|The Importance of Open Source Communities|deep thoughts|complete|@jonas
+Nov-13|Project Ocopea Launch|technical|complete|Ocopea Team
 Nov-20|bye week|--|--|--
 Nov-27|Containers and the Battle of the Three Kings|deep thoughts|active|@josh
 Nov-27|OpenShift with ScaleIO|technical|complete|@chrisd
@@ -22,7 +24,7 @@ Dec-04|Update on CSI, where we are now, any new CSI driver updates|Direct2DellEM
 Dec-11|What's new with storage in k8s 1.9 and ScaleIO Updates|technical|--|@vlad
 Dec-18|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|technical|--|@clint/@andrew
 Dec-25|EOY reflections and 2018 predictions|deep thoughts|--|@josh
---|Survey of Kubernetes distros that support bare metal target - can suggest using the result with ScaleIO|active|technical|@steve
+--|The Changing Face of Data Analytics – Fast Data displaces Big Data|active|technical|@steve
 
 CY18Q1 Blog Posts
 ===
