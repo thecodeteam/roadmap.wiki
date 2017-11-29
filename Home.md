@@ -17,7 +17,6 @@ Nov-13|What we learned OS Community Leaders |committed|deep thoughts|@jonas
 Nov-20|bye week|--|--|--
 Nov-27|Containers and the Battle of the Three Kings|active|deep thoughts|@josh
 Nov-27|OpenShift with ScaleIO|complete|technical|@chrisd
---|[Possibly not releasing] REX-Ray v0.X Brings API Throttling with etcd and new installation/packaging|--|--|@kenny
 Dec-04|CSI Plugins for ScaleIO and vSphere|--|--|@travis
 Dec-04|Update on CSI, where we are now, any new CSI driver updates|active|Direct2DellEMC|@josh
 Dec-11|What's new with storage in k8s 1.9 and ScaleIO Updates|--|--|@vlad
