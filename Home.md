@@ -18,10 +18,10 @@ Oct-30|CSI? What are the fundamental technologies in CSI - 0.1 Spec finalized es
 Nov-13|The Importance of Open Source Communities|deep thoughts|complete|@jonas
 Nov-13|Project Ocopea Launch|technical|complete|Ocopea Team
 Nov-20|bye week|--|--|--
-Nov-27|Containers and the Battle of the Three Kings|deep thoughts|active|@josh
+Nov-27|Containers and the Battle of the Three Kings|deep thoughts|complete|@josh
 Nov-27|How to Use OpenShift with New Built-in Support for Dell EMC ScaleIO Storage|technical|complete|@chrisd
 Dec-04|CSI Plugins for ScaleIO and vSphere|technical|active|@travis
-Dec-04|CSI Updates and Call to Action (for You!)|Direct2DellEMC|active|@josh
+Dec-04|CSI Updates and Call to Action (for You!)|Direct2DellEMC|complete|@josh
 Dec-11|What's new with storage in k8s 1.9 and ScaleIO Updates|technical|--|@vlad
 Dec-18|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|technical|--|@clint/@andrew
 Dec-25|EOY reflections and 2018 predictions|deep thoughts|--|@josh
