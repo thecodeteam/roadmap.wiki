@@ -9,7 +9,7 @@ Release Week|Title|Category|Status|Owner
 Oct-02|Say Hello to Goodbye|technical|complete|@kutz
 Oct-09|Do It the Easy Way or the Hard Way – Jaeger, Kubernetes, CNCF|technical|complete|@david
 Oct-09|Golang Dependency Tool and Line Endings|technical|complete|@kutz
-Oct-16|Open Source & Virtual Reality|Direct2Dell|---???|@josh
+Oct-16|Open Source & Virtual Reality|Direct2Dell|complete|@josh
 Oct-16|REX-Ray introduces more Docker managed plugins with advanced configuration options - 0.11|technical|complete|@kenny
 Oct-16|Events for DockerCon and OSSummit EU|events|complete|@april
 Oct-16|Big welcome to all new {code} Catalysts|deep thoughts|complete|@jonas
