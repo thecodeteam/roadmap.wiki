@@ -25,7 +25,7 @@ Dec-04|CSI Updates and Call to Action (for You!)|Direct2DellEMC|complete|@josh
 Dec-11|What's new with storage in k8s 1.9 and ScaleIO Updates|technical|complete|@vlad
 Dec-18|Up and running with K8s 1.9 and CSI|technical|active|@chris
 Dec-18|Community Wrap Up|deep thoughts|active|@jonas
---|The Changing Face of Data Analytics – Fast Data displaces Big Data|active|technical|@steve
+--|The Changing Face of Data Analytics – Fast Data displaces Big Data|technical|active|@steve
 --|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|technical|--|@clint/@andrew
 
 CY18Q1 Blog Posts
