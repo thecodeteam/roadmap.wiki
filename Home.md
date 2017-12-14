@@ -20,11 +20,11 @@ Nov-13|Project Ocopea Launch|technical|complete|Ocopea Team
 Nov-20|bye week|--|--|--
 Nov-27|How to Use OpenShift with New Built-in Support for Dell EMC ScaleIO Storage|technical|complete|@chrisd
 Nov-27|Containers and the Battle for the Iron Throne|deep thoughts|complete|@josh
-Dec-04|CSI Plugins for ScaleIO and vSphere|technical|active|@travis
+Dec-04|CSI Plugins for ScaleIO and vSphere|technical|complete|@travis
 Dec-04|CSI Updates and Call to Action (for You!)|Direct2DellEMC|complete|@josh
-Dec-11|What's new with storage in k8s 1.9 and ScaleIO Updates|technical|--|@vlad
-Dec-18|Up and running with K8s 1.9 and CSI|technical|--|@chris
-Dec-25|Community Wrap Up|deep thoughts|--|@jonas
+Dec-11|What's new with storage in k8s 1.9 and ScaleIO Updates|technical|complete|@vlad
+Dec-18|Up and running with K8s 1.9 and CSI|technical|active|@chris
+Dec-18|Community Wrap Up|deep thoughts|active|@jonas
 --|The Changing Face of Data Analytics – Fast Data displaces Big Data|active|technical|@steve
 --|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|technical|--|@clint/@andrew
 
