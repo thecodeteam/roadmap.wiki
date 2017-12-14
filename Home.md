@@ -26,13 +26,13 @@ Dec-11|What's new with storage in k8s 1.9 and ScaleIO Updates|technical|complete
 Dec-18|Up and running with K8s 1.9 and CSI|technical|active|@chris
 Dec-18|Community Wrap Up|deep thoughts|active|@jonas
 Dec-25|bye week|--|--|--
---|The Changing Face of Data Analytics – Fast Data displaces Big Data|technical|active|@steve
 --|This is why building CSI Plugins are hard (come to RR bc of XYZ features)|technical|--|@clint/@andrew
 
 CY18Q1 Blog Posts
 ===
 Release Week|Title|Category|Status|Owner
 ---|---|---|---|---
+Jan-08|The Changing Face of Data Analytics – Fast Data displaces Big Data|technical|active|@steve
 Jan-08|Intro to EdgeX plus how it relates back to Kubernetes, OCI, CNCF, etc.|technical|proposed|Jason A Shepherd
 --|The Future of REX-Ray (roadmap) now that CSI is Alpha. what's it mean?|technical|--|--
 
