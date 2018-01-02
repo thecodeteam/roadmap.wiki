@@ -14,7 +14,7 @@ Jan-29|What is LinkerD and Why does it matter|technical|proposed|@kenny
 Feb-05|x|x|x|X
 Feb-12|What's the Future of REX-Ray (roadmap) now that CSI is Alpha. what's it mean?|technical|proposed|@clint
 Feb-19|x|x|x|X
-Feb-26|x|x|x|X
+Feb-26|Creating a Service Mesh for ScaleIO with LinkerD|technical|proposed|@kenny
 Mar-05|We're at SXSW, Come Check us out|event|proposed|@April
 Mar-12|Using REX-Ray Drivers with CSI in Kubernetes (Digital Ocean?)|technical|proposed|--
 Mar-19|x|x|x|X
