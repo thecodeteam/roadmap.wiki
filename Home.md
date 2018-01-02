@@ -8,35 +8,25 @@ Release Week|Title|Category|Status|Owner
 ---|---|---|---|---
 Jan-08|The Changing Face of Data Analytics – Fast Data displaces Big Data|technical|active|@steve
 Jan-08|Intro to EdgeX plus how it relates back to Kubernetes, OCI, CNCF, etc.|technical|proposed|Jason A Shepherd
-Jan-15|How to use REX-Ray with CSI|technical|proposed|--
+Jan-15|How to use CSI Drivers with Docker Swarm and REX-Ray|technical|proposed|--
 Jan-22|How to Enable CSI Alpha in Kubernetes 1.9|x|x|X
 Jan-29|What is LinkerD and Why does it matter|technical|proposed|@kenny
 Feb-05|x|x|x|X
 Feb-12|What's the Future of REX-Ray (roadmap) now that CSI is Alpha. what's it mean?|technical|proposed|@clint
 Feb-19|x|x|x|X
 Feb-26|x|x|x|X
-Mar-05|We're at SXSX, Come Check us out|event|proposed|@April
-Mar-12|x|x|x|X
+Mar-05|We're at SXSW, Come Check us out|event|proposed|@April
+Mar-12|Using REX-Ray Drivers with CSI in Kubernetes (Digital Ocean?)|technical|proposed|--
 Mar-19|x|x|x|X
 Mar-26|We're at Scale15x, talking about this and that|event|proposed|@April
 
+Ideas
+===
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
---|Broad survey of Big Data/FastData with Kafka, Spark, Cassandra (@steve mentioned Big Data LA. Where's the opportunity? what can we create)|--|--|@steve
 --|Kafka + Scaleio|--|--|@speigla
---|Using CSI Drivers with Kubernetes (through RR)|--|technical|--
 --|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|--|technical|--
 --|Minecraft server (new C++ version) running on k8s, using external volume|--|--|--
---|Digital Ocean Docker Plugin|--|--
---|REX-Ray is easiest way to build a Docker Managed Plugin|proposed|technical|--
---|Docker for Azure|--|--|--
---|REX-Ray for Azure|--|--|--
---|REX-Ray for S3 Fuse|--|--|--
---|REX-Ray for OpenStack|--|--|--
---|REX-Ray for Digital Ocean|--|--|--
---|REX-Ray for OpenStack|--|--|--
---|REX with multiple storage configurations|--|--|
---|Joining lifecycle of app+container+hardware|--|--|--
 --|Vault secrets with REX-Ray|--|--|--
 --|How to Contribute|--|--|--
 
