@@ -9,7 +9,7 @@ Release Week|Title|Category|Status|Owner
 Jan-08|The Changing Face of Data Analytics – Fast Data displaces Big Data|technical|active|@steve
 Jan-08|Intro to EdgeX plus how it relates back to Kubernetes, OCI, CNCF, etc.|technical|proposed|Jason A Shepherd
 Jan-15|Who is {code} and Book Intro|deep thoughts|proposed|@jonas
-Jan-22|--|--|--|--
+Jan-22|Where is {code} going to be in 2018|events|proposed|@april
 Jan-29|What is LinkerD and Why does it matter|technical|proposed|@kenny
 Feb-05|--|--|--|--
 Feb-12|--|--|--|--
