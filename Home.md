@@ -8,22 +8,26 @@ Release Week|Title|Category|Status|Owner
 ---|---|---|---|---
 Jan-08|The Changing Face of Data Analytics – Fast Data displaces Big Data|technical|active|@steve
 Jan-08|Intro to EdgeX plus how it relates back to Kubernetes, OCI, CNCF, etc.|technical|proposed|Jason A Shepherd
-Jan-15|How to use CSI Drivers with Docker Swarm and REX-Ray|technical|proposed|--
-Jan-22|How to Enable CSI Alpha in Kubernetes 1.9|x|x|X
+Jan-15|Who is {code} and Book Intro|deep thoughts|proposed|@jonas
+Jan-22|--|--|--|--
 Jan-29|What is LinkerD and Why does it matter|technical|proposed|@kenny
-Feb-05|x|x|x|X
-Feb-12|What's the Future of REX-Ray (roadmap) now that CSI is Alpha. what's it mean?|technical|proposed|@clint
-Feb-19|x|x|x|X
+Feb-05|--|--|--|--
+Feb-12|--|--|--|--
+Feb-19|--|--|--|--
 Feb-26|Creating a Service Mesh for ScaleIO with LinkerD|technical|proposed|@kenny
 Mar-05|We're at SXSW, Come Check us out|event|proposed|@April
-Mar-12|Using REX-Ray Drivers with CSI in Kubernetes (Digital Ocean?)|technical|proposed|--
-Mar-19|x|x|x|X
+Mar-12|--|--|--|--
+Mar-19|--|--|--|--
 Mar-26|We're at Scale15x, talking about this and that|event|proposed|@April
 
 Ideas
 ===
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
+--|What's the Future of REX-Ray (roadmap) now that CSI is Alpha. what's it mean?|technical|proposed|@clint
+--|How to use CSI Drivers with Docker Swarm and REX-Ray|technical|proposed|--
+--|How to Enable CSI Alpha in Kubernetes 1.9|x|x|X
+--|Using REX-Ray Drivers with CSI in Kubernetes (Digital Ocean?)|technical|proposed|--
 --|Kafka + Scaleio|--|--|@speigla
 --|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|--|technical|--
 --|Minecraft server (new C++ version) running on k8s, using external volume|--|--|--
