@@ -11,7 +11,7 @@ Jan-15|Who is {code} and Book Intro|deep thoughts|proposed|@jonas
 Jan-22|Where is {code} going to be in 2018|events|proposed|@april
 Jan-29|What is LinkerD and Why does it matter|technical|proposed|@kenny
 Feb-05|Intro to EdgeX plus how it relates back to Kubernetes, OCI, CNCF, etc.|technical|proposed|Jason A Shepherd
-Feb-12|--|--|--|--
+Feb-12|Storage Metrics in K8s|technical|proposed|@david
 Feb-19|--|--|--|--
 Feb-26|Creating a Service Mesh for ScaleIO with LinkerD|technical|proposed|@kenny
 Mar-05|We're at SXSW, Come Check us out|event|proposed|@April
