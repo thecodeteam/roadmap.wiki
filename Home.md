@@ -10,12 +10,12 @@ Jan-08|The Changing Face of Data Analytics – Fast Data displaces Big Data|tech
 Jan-15|Who is {code} and Book Intro|deep thoughts|active|@jonas
 Jan-22|Where is {code} going to be in 2018|events|proposed|@april
 Jan-29|What is LinkerD and Why does it matter|technical|proposed|@kenny
-Feb-05|Intro to EdgeX plus how it relates back to Kubernetes, OCI, CNCF, etc.|technical|proposed|Jason A Shepherd
+Feb-05|Open Source and Twitter|technical|proposed|@kim
 Feb-12|Storage Metrics in K8s|technical|proposed|@david
 Feb-19|--|--|--|--
 Feb-26|Creating a Service Mesh for ScaleIO with LinkerD|technical|proposed|@kenny
 Mar-05|We're at SXSW, Come Check us out|event|proposed|@April
-Mar-12|--|--|--|--
+Mar-12|Intro to EdgeX, relates to k8s CNCF? SXSW Tie-in as well|technical|proposed|Jason A Shepherd
 Mar-19|--|--|--|--
 Mar-26|We're at Scale15x, talking about this and that|event|proposed|@April
 
