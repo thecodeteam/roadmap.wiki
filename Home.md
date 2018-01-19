@@ -14,10 +14,11 @@ Feb-05|Open Source and Twitter|technical|proposed|@kim
 Feb-12|Storage Metrics in K8s|technical|proposed|@david
 Feb-19|--|--|--|--
 Feb-26|Creating a Service Mesh for ScaleIO with LinkerD|technical|proposed|@kenny
-Mar-05|IoT and OpenSource We're at SXSW and SCaLE, Come Check us out|event|proposed|@Josh
+Mar-05|IoT and OpenSource We're at SXSW, Come Check us out|event|proposed|@Josh
+Mar-05|We're at SCaLE16x, talking about this and that|event|proposed|@April
 Mar-12|Intro to EdgeX, relates to k8s CNCF? SXSW Tie-in as well|technical|proposed|Jason A Shepherd
 Mar-19|--|--|--|--
-Mar-26|We're at Scale15x, talking about this and that|event|proposed|@April
+Mar-26|--|--|--|--
 
 Ideas
 ===
