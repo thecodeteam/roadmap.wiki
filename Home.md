@@ -9,7 +9,7 @@ Release Week|Title|Category|Status|Owner
 Jan-08|The Changing Face of Data Analytics – Fast Data displaces Big Data|technical|complete|@steve
 Jan-15|Who is {code} and Book Intro|deep thoughts|active|@jonas
 Jan-22|Where is {code} going to be in 2018|events|proposed|@april
-Jan-29|What is LinkerD and Why does it matter|technical|proposed|@kenny
+Jan-29|Getting started with a service mesh. Spoon fed|technical|proposed|@kenny
 Feb-05|Open Source and Twitter|technical|proposed|@kim
 Feb-12|Storage Metrics in K8s|technical|proposed|@david
 Feb-19|--|--|--|--
