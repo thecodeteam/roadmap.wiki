@@ -9,9 +9,9 @@ Release Week|Title|Category|Status|Owner
 Jan-08|The Changing Face of Data Analytics – Fast Data displaces Big Data|technical|complete|@steve
 Jan-15|Who is {code} and Book Intro|deep thoughts|active|@jonas
 Jan-22|Where is {code} going to be in 2018|events|proposed|@april
-Jan-29|Getting started with a service mesh. Spoon fed|technical|proposed|@kenny
+Jan-29|Getting started with a service mesh. A Linkerd Intro|technical|proposed|@kenny
 Feb-05|Open Source and Twitter|technical|proposed|@kim
-Feb-12|Storage Metrics in K8s|technical|proposed|@david
+Feb-12|Kubernetes on the Pies|technical|proposed|@vlad
 Feb-19|--|--|--|--
 Feb-26|Creating a Service Mesh for ScaleIO with LinkerD|technical|proposed|@kenny
 Mar-05|IoT and OpenSource We're at SXSW, Come Check us out|event|proposed|@Josh
@@ -24,6 +24,10 @@ Ideas
 ===
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
+--|here’s what’s coming in CSI 0.2|technical|proposed|@travis 
+--|Packaging any CSI Driver with REX-Ray|technical|proposed|@travis 
+--|Storage Metrics in K8s|technical|proposed|@david
+--|Something with Flex for a customer (remind me again?)|technical|proposed|@chris
 --|What's the Future of REX-Ray (roadmap) now that CSI is Alpha. what's it mean?|technical|proposed|@clint
 --|How to use CSI Drivers with Docker Swarm and REX-Ray|technical|proposed|--
 --|How to Enable CSI Alpha in Kubernetes 1.9|x|x|X
