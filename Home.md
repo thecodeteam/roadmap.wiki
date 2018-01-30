@@ -7,30 +7,31 @@ CY18Q1 Blog Posts
 Release Week|Title|Category|Status|Owner
 ---|---|---|---|---
 Jan-08|The Changing Face of Data Analytics – Fast Data displaces Big Data|technical|complete|@steve
-Jan-15|Who is {code} and Book Intro|deep thoughts|active|@jonas
-Jan-22|Where is {code} going to be in 2018|events|proposed|@april
-Jan-29|Getting started with a service mesh. A Linkerd Intro|technical|proposed|@kenny
+Jan-15|Who is {code} and Book Intro|deep thoughts|complete|@jonas
+Jan-22|Where is {code} going to be in 2018|events|complete|@april
+Jan-29|Getting started with a service mesh. A Linkerd Intro|technical|in-progress|@kenny
 Feb-05|Open Source and Twitter|technical|proposed|@kim
 Feb-12|Kubernetes on the Pies|technical|proposed|@vlad
-Feb-19|--|--|--|--
-Feb-26|Creating a Service Mesh for ScaleIO with LinkerD|technical|proposed|@kenny
+Feb-19|bye week|--|--|--
+Feb-26|How to Enable CSI Alpha in Kubernetes 1.9|--|--|@kenny
 Mar-05|IoT and OpenSource We're at SXSW, Come Check us out|event|proposed|@Josh
 Mar-05|Here's what we are looking forward to at SCaLE16x|event|proposed|@April
+Mar-05|RR 0.12 Release|--|--|--
 Mar-12|Intro to EdgeX, relates to k8s CNCF? SXSW Tie-in as well|technical|proposed|Jason A Shepherd
-Mar-19|--|--|--|--
-Mar-26|--|--|--|--
+Mar-19|How to use FlexVolumes with ScaleIO|technical|proposed|@chris
+Mar-26|Here’s what’s coming in CSI 0.2|technical|proposed|@travis 
 
 Ideas
 ===
 Release Week|Title|Status|Category|Owner
 ---|---|---|---|---
---|here’s what’s coming in CSI 0.2|technical|proposed|@travis 
+--|Creating a Service Mesh for ScaleIO with LinkerD|technical|proposed|@kenny
+--|CSI implementation (how to submit a driver, how to use REX-Ray with CSI)|--|--|--
 --|Packaging any CSI Driver with REX-Ray|technical|proposed|@travis 
 --|Storage Metrics in K8s|technical|proposed|@david
---|Something with Flex for a customer (remind me again?)|technical|proposed|@chris
 --|What's the Future of REX-Ray (roadmap) now that CSI is Alpha. what's it mean?|technical|proposed|@clint
---|How to use CSI Drivers with Docker Swarm and REX-Ray|technical|proposed|--
---|How to Enable CSI Alpha in Kubernetes 1.9|x|x|X
+--|How to use CSI Drivers with Docker Swarm and REX-Ray (DockerCon timeframe, very minimal impact)|technical|proposed|--
+--|The components that make up CSI in Kubernetes|--|--|--
 --|Using REX-Ray Drivers with CSI in Kubernetes (Digital Ocean?)|technical|proposed|--
 --|Kafka + Scaleio|--|--|@speigla
 --|Scaling Postgres on Kubernetes with ScaleIO ( a post about running Crunchy Data's Postgres Operator with ScaleIO )|--|technical|--
