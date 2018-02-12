@@ -18,9 +18,10 @@ Mar-05|IoT and OpenSource We're at SXSW, Come Check us out|event|proposed|@Josh
 Mar-05|Here's what we are looking forward to at SCaLE16x|event|proposed|@April
 Mar-05|RR 0.12 Release|--|--|--
 Mar-12|Intro to EdgeX, relates to k8s CNCF? SXSW Tie-in as well|technical|proposed|Jason A Shepherd
+Mar-12|Open source of new project|technical|proposed|@jonasrosland
 Mar-19|How to use FlexVolumes with ScaleIO|technical|proposed|@chris
 Mar-26|Here’s what’s coming in CSI 0.2|technical|proposed|@travis 
-
+Apr-09|Community learnings from OSLS and Scale|deep thoughts|proposed|@jonasrosland
 Ideas
 ===
 Release Week|Title|Status|Category|Owner
